@@ -1,38 +1,92 @@
 {
-  "date": "December 03, 2026",
+  "date": "December 04, 2026",
   "stories": [
+    {
+      "category": "tech",
+      "category_label": "TECH",
+      "kicker": "CHIPS AND CHINA",
+      "headline": "Nvidia CEO Tells Senate Banking Committee Chips Are Being Smuggled to China",
+      "dek": "Jensen Huang's Dec. 3 testimony covered Megaspeed, his relationship with a former executive there, and U.S. export controls.",
+      "pole_a_tag": "INNOVATION",
+      "pole_b_tag": "OVERSIGHT",
+      "center_label": "INNOVATION vs OVERSIGHT",
+      "pole_a_label": "Innovation view",
+      "pole_b_label": "Oversight view",
+      "pole_a_bullets": [
+        "Smuggling comes from a vast, complicated supply chain, and the company says it is helping investigate it rather than profiting from it.",
+        "Nvidia put Megaspeed on a no-sell list for advanced chips, which supporters cite as the company policing its own channel.",
+        "U.S. firms must compete worldwide. Huang has argued in earlier remarks that Nvidia should not degrade the chips it sells to China.",
+        "Personal conduct should be kept separate from company policy. Sen. Ruben Gallego said he did not think Huang's views align with the Chinese Communist Party, and Trump said he stands by Huang."
+      ],
+      "pole_b_bullets": [
+        "Huang told senators he saw no red flags with Megaspeed, yet banned Blackwell chips surfaced in a Shanghai data center tied to Megaspeed and Alice Huang.",
+        "His statements shifted. He had dismissed smuggling concerns, then admitted for the first time that chips are being smuggled.",
+        "He said he did not believe Alice Huang was a Chinese intelligence asset, which CNBC reports contradicts U.S. intelligence conclusions.",
+        "Congress should hard-wire limits. Lawmakers are moving to attach chip-curb bills to must-pass defense legislation."
+      ],
+      "pole_a_who": "Positions commonly voiced by chipmakers, industry groups and some administration allies.",
+      "pole_b_who": "Positions commonly voiced by Sens. Elizabeth Warren and Tim Scott and China-hawk lawmakers in both parties.",
+      "evidence_left": [
+        "Huang testified before the Senate Banking Committee on Dec. 3 in a hearing of nearly four hours (CBS News).",
+        "He said he believed Megaspeed had not diverted chips to China, and said Nvidia was conducting its own investigations and supporting others (CBS News, ABC7)."
+      ],
+      "evidence_right": [
+        "Huang said computers containing Nvidia chips are being smuggled into China, his first public acknowledgment (Boston Globe, CBS News).",
+        "Bloomberg reported, citing unnamed people familiar, that the AI Overwatch Act, Chip Security Act and Match Act are set to be added to the defense bill. This is a single-outlet report."
+      ],
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "http://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+        },
+        {
+          "name": "Boston Globe",
+          "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/"
+        },
+        {
+          "name": "Bloomberg",
+          "url": "https://bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs"
+        }
+      ],
+      "sources_date": "December 04, 2026",
+      "sources_line": "Sourced from CBS News, CNBC, Boston Globe, Bloomberg, December 04, 2026."
+    },
     {
       "category": "politics",
       "category_label": "POLITICS",
-      "kicker": "SECOND AMENDMENT",
-      "headline": "Supreme Court weighs state bans on AR-15-style rifles",
-      "dek": "Justices heard more than two hours of argument on Connecticut and Cook County, Illinois, assault-weapon bans, and outlets differ on how the court leans.",
+      "kicker": "SUPREME COURT",
+      "headline": "Supreme Court Hears Challenges to AR-15 Bans",
+      "dek": "Justices heard more than two hours of argument on Connecticut and Illinois laws; a ruling is expected by the end of June 2027.",
       "pole_a_tag": "CONSERVATIVE",
       "pole_b_tag": "LIBERAL",
       "center_label": "BOTH SIDES",
       "pole_a_label": "Conservative view",
       "pole_b_label": "Liberal view",
       "pole_a_bullets": [
-        "The AR-15 is among the most popular rifles in the country, so a categorical ban removes a commonly owned arm from law-abiding citizens.",
-        "Under Heller, the Second Amendment protects an individual right, and bans must fit the nation's history and tradition of firearm regulation.",
-        "Challengers say no valid historical principle supports banning a rifle this widely owned for self-defense.",
-        "Rights should not depend on a legislature's judgment that a weapon is dangerous. A ruling for the challengers could still leave room for narrower restrictions on use."
+        "Under Heller, the Second Amendment protects arms in common use, and challengers say the AR-15 is the most popular rifle in the country.",
+        "Categorical bans are inconsistent with the nation's history and tradition of firearm regulation.",
+        "Gun-rights advocates cite surveys that about 90 percent of AR-15 owners keep them for self-defense, not only for mass-casualty use.",
+        "Legislatures may regulate how such rifles are used, but an outright prohibition goes too far."
       ],
       "pole_b_bullets": [
-        "Assault-style rifles are unusually dangerous. Connecticut expanded its ban after the 2012 Sandy Hook massacre, which killed 20 children and six adults.",
-        "Congress banned machine guns in 1986 and the Court affirmed it, which supporters of the bans cite as a tradition of barring especially lethal weapons.",
-        "Elected legislatures, not courts, should weigh public-safety tradeoffs. Justice Jackson noted that striking down a duly enacted statute is a big deal.",
-        "Families of children killed in mass shootings asked the Court to uphold the bans."
+        "The three liberal justices said the laws fit the tradition of banning machine guns, which Congress banned in 1986.",
+        "Assault-style weapons are unusually dangerous, and states have the democratic authority to restrict them.",
+        "Justice Jackson stressed that striking down a duly enacted statute is a big step for the court.",
+        "Families of children killed in gun massacres urged the court to uphold the bans."
       ],
-      "pole_a_who": "Positions voiced by the challengers, gun-rights advocates and conservative commentators on the case.",
-      "pole_b_who": "Positions voiced by the states, the three liberal justices, gun-control advocates and victims' families.",
+      "pole_a_who": "Positions commonly voiced by gun-rights groups, the challengers' counsel and conservative commentators.",
+      "pole_b_who": "Positions commonly voiced by gun-safety advocates, victims' families, the states defending the laws and the court's liberal justices.",
       "evidence_left": [
-        "The Court heard argument Dec. 2 on challenges to laws in Connecticut and Cook County, Illinois. ABC News reports a ruling is expected by the end of June 2027.",
-        "Federal appeals courts upheld both bans before the Supreme Court agreed in June to take the cases, per SCOTUSblog."
+        "Arguments were held Dec. 2 in challenges to laws in Connecticut and Illinois; federal appeals courts upheld both bans (ABC News, SCOTUSblog).",
+        "California, New York, eight other states and D.C. have similar bans that a ruling could affect (NBC News)."
       ],
       "evidence_right": [
-        "Outlets read the argument differently. ABC News says a majority appears likely to strike categorical bans. NPR says the conservative majority seemed inclined to do so but it was no slam dunk. SCOTUSblog and Time describe the court as divided.",
-        "ABC News reports all three liberal justices vigorously supported the state restrictions."
+        "ABC News reported that a majority of justices appeared likely to strike down categorical bans. SCOTUSblog described the court as appearing divided.",
+        "A decision is expected by the end of June 2027 (ABC News)."
       ],
       "sources": [
         {
@@ -40,290 +94,224 @@
           "url": "https://abcnews.com/Politics/supreme-court-appears-strike-bans-ar-15-assault/story?id=138606992"
         },
         {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois"
-        },
-        {
           "name": "SCOTUSblog",
           "url": "https://www.scotusblog.com/2026/12/supreme-court-appears-divided-over-whether-bans-on-ar-15-style-semiautomatic-rifles-violate-the-/"
         },
         {
-          "name": "TIME",
-          "url": "https://time.com/article/2026/12/02/supreme-court-ar-15-assault-semiautomatic-rifle-bans-constitutional-arguments/"
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/politics/politics-news/live-blog/supreme-court-arguments-ar15-ban-trump-nvidia-live-updates-rcna612276"
         }
       ],
-      "sources_date": "December 03, 2026",
-      "sources_line": "Sourced from ABC News, NPR, SCOTUSblog, TIME, December 03, 2026."
+      "sources_date": "December 04, 2026",
+      "sources_line": "Sourced from ABC News, SCOTUSblog, NBC News, December 04, 2026."
     },
     {
       "category": "politics",
       "category_label": "POLITICS",
-      "kicker": "EPSTEIN FILES",
-      "headline": "Senate passes Epstein Files Transparency Act II; Trump yet to say whether he will sign",
-      "dek": "The bill lets survivors, state attorneys general and lawmakers sue the Justice Department over withheld or redacted records.",
+      "kicker": "SHUTDOWN DEADLINE",
+      "headline": "Iran War Funding Is the Sticking Point as Dec. 11 Shutdown Deadline Nears",
+      "dek": "Senators say a funding deal is possible, but language limiting money for offensive operations against Iran remains unresolved.",
       "pole_a_tag": "CONSERVATIVE",
       "pole_b_tag": "LIBERAL",
       "center_label": "BOTH SIDES",
       "pole_a_label": "Conservative view",
       "pole_b_label": "Liberal view",
       "pole_a_bullets": [
-        "The White House says Trump has done more for Epstein's victims than anyone before him. It cites document releases, cooperation with a House Oversight subpoena and signing the original transparency act.",
-        "Republican co-author Thomas Massie describes the new bill as an enforcement mechanism for a law Trump already signed, so it extends the administration's stated transparency goal.",
-        "The White House says it will review the bill on receipt. Allies argue a new right to sue the attorney general deserves a normal review before signing.",
-        "The administration has also called for more investigations into Epstein's associates, framing the issue as accountability beyond the files themselves."
+        "Troops and the Pentagon need funding, including money to replenish depleted munitions stockpiles.",
+        "Cutting funds for the naval blockade of Iran would undercut ongoing operations. Sen. John Kennedy said a shutdown would follow if Democrats try it.",
+        "Republicans portray Democrats as willing to shut the government down over the war.",
+        "Appropriations Chair Tom Cole said any deal needs Trump's backing and that shutdown odds are higher than he would like."
       ],
       "pole_b_bullets": [
-        "The original law lacked enforcement, and the Justice Department is still withholding or redacting records. Supporters say survivors need a court remedy.",
-        "Standing for state attorneys general, survivors and members of Congress turns a disclosure promise into something that can be litigated.",
-        "Unanimous Senate consent and lopsided House margins show broad support. MS NOW commentary says Congress would be well placed to override a veto.",
-        "The White House statement did not say whether Trump will sign, which supporters read as avoiding the question."
+        "Congress never authorized the war, and Democrats say new money should not fund offensive action without a vote.",
+        "The Kaine-Duckworth-Merkley proposal bars offensive operations without congressional approval but still pays for defensive missions.",
+        "The funding deadline is leverage to force a vote. Sen. Bernie Sanders says any short-term bill must restrict use of funds for the war.",
+        "Some Democrats, including Rep. Rosa DeLauro, doubt that a shutdown would end the war."
       ],
-      "pole_a_who": "Positions voiced by the White House and Republican supporters such as Rep. Thomas Massie.",
-      "pole_b_who": "Positions voiced by Democratic sponsors such as Sen. Jeff Merkley and liberal commentators.",
+      "pole_a_who": "Positions commonly voiced by Senate and House Republican leaders, appropriators and defense hawks.",
+      "pole_b_who": "Positions commonly voiced by Democratic senators including Kaine, Sanders and Van Hollen, with others wary of a shutdown.",
       "evidence_left": [
-        "The Senate passed the bill unanimously Dec. 2 by unanimous consent after Sen. Jeff Merkley brought it up with no objections, per ABC News and NBC News.",
-        "The House passed it Tuesday. Breitbart, citing The Hill, reports a 419-4 vote. That count is from a single report and was not confirmed in other results."
+        "Federal funding expires Dec. 11, and a continuing resolution is the likely vehicle (The Hill).",
+        "Democrats take control of the House and Senate in January; Republicans hold both chambers when the deadline hits (Yahoo News)."
       ],
       "evidence_right": [
-        "The bill lets survivors, state attorneys general and members of Congress sue the attorney general over unlawfully withheld or redacted Epstein and Maxwell records, per ABC News.",
-        "A White House spokesperson, Lauren Bis, did not say whether Trump will sign or veto. She told ABC News the White House will review the bill upon receipt."
+        "The Washington Post reported that key Senate Republicans are willing to consider funding the Pentagon while restricting Iran war funds.",
+        "As of Dec. 4, The Hill reports both sides are negotiating, with no final deal reported in these sources."
       ],
       "sources": [
-        {
-          "name": "ABC News",
-          "url": "https://abcnews.com/US/house-vote-2nd-epstein-files-transparency-bill-seeking/story?id=138559138"
-        },
-        {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/politics/congress/senate-passes-bill-epstein-files-trump-rcna612390"
-        },
-        {
-          "name": "CNN via KRDO",
-          "url": "https://krdo.com/news/2026/12/02/senate-unanimously-passes-new-epstein-files-bill-sending-it-to-trump-to-sign/"
-        },
-        {
-          "name": "MS NOW",
-          "url": "https://www.ms.now/rachel-maddow-show/maddowblog/epstein-files-transparency-act-sequel-senate-unanimous-consent-house-trump"
-        }
-      ],
-      "sources_date": "December 03, 2026",
-      "sources_line": "Sourced from ABC News, NBC News, CNN via KRDO, MS NOW, December 03, 2026."
-    },
-    {
-      "category": "tech",
-      "category_label": "TECH",
-      "kicker": "AI CHIPS",
-      "headline": "Nvidia's Huang faces Senate Banking Committee over chip diversion to China",
-      "dek": "His prepared testimony shifted from earlier statements after closed-door House sessions, and lawmakers from both parties are pressing him.",
-      "pole_a_tag": "INNOVATION",
-      "pole_b_tag": "OVERSIGHT",
-      "center_label": "INNOVATION vs OVERSIGHT",
-      "pole_a_label": "Innovation view",
-      "pole_b_label": "Oversight view",
-      "pole_a_bullets": [
-        "Huang says Nvidia has not sold restricted chips to any customer it believed was diverting or would divert them to China. On this view, smuggling by third parties differs from company wrongdoing.",
-        "Industry voices argue that a chipmaker cannot police every downstream reseller. They say the fix is better enforcement against smugglers, not blanket limits on sales.",
-        "Huang has said he wants to get to the bottom of the diversion questions, which supporters cite as evidence of good-faith cooperation.",
-        "Supporters of looser controls say U.S. chip leadership depends on selling widely, and that overly broad restrictions can push customers and revenue toward foreign rivals."
-      ],
-      "pole_b_bullets": [
-        "Rep. Brian Mast said Huang showed 'willful blindness' to national security concerns. Rep. Gregory Meeks said Huang's later position contradicted his earlier denials of diversion.",
-        "Sen. Elizabeth Warren plans to ask how so many chips reached China. She argues a CEO cannot claim innocence of that while running the company.",
-        "Lawmakers are also probing Huang's relationship with a woman accused of being a Chinese intelligence asset, and his devices being left alone with her.",
-        "Both parties want tougher export enforcement. The House Intelligence chairman has asked for a classified hearing."
-      ],
-      "pole_a_who": "Positions voiced by Nvidia, Huang and technology-industry advocates favoring targeted export rules.",
-      "pole_b_who": "Positions voiced by bipartisan lawmakers including Mast, Meeks, Warren and Sen. John Kennedy.",
-      "evidence_left": [
-        "Huang's written Senate testimony dated Dec. 3 says he believes Nvidia did not sell restricted chips to any customer it believed would divert them, and that he 'did not believe Megaspeed was diverting chips to China' (CNBC).",
-        "NBC News reports his Thursday statement acknowledges chips may have been diverted. His Tuesday statement said Megaspeed had not diverted chips to the best of his knowledge."
-      ],
-      "evidence_right": [
-        "Bipartisan leaders of two House committees emerged from about 12 hours of closed-door testimony Tuesday largely unsatisfied, per The Hill.",
-        "Reuters reports Nvidia shares fell 1.3% premarket before the hearing, and Newsquawk reports the House Intelligence chairman requested a classified hearing."
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/03/jensen-huang-nvidia-congress-testimony.html"
-        },
-        {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-senate-opening-statement-rcna612532"
-        },
         {
           "name": "The Hill",
-          "url": "https://thehill.com/policy/technology/6254889-nvidia-ceo-jensen-huang-senate-testimony/"
+          "url": "https://thehill.com/homenews/senate/6252417-democrats-republicans-negotiate-cr/"
         },
         {
-          "name": "Reuters via Investing.com",
-          "url": "https://investing.com/news/economy-news/wall-st-futures-fall-as-investors-await-huangs-senate-hearing-5063926"
+          "name": "The Washington Post",
+          "url": "https://www.washingtonpost.com/business/2026/11/23/senate-gop-leaders-signal-openness-cutting-off-iran-war-funding/"
+        },
+        {
+          "name": "Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/article/with-a-government-shutdown-deadline-looming-congress-struggles-to-settle-a-dispute-over-iran-war-funding-222528763.html"
         }
       ],
-      "sources_date": "December 03, 2026",
-      "sources_line": "Sourced from CNBC, NBC News, The Hill, Reuters via Investing.com, December 03, 2026."
-    },
-    {
-      "category": "economy",
-      "category_label": "ECONOMY",
-      "kicker": "FED & MARKETS",
-      "headline": "Wall Street splits as a Fed rate hike looms and Treasury yields top 5%",
-      "dek": "The Dow rose and the Nasdaq fell Wednesday, with a quarter-point hike expected Dec. 9 and Friday's jobs report due.",
-      "pole_a_tag": "BULL",
-      "pole_b_tag": "BEAR",
-      "center_label": "BULL vs BEAR",
-      "pole_a_label": "Bull view",
-      "pole_b_label": "Bear view",
-      "pole_a_bullets": [
-        "A December hike is largely priced in, so the surprise risk is limited. The 2027 projections matter more than the move itself.",
-        "Rotation into healthcare, utilities and staples shows money staying in equities. The Dow's gain cushioned the S&P 500 on a day tech sold off.",
-        "Chip stocks gave back part of a roughly 17% run, which bulls read as a pause rather than a break in the AI trend. Snowflake rose after a beat-and-raise.",
-        "Hiring is cooling but not cracking, and pay growth is steady. That supports corporate earnings and a soft landing."
-      ],
-      "pole_b_bullets": [
-        "The 10-year Treasury yield above 5% pressures high-valuation growth stocks and raises borrowing costs across the economy.",
-        "October PCE inflation of 3.8% is nearly double the Fed's 2% target, so more hikes could follow. Economist Robin Brooks says recession is unavoidable if the Fed wants to slow underlying inflation.",
-        "Investor Bill Ackman has warned that further tightening could trigger a recession.",
-        "AI-linked stocks are fragile. Salesforce fell about 10% on weak guidance and Bitcoin dropped about 10% Thursday, which bears read as a risk-off warning."
-      ],
-      "pole_a_who": "Positions commonly voiced by equity strategists and market commentators who see the hike as priced in.",
-      "pole_b_who": "Positions commonly voiced by recession-wary investors, including Bill Ackman, and economists such as Robin Brooks.",
-      "evidence_left": [
-        "On Dec. 2 the Dow rose 0.63% to 51,257 while the Nasdaq fell 0.45% to 24,689 (Motley Fool, Google Finance). The S&P 500 closed at about 7,401 to 7,403, depending on the source.",
-        "ADP reported private employers added 76,000 jobs in November against an 80,000 forecast, and revised October to 67,000 from 86,000 (ADP, CNBC via Quartz)."
-      ],
-      "evidence_right": [
-        "The 10-year yield rose to 5.06% Wednesday (Motley Fool). October PCE inflation was 3.8% and core was 3.3%, per reports on the Commerce Department data.",
-        "Reuters reports futures imply a 91.3% chance of a 25-basis-point hike Dec. 9, with the remainder priced for 50 basis points. The BLS jobs report is due Friday."
-      ],
-      "sources": [
-        {
-          "name": "Motley Fool",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/02/stock-market-today-dec-2-dow-jumps-more-than-300-points-as-tech-stocks-slide-is-wall-street-rotating-away-from-ai/"
-        },
-        {
-          "name": "Free Malaysia Today (Reuters)",
-          "url": "https://www.freemalaysiatoday.com/category/business/2026/12/03/asian-market-rebound-extends-into-sixth-day-as-nvidia-and-fed-loom"
-        },
-        {
-          "name": "ADP",
-          "url": "https://mediacenter.adp.com/2026-12-02-ADP-National-Employment-Report-Private-Sector-Employment-Increased-by-76,000-Jobs-in-November"
-        },
-        {
-          "name": "Forbes",
-          "url": "https://www.forbes.com/sites/simonmoore/2026/11/30/fed-rate-hike-on-december-9-firmly-expected/"
-        }
-      ],
-      "sources_date": "December 03, 2026",
-      "sources_line": "Sourced from Motley Fool, Free Malaysia Today (Reuters), ADP, Forbes, December 03, 2026."
+      "sources_date": "December 04, 2026",
+      "sources_line": "Sourced from The Hill, The Washington Post, Yahoo News, December 04, 2026."
     },
     {
       "category": "business",
       "category_label": "BUSINESS",
-      "kicker": "BERKSHIRE",
-      "headline": "Berkshire Hathaway enters a new era after Warren Buffett's death at 96",
-      "dek": "Greg Abel, CEO since Jan. 1, now runs the conglomerate and its cash pile of more than $350 billion without its founder.",
+      "kicker": "AI FINANCE",
+      "headline": "OpenAI Reported Behind Internal Q4 Revenue Target, Rattling AI Stocks",
+      "dek": "The Wall Street Journal reported annualized revenue stalled near $50 billion, about 20 percent below plan; OpenAI disputes the outlook.",
       "pole_a_tag": "GROWTH-FOCUSED",
       "pole_b_tag": "RISK-FOCUSED",
       "center_label": "GROWTH vs RISK",
       "pole_a_label": "Growth-focused view",
       "pole_b_label": "Risk-focused view",
       "pole_a_bullets": [
-        "Succession was planned for years, so disruption should be limited. Abel worked 27 years alongside Buffett and has largely followed his playbook.",
-        "A cash and Treasury pile above $350 billion gives Abel room to buy businesses or stock when prices are attractive.",
-        "Abel has resumed buybacks, reportedly about $16.4 billion in 2026 through October after none in 2025, which shows he will deploy capital.",
-        "Operations earned more than $37 billion in the first nine months of 2026, and shares have beaten the S&P 500 by over 6 percentage points this year."
+        "A stall at a $50 billion run rate is not a decline, and quarterly revenue still rose about 50 percent to $10 billion in Q3.",
+        "OpenAI says it had more than $130 billion on its balance sheet at the end of Q3, enough for long-term planning.",
+        "The company says its advertising business is scaling rapidly and it is exploring new areas such as cybersecurity.",
+        "A weak reception for one model, GPT-6.2, is a product-cycle issue that a new release can fix."
       ],
       "pole_b_bullets": [
-        "This is the first time in 48 years Berkshire lacks both men who built it. An analyst quoted by Reuters says it is 'Greg on his own.'",
-        "The cash pile earns Treasury income but could be used more profitably elsewhere, and investors will scrutinize how Abel deploys it.",
-        "Berkshire pays no dividend, and some analysts say its periodic reports reveal too little about the business.",
-        "Buffett's remaining shares are to go to four family foundations by 2034, which raises questions about future share sales and family influence."
+        "Annualized revenue ended November roughly flat versus two months earlier, while heavy spending commitments continue.",
+        "The company has a $300 billion deal with Oracle, and Trending Topics, citing the WSJ, reports the CFO warned it might not honor computing contracts if growth lags.",
+        "Anthropic booked about $17 billion in Q3 revenue versus about $10 billion for OpenAI, per the WSJ as relayed by Trending Topics.",
+        "Markets priced AI spending on rising revenue, and a miss could weigh on a potential 2027 IPO."
       ],
-      "pole_a_who": "Positions commonly voiced by Berkshire shareholders, bullish analysts and Reuters-quoted observers of the succession.",
-      "pole_b_who": "Positions commonly voiced by skeptical analysts and governance critics of Berkshire's cash and disclosure.",
+      "pole_a_who": "Positions commonly voiced by OpenAI, its investors and AI-infrastructure bulls.",
+      "pole_b_who": "Positions commonly voiced by skeptical analysts, credit-minded investors and AI-bubble critics.",
       "evidence_left": [
-        "Berkshire announced Buffett died Dec. 1 at age 96 (Fox Business). Abel has been CEO since Jan. 1, 2026, and Howard Buffett became chairman in September.",
-        "Berkshire Class B shares slid about 0.9% after hours, from $574.13 to $569.10, per Startup Fortune citing Yahoo Finance. That is a single-source figure."
+        "The WSJ reported on Dec. 3, citing people familiar, that OpenAI ended November near $50 billion in annualized revenue, nearly 20% below its internal target (Reuters, CNBC).",
+        "Sources describe the reporting as anonymous; the figures are not confirmed on the record in the reviewed outlets."
       ],
       "evidence_right": [
-        "Berkshire held $352.3 billion in cash and Treasury bills at the end of Q3 (TipRanks). Reuters cites $356.9 billion as a recent figure.",
-        "Reuters reports Berkshire does not pay a shareholder dividend and has resumed buybacks after a nearly two-year hiatus."
+        "Neocloud and semiconductor stocks fell sharply in Friday premarket trading after the report (CNBC).",
+        "OpenAI's WSJ-reported figure for September was also about $50 billion, lower than the roughly $68 billion widely reported earlier (Reuters, Whistlebuzz)."
       ],
       "sources": [
         {
-          "name": "Fox Business",
-          "url": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
         },
         {
           "name": "Reuters via Investing.com",
-          "url": "https://investing.com/news/stock-market-news/analysisgreg-abel-on-his-own-at-berkshire-following-warren-buffetts-death-5062666"
+          "url": "https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184"
         },
         {
-          "name": "TipRanks",
-          "url": "https://www.tipranks.com/news/what-warren-buffetts-death-means-for-berkshire-hathaway-stock-brk-b-and-its-352b-cash-pile"
+          "name": "Bloomberg via Yahoo Finance",
+          "url": "https://ca.finance.yahoo.com/news/openai-falling-behind-internal-revenue-041201719.html"
+        },
+        {
+          "name": "Trending Topics",
+          "url": "https://www.trendingtopics.eu/openai-misses-revenue-target-ai-stocks/"
+        }
+      ],
+      "sources_date": "December 04, 2026",
+      "sources_line": "Sourced from CNBC, Reuters via Investing.com, Bloomberg via Yahoo Finance, Trending Topics, December 04, 2026."
+    },
+    {
+      "category": "economy",
+      "category_label": "ECONOMY",
+      "kicker": "CRYPTO MARKETS",
+      "headline": "Bitcoin Falls to Two-Year Low After NSA and Tech Firms Urge Faster Encryption Upgrades",
+      "dek": "The warnings did not name bitcoin, but the price dropped about 11 to 14 percent on Dec. 3 as investors weighed AI and quantum risks.",
+      "pole_a_tag": "BULL",
+      "pole_b_tag": "BEAR",
+      "center_label": "BULL vs BEAR",
+      "pole_a_label": "Bull view",
+      "pole_b_label": "Bear view",
+      "pole_a_bullets": [
+        "The agencies said the advances did not pose an immediate and widespread threat, and the warning targeted government and defense systems.",
+        "Michael Saylor said no practical AI or quantum attack on bitcoin's cryptography has been publicly demonstrated.",
+        "Developers have time to upgrade. Elon Musk said bitcoin is safe for now, per Forbes.",
+        "Panic selling amplified by large holders and liquidations is a market reaction, not proof of a technical break."
+      ],
+      "pole_b_bullets": [
+        "Bitcoin's keys rely on elliptic curve cryptography, which Cloudflare CEO Matthew Prince says organizations should assume is at risk.",
+        "Experts say moving millions of coins could take years, and the network has not chosen a quantum-safe replacement.",
+        "The NSA said AI companies had privately disclosed discoveries affecting some current encryption without naming them, leaving the risk undefined.",
+        "Prominent holders cut positions and long-dormant coins moved, signs of real concern among insiders."
+      ],
+      "pole_a_who": "Positions commonly voiced by bitcoin advocates and corporate holders such as Strategy's Michael Saylor.",
+      "pole_b_who": "Positions commonly voiced by security researchers, crypto skeptics and bearish traders.",
+      "evidence_left": [
+        "On Dec. 2 the NSA, CISA and the Office of the National Cyber Director urged faster migration, and eight tech firms including Google, Microsoft, OpenAI and Anthropic backed the guidance (Forbes).",
+        "The agencies said the advances did not present an immediate and widespread threat (Forbes)."
+      ],
+      "evidence_right": [
+        "CoinDesk reported bitcoin fell as much as 11% to about $52,200, its lowest in eight months; The Hill reported a drop of nearly 14% to $51,359. The two outlets differ on the size of the drop and the low it reached.",
+        "The Hill and Yahoo Finance both place the move at a two-year low."
+      ],
+      "sources": [
+        {
+          "name": "CoinDesk",
+          "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/policy/technology/6256527-tech-firms-warn-cryptocurrency-security/"
+        },
+        {
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/murtuza-merchant/2026/12/03/quantum-alarm-leaves-bitcoin-racing-to-pick-its-next-lock/"
         },
         {
           "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/warren-buffett-dies-96-greg-144034129.html"
+          "url": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html"
         }
       ],
-      "sources_date": "December 03, 2026",
-      "sources_line": "Sourced from Fox Business, Reuters via Investing.com, TipRanks, Yahoo Finance, December 03, 2026."
+      "sources_date": "December 04, 2026",
+      "sources_line": "Sourced from CoinDesk, The Hill, Forbes, Yahoo Finance, December 04, 2026."
     },
     {
       "category": "sports",
       "category_label": "SPORTS",
-      "kicker": "NFL WEEK 13",
-      "headline": "Chiefs visit Rams on Thursday Night Football with both teams banged up",
-      "dek": "Kansas City (8-3) travels to Los Angeles (7-4) on a short week, missing two offensive linemen, while the Rams lack their top two receivers.",
+      "kicker": "NFL MEDIA",
+      "headline": "Troy Aikman to Leave ESPN After Super Bowl LXI",
+      "dek": "His agent told Bloomberg he will not return to the Monday Night Football booth after the season, ending the Aikman-Buck pairing.",
       "pole_a_tag": "TAKE",
       "pole_b_tag": "COUNTER-TAKE",
       "center_label": "TAKE vs COUNTER-TAKE",
-      "pole_a_label": "Take: Chiefs win",
-      "pole_b_label": "Counter-take: Rams win",
+      "pole_a_label": "Take",
+      "pole_b_label": "Counter-take",
       "pole_a_bullets": [
-        "Patrick Mahomes is on the field and Kenneth Walker III returns from a three-game groin absence to anchor the backfield.",
-        "The Rams have no Puka Nacua or Davante Adams, who accounted for 100 of the 120 catches by Rams wide receivers before Nacua was hurt. Their passing game is thin.",
-        "A Chiefs defense ranked second in EPA is built to face a Rams offense that has run on 64% of its plays in recent games.",
-        "A majority of Sports Illustrated's MMQB staff picked Kansas City, and one Yahoo Sports writer projected a 20-13 Chiefs win."
+        "ESPN blundered by letting its lead analyst walk before its first Super Bowl; ex-ESPN host Trey Wingo called it unfathomable.",
+        "Re-signing Joe Buck while not offering Aikman an extension created the rift that sank the booth.",
+        "The booth chemistry that defined MNF since 2022 is hard to replace on short notice.",
+        "Aikman's exit ends the longest-running NFL TV partnership in history at a bad moment for the network."
       ],
       "pole_b_bullets": [
-        "The Chiefs are without right guard Trey Smith and right tackle Jaylon Moore, and another lineman is questionable. That is a problem for Mahomes against a strong defense.",
-        "The Rams are at home on a five-game win streak. A Yahoo Sports writer notes home teams are 8-4 on Thursday Night Football this year, and Kansas City has cross-country travel on a short week.",
-        "The Rams have not allowed a first-quarter touchdown all year, so Kansas City may struggle to start fast.",
-        "The Chiefs lost 13-10 at Buffalo on Thanksgiving. ClutchPoints notes they are 1-3 in big games and that seven of their wins came against mediocre competition."
+        "ESPN can reasonably move on, since Aikman was in the last year of his contract and the two sides did not reach an extension.",
+        "Outlets report ESPN is interested in Greg Olsen, 41, who called a Super Bowl in 2023, as a replacement.",
+        "Peyton Manning, already in-house via the ManningCast, has been floated as a favorite for the job.",
+        "Tension in the booth, reportedly including verbal arguments, makes a reset defensible before next season."
       ],
-      "pole_a_who": "Positions voiced by NFL analysts and pickers, including Sports Illustrated's MMQB staff and Yahoo Sports writers.",
-      "pole_b_who": "Positions voiced by Rams-focused writers and analysts, including Yahoo Sports and ClutchPoints.",
+      "pole_a_who": "Positions commonly voiced by some former ESPN personalities and NFL media commentators.",
+      "pole_b_who": "Positions commonly voiced by industry insiders and media analysts who see ESPN's succession plan as sound.",
       "evidence_left": [
-        "The Chiefs are 8-3 and tied with Denver atop the AFC West. The Rams are 7-4 and second in the NFC West (CBS Sports). Kickoff is 8:15 p.m. ET on Amazon Prime from SoFi Stadium.",
-        "Betting lines differ by outlet. CBS Sports lists the Chiefs as 1.5-point favorites, while Yahoo Sports lists them at 2.5."
+        "CAA's Michael Levine told Bloomberg on Dec. 3 that Aikman is gone after the season; he will call Super Bowl LXI (Fox News, Yahoo Sports).",
+        "ESPN told TheWrap it does not comment on talent contracts."
       ],
       "evidence_right": [
-        "The NFL injury report lists Chiefs WR Jalen Royals, G Trey Smith, OL Jaylon Moore and DT Omarr Norman-Lott as out. OL Joshua Ezeudu is questionable. Rams OL Coleman Shelton is out.",
-        "Nacua (knee) and Adams (hamstring) are on injured reserve for the Rams (CBS Sports). The Washington Post reports the Rams rushed 93 times in the past two games."
+        "ESPN re-signed Buck to a six-year, $108 million deal before the season and reportedly declined to extend Aikman (Fox News).",
+        "Replacement names such as Olsen and Manning come from industry sources and speculation, not an ESPN announcement."
       ],
       "sources": [
         {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/chiefs-rams-prediction-odds-time-2026-nfl-thursday-night-football-picks-best-bets/"
+          "name": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/troy-aikmans-agent-says-hes-110709986.html"
         },
         {
-          "name": "NFL.com",
-          "url": "https://www.nfl.com/news/nfl-week-13-injury-report-2026-season"
+          "name": "Fox News OutKick",
+          "url": "https://www.foxnews.com/outkick-sports/troy-aikman-agent-confirms-leaving-espn-after-super-bowl-look-options"
         },
         {
-          "name": "Sports Illustrated",
-          "url": "https://www.si.com/nfl/week-13-picks-expert-staff-picks"
-        },
-        {
-          "name": "The Washington Post",
-          "url": "https://www.washingtonpost.com/sports/nfl/2026/12/02/la-rams-kansas-city-chiefs-preview/b47ce974-ee8e-11f1-9a60-dca748881cec_story.html"
+          "name": "TheWrap",
+          "url": "https://www.thewrap.com/media-platforms/tv/troy-aikman-leaving-espn-monday-night-football/"
         }
       ],
-      "sources_date": "December 03, 2026",
-      "sources_line": "Sourced from CBS Sports, NFL.com, Sports Illustrated, The Washington Post, December 03, 2026."
+      "sources_date": "December 04, 2026",
+      "sources_line": "Sourced from Yahoo Sports, Fox News OutKick, TheWrap, December 04, 2026."
     }
   ]
 }
