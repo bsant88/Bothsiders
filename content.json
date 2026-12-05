@@ -1,92 +1,146 @@
 {
-  "date": "December 04, 2026",
+  "date": "December 05, 2026",
   "stories": [
+    {
+      "category": "economy",
+      "category_label": "ECONOMY",
+      "kicker": "JOBS & THE FED",
+      "headline": "U.S. Payrolls Fall 6,000 in November as Unemployment Dips to 4.0%",
+      "dek": "A surprise job loss lands days before a Fed meeting where a rate hike is widely expected.",
+      "pole_a_tag": "BULL",
+      "pole_b_tag": "BEAR",
+      "center_label": "BULL vs BEAR",
+      "pole_a_label": "Bull view",
+      "pole_b_label": "Bear view",
+      "pole_a_bullets": [
+        "The unemployment rate fell to 4.0%, the lowest since January 2025, and the Fed watches that gauge most closely.",
+        "The broader U-6 rate dropped 0.4 point to 7.5%, also the lowest since January 2025.",
+        "With slow labor-force growth, a few negative payroll prints can coexist with low unemployment.",
+        "Manufacturing added 13,000 jobs, and consumer sentiment rose in early December."
+      ],
+      "pole_b_bullets": [
+        "Payrolls fell by 6,000 against forecasts of roughly 86,000 to 90,000, and earlier months were revised down.",
+        "Unemployment fell partly because people left the workforce, which is a weaker signal than hiring.",
+        "Wage growth of 3.0% is the slowest since the pandemic, and average unemployment duration is the longest since December 2021.",
+        "A rate hike into a stalling labor market risks tipping hiring from flat to falling."
+      ],
+      "pole_a_who": "Positions commonly voiced by Fed-hike supporters, some fixed-income strategists and housing-market analysts.",
+      "pole_b_who": "Positions commonly voiced by labor-market economists and analysts who read the report as a downshift in hiring.",
+      "evidence_left": [
+        "BLS reported nonfarm payrolls fell 6,000 in November while unemployment fell to 4.0% from 4.1%. AP reported economists expected about 90,000 new jobs; Advisor Perspectives cited a forecast of 86,000.",
+        "Revisions cut September and October payrolls by a combined 78,000. The participation rate slipped to 61.8% from 61.9%, and AP reported 178,000 people left the workforce."
+      ],
+      "evidence_right": [
+        "Average hourly earnings rose 3.0% year over year, per Zillow's analysis of BLS data. Average unemployment duration rose to 27.4 weeks.",
+        "The Fed meets Dec. 8-9 and raised rates in September. Economists cited by Reuters, AP and CNBC still expect a hike. Governor Waller has said a half-point move is probably necessary, while NY Fed President Williams favors a gradual pace."
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+        },
+        {
+          "name": "Associated Press via 41NBC",
+          "url": "https://www.41nbc.com/november-jobs-report-employers-cut-6000-jobs/"
+        },
+        {
+          "name": "Zillow Research",
+          "url": "https://www.zillow.com/research/november-2026-jobs-report/"
+        },
+        {
+          "name": "Chase",
+          "url": "https://www.chase.com/personal/investments/learning-and-insights/article/will-the-federal-reserve-hike-rates-at-december-2026-fomc-meeting"
+        }
+      ],
+      "sources_date": "December 05, 2026",
+      "sources_line": "Sourced from CNBC, Associated Press via 41NBC, Zillow Research, Chase, December 05, 2026."
+    },
     {
       "category": "tech",
       "category_label": "TECH",
-      "kicker": "CHIPS AND CHINA",
-      "headline": "Nvidia CEO Tells Senate Banking Committee Chips Are Being Smuggled to China",
-      "dek": "Jensen Huang's Dec. 3 testimony covered Megaspeed, his relationship with a former executive there, and U.S. export controls.",
+      "kicker": "AI CHIPS",
+      "headline": "Nvidia Delays Quarterly Filing After Huang's Senate Grilling on Chip Smuggling",
+      "dek": "The CEO told senators he believes Nvidia chips were smuggled to China, and a board probe has now delayed the company's 10-Q.",
       "pole_a_tag": "INNOVATION",
       "pole_b_tag": "OVERSIGHT",
       "center_label": "INNOVATION vs OVERSIGHT",
       "pole_a_label": "Innovation view",
       "pole_b_label": "Oversight view",
       "pole_a_bullets": [
-        "Smuggling comes from a vast, complicated supply chain, and the company says it is helping investigate it rather than profiting from it.",
-        "Nvidia put Megaspeed on a no-sell list for advanced chips, which supporters cite as the company policing its own channel.",
-        "U.S. firms must compete worldwide. Huang has argued in earlier remarks that Nvidia should not degrade the chips it sells to China.",
-        "Personal conduct should be kept separate from company policy. Sen. Ruben Gallego said he did not think Huang's views align with the Chinese Communist Party, and Trump said he stands by Huang."
+        "Huang told senators Nvidia follows U.S. export rules and will cooperate with federal officials, including law enforcement.",
+        "Hearing discussion stressed how complicated the semiconductor supply chain is, which makes diversion hard to police.",
+        "Smuggling by third parties is a law-enforcement problem, and overbroad rules could slow U.S. AI leadership.",
+        "The voluntary September AI accord signed by major CEOs shows industry can set safety practices without heavy mandates."
       ],
       "pole_b_bullets": [
-        "Huang told senators he saw no red flags with Megaspeed, yet banned Blackwell chips surfaced in a Shanghai data center tied to Megaspeed and Alice Huang.",
-        "His statements shifted. He had dismissed smuggling concerns, then admitted for the first time that chips are being smuggled.",
-        "He said he did not believe Alice Huang was a Chinese intelligence asset, which CNBC reports contradicts U.S. intelligence conclusions.",
-        "Congress should hard-wire limits. Lawmakers are moving to attach chip-curb bills to must-pass defense legislation."
+        "Huang's Senate testimony shifted from earlier denials, and senators accused him of misleading the public.",
+        "Sen. Warren said Congress will stop the company from endangering national security.",
+        "The internal-control weakness suggests that self-policing at a firm this central to AI is not enough.",
+        "Democrats want binding rules: federal safety standards, independent evaluation of frontier models and mandatory incident reporting."
       ],
-      "pole_a_who": "Positions commonly voiced by chipmakers, industry groups and some administration allies.",
-      "pole_b_who": "Positions commonly voiced by Sens. Elizabeth Warren and Tim Scott and China-hawk lawmakers in both parties.",
+      "pole_a_who": "Positions commonly voiced by Nvidia, AI industry groups and lawmakers wary of heavy regulation.",
+      "pole_b_who": "Positions commonly voiced by Senate Democrats, some Republicans on national-security grounds and AI-safety advocates.",
       "evidence_left": [
-        "Huang testified before the Senate Banking Committee on Dec. 3 in a hearing of nearly four hours (CBS News).",
-        "He said he believed Megaspeed had not diverted chips to China, and said Nvidia was conducting its own investigations and supporting others (CBS News, ABC7)."
+        "On Dec. 3, Huang testified to the Senate Banking Committee. NPR and ABC reported he acknowledged for the first time that he believes computers with Nvidia chips are being smuggled, and said he knew of the possibility in 2025.",
+        "Huang said he could not recall key details on Megaspeed and Alice Huang, per NPR. PBS reported he said the relationship began in 2024 and continued into this year."
       ],
       "evidence_right": [
-        "Huang said computers containing Nvidia chips are being smuggled into China, his first public acknowledgment (Boston Globe, CBS News).",
-        "Bloomberg reported, citing unnamed people familiar, that the AI Overwatch Act, Chip Security Act and Match Act are set to be added to the defense bill. This is a single-outlet report."
+        "Nvidia told the SEC it cannot file its Q3 10-Q on time. It cited material weaknesses in financial-reporting controls tied to a board probe of Huang that began Nov. 8. It expects to file by Dec. 9, per StockAnalysis and SCMP.",
+        "NVDA closed Friday down 7.81% at $138.81, per Investing.com. Trading Economics listed a 7.65% drop. A 2025-era AP-NORC poll figure is not used here; the September 2026 AP-NORC poll found 64% say AI is developing too fast."
       ],
       "sources": [
         {
-          "name": "CBS News",
-          "url": "http://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
         },
         {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html"
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/key-takeaways-jensen-huangs-heated-congressional-hearing/story?id=138644278"
         },
         {
-          "name": "Boston Globe",
-          "url": "https://www.bostonglobe.com/2026/12/03/nation/nvidia-jensen-huang-senate-hearing-live-updates/"
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/"
         },
         {
-          "name": "Bloomberg",
-          "url": "https://bloomberg.com/news/articles/2026-12-04/congress-moves-closer-to-adopting-tougher-china-ai-chip-curbs"
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing"
         }
       ],
-      "sources_date": "December 04, 2026",
-      "sources_line": "Sourced from CBS News, CNBC, Boston Globe, Bloomberg, December 04, 2026."
+      "sources_date": "December 05, 2026",
+      "sources_line": "Sourced from NPR, ABC News, StockAnalysis, South China Morning Post, December 05, 2026."
     },
     {
       "category": "politics",
       "category_label": "POLITICS",
       "kicker": "SUPREME COURT",
-      "headline": "Supreme Court Hears Challenges to AR-15 Bans",
-      "dek": "Justices heard more than two hours of argument on Connecticut and Illinois laws; a ruling is expected by the end of June 2027.",
+      "headline": "Supreme Court Weighs AR-15 Bans in Biggest Second Amendment Case in Years",
+      "dek": "Justices heard more than two hours of argument on Connecticut and Cook County, Illinois bans; a ruling is expected by summer 2027.",
       "pole_a_tag": "CONSERVATIVE",
       "pole_b_tag": "LIBERAL",
       "center_label": "BOTH SIDES",
       "pole_a_label": "Conservative view",
       "pole_b_label": "Liberal view",
       "pole_a_bullets": [
-        "Under Heller, the Second Amendment protects arms in common use, and challengers say the AR-15 is the most popular rifle in the country.",
-        "Categorical bans are inconsistent with the nation's history and tradition of firearm regulation.",
-        "Gun-rights advocates cite surveys that about 90 percent of AR-15 owners keep them for self-defense, not only for mass-casualty use.",
-        "Legislatures may regulate how such rifles are used, but an outright prohibition goes too far."
+        "Under Heller, arms in common use for lawful purposes cannot be banned, and AR-15s meet that test by any metric.",
+        "The Trump administration's solicitor general called the AR-15 the quintessential example of a commonly used arm.",
+        "Most owners use these rifles for self-defense, hunting and target shooting, not crime.",
+        "Whether an AR-15 is meaningfully more lethal than a 9mm handgun is a disputed empirical question, as Justice Kavanaugh suggested."
       ],
       "pole_b_bullets": [
-        "The three liberal justices said the laws fit the tradition of banning machine guns, which Congress banned in 1986.",
-        "Assault-style weapons are unusually dangerous, and states have the democratic authority to restrict them.",
-        "Justice Jackson stressed that striking down a duly enacted statute is a big step for the court.",
-        "Families of children killed in gun massacres urged the court to uphold the bans."
+        "AR-15s are unusually dangerous, with power and long-range accuracy that handguns lack, per Elizabeth Prelogar for the states.",
+        "The laws were enacted by elected legislators after mass shootings, and Justice Jackson stressed that democratic process.",
+        "The country's long record of banning machine guns shows dangerous weapons can be restricted.",
+        "A common-use test lets popularity protect a weapon, and Justice Kagan floated allowing heavy regulation short of a ban."
       ],
-      "pole_a_who": "Positions commonly voiced by gun-rights groups, the challengers' counsel and conservative commentators.",
-      "pole_b_who": "Positions commonly voiced by gun-safety advocates, victims' families, the states defending the laws and the court's liberal justices.",
+      "pole_a_who": "Positions commonly voiced by gun-rights groups, the petitioners, the Trump administration and conservative justices.",
+      "pole_b_who": "Positions commonly voiced by gun-safety advocates, Connecticut and Cook County officials, and the court's liberal justices.",
       "evidence_left": [
-        "Arguments were held Dec. 2 in challenges to laws in Connecticut and Illinois; federal appeals courts upheld both bans (ABC News, SCOTUSblog).",
-        "California, New York, eight other states and D.C. have similar bans that a ruling could affect (NBC News)."
+        "Arguments were held Dec. 2 in consolidated cases including Khaya, challenging bans in Connecticut and Cook County. NBC reported California, New York, eight other states and D.C. have similar bans.",
+        "A decision is expected by the end of June or early July 2027, per CBS News and ABC News."
       ],
       "evidence_right": [
-        "ABC News reported that a majority of justices appeared likely to strike down categorical bans. SCOTUSblog described the court as appearing divided.",
-        "A decision is expected by the end of June 2027 (ABC News)."
+        "ABC, The Washington Post and NBC reported a majority appeared skeptical of categorical bans. CBS News described the court as closely split, and NPR said the final stance is unclear.",
+        "Per The Washington Post, Justices Barrett and Kagan each floated a middle ground that would strike outright bans but let states heavily restrict the rifles."
       ],
       "sources": [
         {
@@ -94,224 +148,20 @@
           "url": "https://abcnews.com/Politics/supreme-court-appears-strike-bans-ar-15-assault/story?id=138606992"
         },
         {
-          "name": "SCOTUSblog",
-          "url": "https://www.scotusblog.com/2026/12/supreme-court-appears-divided-over-whether-bans-on-ar-15-style-semiautomatic-rifles-violate-the-/"
+          "name": "The Washington Post",
+          "url": "https://www.washingtonpost.com/politics/2026/12/02/supreme-court-appears-skeptical-that-bans-ar-15-rifles-are-constitutional/"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/supreme-court-ar-15-semiautomatic-weapons-bans-connecticut-cook-county/"
         },
         {
           "name": "NBC News",
-          "url": "https://www.nbcnews.com/politics/politics-news/live-blog/supreme-court-arguments-ar15-ban-trump-nvidia-live-updates-rcna612276"
+          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-hears-major-gun-cases-challenging-bans-ar-15s-rcna610289"
         }
       ],
-      "sources_date": "December 04, 2026",
-      "sources_line": "Sourced from ABC News, SCOTUSblog, NBC News, December 04, 2026."
-    },
-    {
-      "category": "politics",
-      "category_label": "POLITICS",
-      "kicker": "SHUTDOWN DEADLINE",
-      "headline": "Iran War Funding Is the Sticking Point as Dec. 11 Shutdown Deadline Nears",
-      "dek": "Senators say a funding deal is possible, but language limiting money for offensive operations against Iran remains unresolved.",
-      "pole_a_tag": "CONSERVATIVE",
-      "pole_b_tag": "LIBERAL",
-      "center_label": "BOTH SIDES",
-      "pole_a_label": "Conservative view",
-      "pole_b_label": "Liberal view",
-      "pole_a_bullets": [
-        "Troops and the Pentagon need funding, including money to replenish depleted munitions stockpiles.",
-        "Cutting funds for the naval blockade of Iran would undercut ongoing operations. Sen. John Kennedy said a shutdown would follow if Democrats try it.",
-        "Republicans portray Democrats as willing to shut the government down over the war.",
-        "Appropriations Chair Tom Cole said any deal needs Trump's backing and that shutdown odds are higher than he would like."
-      ],
-      "pole_b_bullets": [
-        "Congress never authorized the war, and Democrats say new money should not fund offensive action without a vote.",
-        "The Kaine-Duckworth-Merkley proposal bars offensive operations without congressional approval but still pays for defensive missions.",
-        "The funding deadline is leverage to force a vote. Sen. Bernie Sanders says any short-term bill must restrict use of funds for the war.",
-        "Some Democrats, including Rep. Rosa DeLauro, doubt that a shutdown would end the war."
-      ],
-      "pole_a_who": "Positions commonly voiced by Senate and House Republican leaders, appropriators and defense hawks.",
-      "pole_b_who": "Positions commonly voiced by Democratic senators including Kaine, Sanders and Van Hollen, with others wary of a shutdown.",
-      "evidence_left": [
-        "Federal funding expires Dec. 11, and a continuing resolution is the likely vehicle (The Hill).",
-        "Democrats take control of the House and Senate in January; Republicans hold both chambers when the deadline hits (Yahoo News)."
-      ],
-      "evidence_right": [
-        "The Washington Post reported that key Senate Republicans are willing to consider funding the Pentagon while restricting Iran war funds.",
-        "As of Dec. 4, The Hill reports both sides are negotiating, with no final deal reported in these sources."
-      ],
-      "sources": [
-        {
-          "name": "The Hill",
-          "url": "https://thehill.com/homenews/senate/6252417-democrats-republicans-negotiate-cr/"
-        },
-        {
-          "name": "The Washington Post",
-          "url": "https://www.washingtonpost.com/business/2026/11/23/senate-gop-leaders-signal-openness-cutting-off-iran-war-funding/"
-        },
-        {
-          "name": "Yahoo News",
-          "url": "https://www.yahoo.com/news/politics/article/with-a-government-shutdown-deadline-looming-congress-struggles-to-settle-a-dispute-over-iran-war-funding-222528763.html"
-        }
-      ],
-      "sources_date": "December 04, 2026",
-      "sources_line": "Sourced from The Hill, The Washington Post, Yahoo News, December 04, 2026."
-    },
-    {
-      "category": "business",
-      "category_label": "BUSINESS",
-      "kicker": "AI FINANCE",
-      "headline": "OpenAI Reported Behind Internal Q4 Revenue Target, Rattling AI Stocks",
-      "dek": "The Wall Street Journal reported annualized revenue stalled near $50 billion, about 20 percent below plan; OpenAI disputes the outlook.",
-      "pole_a_tag": "GROWTH-FOCUSED",
-      "pole_b_tag": "RISK-FOCUSED",
-      "center_label": "GROWTH vs RISK",
-      "pole_a_label": "Growth-focused view",
-      "pole_b_label": "Risk-focused view",
-      "pole_a_bullets": [
-        "A stall at a $50 billion run rate is not a decline, and quarterly revenue still rose about 50 percent to $10 billion in Q3.",
-        "OpenAI says it had more than $130 billion on its balance sheet at the end of Q3, enough for long-term planning.",
-        "The company says its advertising business is scaling rapidly and it is exploring new areas such as cybersecurity.",
-        "A weak reception for one model, GPT-6.2, is a product-cycle issue that a new release can fix."
-      ],
-      "pole_b_bullets": [
-        "Annualized revenue ended November roughly flat versus two months earlier, while heavy spending commitments continue.",
-        "The company has a $300 billion deal with Oracle, and Trending Topics, citing the WSJ, reports the CFO warned it might not honor computing contracts if growth lags.",
-        "Anthropic booked about $17 billion in Q3 revenue versus about $10 billion for OpenAI, per the WSJ as relayed by Trending Topics.",
-        "Markets priced AI spending on rising revenue, and a miss could weigh on a potential 2027 IPO."
-      ],
-      "pole_a_who": "Positions commonly voiced by OpenAI, its investors and AI-infrastructure bulls.",
-      "pole_b_who": "Positions commonly voiced by skeptical analysts, credit-minded investors and AI-bubble critics.",
-      "evidence_left": [
-        "The WSJ reported on Dec. 3, citing people familiar, that OpenAI ended November near $50 billion in annualized revenue, nearly 20% below its internal target (Reuters, CNBC).",
-        "Sources describe the reporting as anonymous; the figures are not confirmed on the record in the reviewed outlets."
-      ],
-      "evidence_right": [
-        "Neocloud and semiconductor stocks fell sharply in Friday premarket trading after the report (CNBC).",
-        "OpenAI's WSJ-reported figure for September was also about $50 billion, lower than the roughly $68 billion widely reported earlier (Reuters, Whistlebuzz)."
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
-        },
-        {
-          "name": "Reuters via Investing.com",
-          "url": "https://www.investing.com/news/stock-market-news/openai-trails-internal-fourthquarter-revenue-targets-wsj-reports-5066184"
-        },
-        {
-          "name": "Bloomberg via Yahoo Finance",
-          "url": "https://ca.finance.yahoo.com/news/openai-falling-behind-internal-revenue-041201719.html"
-        },
-        {
-          "name": "Trending Topics",
-          "url": "https://www.trendingtopics.eu/openai-misses-revenue-target-ai-stocks/"
-        }
-      ],
-      "sources_date": "December 04, 2026",
-      "sources_line": "Sourced from CNBC, Reuters via Investing.com, Bloomberg via Yahoo Finance, Trending Topics, December 04, 2026."
-    },
-    {
-      "category": "economy",
-      "category_label": "ECONOMY",
-      "kicker": "CRYPTO MARKETS",
-      "headline": "Bitcoin Falls to Two-Year Low After NSA and Tech Firms Urge Faster Encryption Upgrades",
-      "dek": "The warnings did not name bitcoin, but the price dropped about 11 to 14 percent on Dec. 3 as investors weighed AI and quantum risks.",
-      "pole_a_tag": "BULL",
-      "pole_b_tag": "BEAR",
-      "center_label": "BULL vs BEAR",
-      "pole_a_label": "Bull view",
-      "pole_b_label": "Bear view",
-      "pole_a_bullets": [
-        "The agencies said the advances did not pose an immediate and widespread threat, and the warning targeted government and defense systems.",
-        "Michael Saylor said no practical AI or quantum attack on bitcoin's cryptography has been publicly demonstrated.",
-        "Developers have time to upgrade. Elon Musk said bitcoin is safe for now, per Forbes.",
-        "Panic selling amplified by large holders and liquidations is a market reaction, not proof of a technical break."
-      ],
-      "pole_b_bullets": [
-        "Bitcoin's keys rely on elliptic curve cryptography, which Cloudflare CEO Matthew Prince says organizations should assume is at risk.",
-        "Experts say moving millions of coins could take years, and the network has not chosen a quantum-safe replacement.",
-        "The NSA said AI companies had privately disclosed discoveries affecting some current encryption without naming them, leaving the risk undefined.",
-        "Prominent holders cut positions and long-dormant coins moved, signs of real concern among insiders."
-      ],
-      "pole_a_who": "Positions commonly voiced by bitcoin advocates and corporate holders such as Strategy's Michael Saylor.",
-      "pole_b_who": "Positions commonly voiced by security researchers, crypto skeptics and bearish traders.",
-      "evidence_left": [
-        "On Dec. 2 the NSA, CISA and the Office of the National Cyber Director urged faster migration, and eight tech firms including Google, Microsoft, OpenAI and Anthropic backed the guidance (Forbes).",
-        "The agencies said the advances did not present an immediate and widespread threat (Forbes)."
-      ],
-      "evidence_right": [
-        "CoinDesk reported bitcoin fell as much as 11% to about $52,200, its lowest in eight months; The Hill reported a drop of nearly 14% to $51,359. The two outlets differ on the size of the drop and the low it reached.",
-        "The Hill and Yahoo Finance both place the move at a two-year low."
-      ],
-      "sources": [
-        {
-          "name": "CoinDesk",
-          "url": "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000"
-        },
-        {
-          "name": "The Hill",
-          "url": "https://thehill.com/policy/technology/6256527-tech-firms-warn-cryptocurrency-security/"
-        },
-        {
-          "name": "Forbes",
-          "url": "https://www.forbes.com/sites/murtuza-merchant/2026/12/03/quantum-alarm-leaves-bitcoin-racing-to-pick-its-next-lock/"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/bitcoin-crashes-to-a-two-year-low-as-washington-and-big-tech-sounds-an-encryption-alarm-140327203.html"
-        }
-      ],
-      "sources_date": "December 04, 2026",
-      "sources_line": "Sourced from CoinDesk, The Hill, Forbes, Yahoo Finance, December 04, 2026."
-    },
-    {
-      "category": "sports",
-      "category_label": "SPORTS",
-      "kicker": "NFL MEDIA",
-      "headline": "Troy Aikman to Leave ESPN After Super Bowl LXI",
-      "dek": "His agent told Bloomberg he will not return to the Monday Night Football booth after the season, ending the Aikman-Buck pairing.",
-      "pole_a_tag": "TAKE",
-      "pole_b_tag": "COUNTER-TAKE",
-      "center_label": "TAKE vs COUNTER-TAKE",
-      "pole_a_label": "Take",
-      "pole_b_label": "Counter-take",
-      "pole_a_bullets": [
-        "ESPN blundered by letting its lead analyst walk before its first Super Bowl; ex-ESPN host Trey Wingo called it unfathomable.",
-        "Re-signing Joe Buck while not offering Aikman an extension created the rift that sank the booth.",
-        "The booth chemistry that defined MNF since 2022 is hard to replace on short notice.",
-        "Aikman's exit ends the longest-running NFL TV partnership in history at a bad moment for the network."
-      ],
-      "pole_b_bullets": [
-        "ESPN can reasonably move on, since Aikman was in the last year of his contract and the two sides did not reach an extension.",
-        "Outlets report ESPN is interested in Greg Olsen, 41, who called a Super Bowl in 2023, as a replacement.",
-        "Peyton Manning, already in-house via the ManningCast, has been floated as a favorite for the job.",
-        "Tension in the booth, reportedly including verbal arguments, makes a reset defensible before next season."
-      ],
-      "pole_a_who": "Positions commonly voiced by some former ESPN personalities and NFL media commentators.",
-      "pole_b_who": "Positions commonly voiced by industry insiders and media analysts who see ESPN's succession plan as sound.",
-      "evidence_left": [
-        "CAA's Michael Levine told Bloomberg on Dec. 3 that Aikman is gone after the season; he will call Super Bowl LXI (Fox News, Yahoo Sports).",
-        "ESPN told TheWrap it does not comment on talent contracts."
-      ],
-      "evidence_right": [
-        "ESPN re-signed Buck to a six-year, $108 million deal before the season and reportedly declined to extend Aikman (Fox News).",
-        "Replacement names such as Olsen and Manning come from industry sources and speculation, not an ESPN announcement."
-      ],
-      "sources": [
-        {
-          "name": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/troy-aikmans-agent-says-hes-110709986.html"
-        },
-        {
-          "name": "Fox News OutKick",
-          "url": "https://www.foxnews.com/outkick-sports/troy-aikman-agent-confirms-leaving-espn-after-super-bowl-look-options"
-        },
-        {
-          "name": "TheWrap",
-          "url": "https://www.thewrap.com/media-platforms/tv/troy-aikman-leaving-espn-monday-night-football/"
-        }
-      ],
-      "sources_date": "December 04, 2026",
-      "sources_line": "Sourced from Yahoo Sports, Fox News OutKick, TheWrap, December 04, 2026."
+      "sources_date": "December 05, 2026",
+      "sources_line": "Sourced from ABC News, The Washington Post, CBS News, NBC News, December 05, 2026."
     }
   ]
 }
