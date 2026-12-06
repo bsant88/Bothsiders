@@ -1,146 +1,146 @@
 {
-  "date": "December 05, 2026",
+  "date": "December 06, 2026",
   "stories": [
     {
       "category": "economy",
       "category_label": "ECONOMY",
       "kicker": "JOBS & THE FED",
-      "headline": "U.S. Payrolls Fall 6,000 in November as Unemployment Dips to 4.0%",
-      "dek": "A surprise job loss lands days before a Fed meeting where a rate hike is widely expected.",
+      "headline": "US payrolls fall 6,000 in November as Fed hike looms Wednesday",
+      "dek": "A surprise job loss and a lower unemployment rate leave markets split on what it means ahead of the Dec. 9 Fed decision.",
       "pole_a_tag": "BULL",
       "pole_b_tag": "BEAR",
       "center_label": "BULL vs BEAR",
       "pole_a_label": "Bull view",
       "pole_b_label": "Bear view",
       "pole_a_bullets": [
-        "The unemployment rate fell to 4.0%, the lowest since January 2025, and the Fed watches that gauge most closely.",
-        "The broader U-6 rate dropped 0.4 point to 7.5%, also the lowest since January 2025.",
-        "With slow labor-force growth, a few negative payroll prints can coexist with low unemployment.",
-        "Manufacturing added 13,000 jobs, and consumer sentiment rose in early December."
+        "Unemployment fell to 4.0%, so the headline payroll loss does not point to rising layoffs.",
+        "Jobless claims are at multi-decade lows, which suggests employers are holding on to workers.",
+        "Slow labor-force growth means break-even hiring is low, so a negative month is not a warning sign by itself.",
+        "A Fed that can still tighten shows the economy is at or near maximum employment."
       ],
       "pole_b_bullets": [
-        "Payrolls fell by 6,000 against forecasts of roughly 86,000 to 90,000, and earlier months were revised down.",
-        "Unemployment fell partly because people left the workforce, which is a weaker signal than hiring.",
-        "Wage growth of 3.0% is the slowest since the pandemic, and average unemployment duration is the longest since December 2021.",
-        "A rate hike into a stalling labor market risks tipping hiring from flat to falling."
+        "Revisions removed 78,000 jobs from September and October, and the three-month average fell to 47,000.",
+        "The unemployment rate fell partly because the labor force shrank, which is not a sign of strength.",
+        "A rate hike into a payroll decline risks tightening just as hiring stalls.",
+        "Stocks fell and AI-trade worries grew, so financial conditions are already tightening."
       ],
-      "pole_a_who": "Positions commonly voiced by Fed-hike supporters, some fixed-income strategists and housing-market analysts.",
-      "pole_b_who": "Positions commonly voiced by labor-market economists and analysts who read the report as a downshift in hiring.",
+      "pole_a_who": "Positions commonly voiced by housing-market analysts, rate-hike-leaning economists and some Wall Street strategists.",
+      "pole_b_who": "Positions commonly voiced by labor-market analysts and market strategists who see hiring weakness and policy-timing risk.",
       "evidence_left": [
-        "BLS reported nonfarm payrolls fell 6,000 in November while unemployment fell to 4.0% from 4.1%. AP reported economists expected about 90,000 new jobs; Advisor Perspectives cited a forecast of 86,000.",
-        "Revisions cut September and October payrolls by a combined 78,000. The participation rate slipped to 61.8% from 61.9%, and AP reported 178,000 people left the workforce."
+        "The Bureau of Labor Statistics reported nonfarm payrolls of -6,000 for November. Axios and Yahoo Finance cite forecasts of about 90,000; Unusual Whales cites 80,000 and Nation Press cites 86,000.",
+        "The unemployment rate was 4.0%, down from 4.1%. Nation Press and Particle report the labor force shrank by about 178,000."
       ],
       "evidence_right": [
-        "Average hourly earnings rose 3.0% year over year, per Zillow's analysis of BLS data. Average unemployment duration rose to 27.4 weeks.",
-        "The Fed meets Dec. 8-9 and raised rates in September. Economists cited by Reuters, AP and CNBC still expect a hike. Governor Waller has said a half-point move is probably necessary, while NY Fed President Williams favors a gradual pace."
+        "Revisions cut September and October by a combined 78,000 jobs, per Axios and Yahoo Finance. Axios puts the three-month average gain at 47,000, down from 137,000 a month earlier.",
+        "A Dec. 2 survey of 93 economists found unanimous expectation of a quarter-point hike on Dec. 9, per Aktualita. Yahoo Finance reported stocks fell on Dec. 4 and bitcoin dropped below $50,000."
       ],
       "sources": [
         {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/04/payrolls-fed-rates-inflation-immigration"
         },
         {
-          "name": "Associated Press via 41NBC",
-          "url": "https://www.41nbc.com/november-jobs-report-employers-cut-6000-jobs/"
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
         },
         {
-          "name": "Zillow Research",
-          "url": "https://www.zillow.com/research/november-2026-jobs-report/"
+          "name": "HousingWire",
+          "url": "https://www.housingwire.com/articles/november-jobs-report-fed/"
         },
         {
-          "name": "Chase",
-          "url": "https://www.chase.com/personal/investments/learning-and-insights/article/will-the-federal-reserve-hike-rates-at-december-2026-fomc-meeting"
+          "name": "Aktualita",
+          "url": "https://aktualita.co/en/indonesia/fed-interest-rate-decision-december-2026"
         }
       ],
-      "sources_date": "December 05, 2026",
-      "sources_line": "Sourced from CNBC, Associated Press via 41NBC, Zillow Research, Chase, December 05, 2026."
+      "sources_date": "December 06, 2026",
+      "sources_line": "Sourced from Axios, Yahoo Finance, HousingWire, Aktualita, December 06, 2026."
     },
     {
       "category": "tech",
       "category_label": "TECH",
-      "kicker": "AI CHIPS",
-      "headline": "Nvidia Delays Quarterly Filing After Huang's Senate Grilling on Chip Smuggling",
-      "dek": "The CEO told senators he believes Nvidia chips were smuggled to China, and a board probe has now delayed the company's 10-Q.",
+      "kicker": "AI CHIPS & CHINA",
+      "headline": "Nvidia's Huang tells Senate he now believes chips are being smuggled to China",
+      "dek": "After closed-door House sessions and a public Senate hearing, lawmakers are pressing for tougher AI oversight.",
       "pole_a_tag": "INNOVATION",
       "pole_b_tag": "OVERSIGHT",
       "center_label": "INNOVATION vs OVERSIGHT",
       "pole_a_label": "Innovation view",
       "pole_b_label": "Oversight view",
       "pole_a_bullets": [
-        "Huang told senators Nvidia follows U.S. export rules and will cooperate with federal officials, including law enforcement.",
-        "Hearing discussion stressed how complicated the semiconductor supply chain is, which makes diversion hard to police.",
-        "Smuggling by third parties is a law-enforcement problem, and overbroad rules could slow U.S. AI leadership.",
-        "The voluntary September AI accord signed by major CEOs shows industry can set safety practices without heavy mandates."
+        "Enforcement should go after smugglers and diverters, not penalize a chipmaker that says it complied with export law.",
+        "Existing laws and agencies such as the FTC can already police AI harms, so sweeping new rules are unnecessary.",
+        "Voluntary safety accords and audits can move faster than legislation in a fast-changing field.",
+        "A patchwork of rules would raise costs for US firms competing with China."
       ],
       "pole_b_bullets": [
-        "Huang's Senate testimony shifted from earlier denials, and senators accused him of misleading the public.",
-        "Sen. Warren said Congress will stop the company from endangering national security.",
-        "The internal-control weakness suggests that self-policing at a firm this central to AI is not enough.",
-        "Democrats want binding rules: federal safety standards, independent evaluation of frontier models and mandatory incident reporting."
+        "Huang's earlier assurances on diversion conflict with what he told lawmakers, which calls for sworn testimony and investigation.",
+        "Advanced chips reaching China are a national security risk that voluntary pledges do not address.",
+        "Some lawmakers see a pattern of 'willful blindness' by Nvidia about where its chips end up.",
+        "Public polling shows most Americans think AI is developing too fast, which supports binding federal rules."
       ],
-      "pole_a_who": "Positions commonly voiced by Nvidia, AI industry groups and lawmakers wary of heavy regulation.",
-      "pole_b_who": "Positions commonly voiced by Senate Democrats, some Republicans on national-security grounds and AI-safety advocates.",
+      "pole_a_who": "Positions commonly voiced by tech-industry executives, the Abundance Institute and lawmakers wary of regulating fast-moving technology.",
+      "pole_b_who": "Positions commonly voiced by Sen. Elizabeth Warren, Rep. Gregory Meeks, Rep. Brian Mast and other lawmakers of both parties.",
       "evidence_left": [
-        "On Dec. 3, Huang testified to the Senate Banking Committee. NPR and ABC reported he acknowledged for the first time that he believes computers with Nvidia chips are being smuggled, and said he knew of the possibility in 2025.",
-        "Huang said he could not recall key details on Megaspeed and Alice Huang, per NPR. PBS reported he said the relationship began in 2024 and continued into this year."
+        "Huang's written testimony said Nvidia has not sold restricted chips to any customer it believed was diverting them to China. He also told House committees he believes Nvidia has complied with export control laws, per CBS News.",
+        "AP reported the September AI accord signed by major CEOs and President Trump is voluntary and centers on internal and external safety audits. Lawmakers have not agreed on whether federal rules should preempt state standards."
       ],
       "evidence_right": [
-        "Nvidia told the SEC it cannot file its Q3 10-Q on time. It cited material weaknesses in financial-reporting controls tied to a board probe of Huang that began Nov. 8. It expects to file by Dec. 9, per StockAnalysis and SCMP.",
-        "NVDA closed Friday down 7.81% at $138.81, per Investing.com. Trading Economics listed a 7.65% drop. A 2025-era AP-NORC poll figure is not used here; the September 2026 AP-NORC poll found 64% say AI is developing too fast."
+        "Rep. Meeks said Huang 'admitted' to House panels on Dec. 1 that some chips were diverted, per CNBC. In the Dec. 3 Senate Banking hearing, Huang said he now believes computers with Nvidia chips are being smuggled, per PBS and NPR.",
+        "An AP-NORC poll in September found 64% of Americans think AI has been developing too fast. NPR reports the House Intelligence Committee has asked Huang for a classified hearing, and further investigations are expected."
       ],
       "sources": [
         {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+        },
+        {
+          "name": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/3-takeaways-from-nvidia-ceo-jensen-huangs-senate-testimony"
+        },
+        {
           "name": "NPR",
-          "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
         },
         {
-          "name": "ABC News",
-          "url": "https://abcnews.com/Politics/key-takeaways-jensen-huangs-heated-congressional-hearing/story?id=138644278"
-        },
-        {
-          "name": "StockAnalysis",
-          "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/"
-        },
-        {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/tech/big-tech/article/3376975/nvidia-crisis-deepens-material-weaknesses-financial-controls-emerge-delays-filing"
+          "name": "AP via News4Jax",
+          "url": "https://www.news4jax.com/business/2026/12/04/beyond-nvidia-democrats-set-their-sights-on-preventing-ais-worst-harms/"
         }
       ],
-      "sources_date": "December 05, 2026",
-      "sources_line": "Sourced from NPR, ABC News, StockAnalysis, South China Morning Post, December 05, 2026."
+      "sources_date": "December 06, 2026",
+      "sources_line": "Sourced from CNBC, PBS NewsHour, NPR, AP via News4Jax, December 06, 2026."
     },
     {
       "category": "politics",
       "category_label": "POLITICS",
       "kicker": "SUPREME COURT",
-      "headline": "Supreme Court Weighs AR-15 Bans in Biggest Second Amendment Case in Years",
-      "dek": "Justices heard more than two hours of argument on Connecticut and Cook County, Illinois bans; a ruling is expected by summer 2027.",
+      "headline": "Supreme Court conservatives appear skeptical of AR-15 bans",
+      "dek": "Justices heard more than two hours of argument on Connecticut and Cook County, Illinois, laws; a ruling is expected by June 2027.",
       "pole_a_tag": "CONSERVATIVE",
       "pole_b_tag": "LIBERAL",
       "center_label": "BOTH SIDES",
       "pole_a_label": "Conservative view",
       "pole_b_label": "Liberal view",
       "pole_a_bullets": [
-        "Under Heller, arms in common use for lawful purposes cannot be banned, and AR-15s meet that test by any metric.",
-        "The Trump administration's solicitor general called the AR-15 the quintessential example of a commonly used arm.",
-        "Most owners use these rifles for self-defense, hunting and target shooting, not crime.",
-        "Whether an AR-15 is meaningfully more lethal than a 9mm handgun is a disputed empirical question, as Justice Kavanaugh suggested."
+        "AR-15s have been the second-best-selling type of firearm for over a decade, so they are 'in common use' for lawful purposes.",
+        "Under the 2008 Heller precedent, banning a commonly owned arm for home defense is unconstitutional.",
+        "Bans are inconsistent with the nation's history and tradition of gun rights.",
+        "Legislatures can still regulate in narrower ways, but cannot ban possession outright."
       ],
       "pole_b_bullets": [
-        "AR-15s are unusually dangerous, with power and long-range accuracy that handguns lack, per Elizabeth Prelogar for the states.",
-        "The laws were enacted by elected legislators after mass shootings, and Justice Jackson stressed that democratic process.",
-        "The country's long record of banning machine guns shows dangerous weapons can be restricted.",
-        "A common-use test lets popularity protect a weapon, and Justice Kagan floated allowing heavy regulation short of a ban."
+        "The AR-15 is built for power, range and lethality, and fits the 'dangerous and unusual' category that courts allow states to ban.",
+        "Machine guns have been banned for decades, which shows a tradition of restricting especially dangerous weapons.",
+        "A 'common use' test could reward gun makers and punish legislators who act early, before a weapon becomes popular.",
+        "Striking down a law passed by elected officials after mass shootings, such as Sandy Hook, overrides the democratic process."
       ],
-      "pole_a_who": "Positions commonly voiced by gun-rights groups, the petitioners, the Trump administration and conservative justices.",
-      "pole_b_who": "Positions commonly voiced by gun-safety advocates, Connecticut and Cook County officials, and the court's liberal justices.",
+      "pole_a_who": "Positions commonly voiced by gun-rights groups such as Sportsmen's Alliance, the challengers' lawyers and the Trump administration's solicitor general.",
+      "pole_b_who": "Positions commonly voiced by Connecticut and Cook County officials, gun-safety advocates, families of shooting victims and the court's three liberal justices.",
       "evidence_left": [
-        "Arguments were held Dec. 2 in consolidated cases including Khaya, challenging bans in Connecticut and Cook County. NBC reported California, New York, eight other states and D.C. have similar bans.",
-        "A decision is expected by the end of June or early July 2027, per CBS News and ABC News."
+        "The court heard arguments Dec. 2 in the consolidated cases over Connecticut and Cook County, Illinois, bans; lower courts upheld both, per ABC News. A ruling is expected by the end of June 2027.",
+        "NBC News reported that California, New York and eight other states plus the District of Columbia have similar bans that a ruling could affect."
       ],
       "evidence_right": [
-        "ABC, The Washington Post and NBC reported a majority appeared skeptical of categorical bans. CBS News described the court as closely split, and NPR said the final stance is unclear.",
-        "Per The Washington Post, Justices Barrett and Kagan each floated a middle ground that would strike outright bans but let states heavily restrict the rifles."
+        "Per NPR, the Trump administration's solicitor general joined the challengers. Elizabeth Prelogar argued for Cook County and Connecticut.",
+        "Justice Kagan floated striking down outright bans while allowing heavy regulation, per NBC News and The Washington Post. Time and NPR described the court as divided or unclear in its final stance, while ABC and NBC said a majority appeared likely to strike the bans."
       ],
       "sources": [
         {
@@ -148,20 +148,20 @@
           "url": "https://abcnews.com/Politics/supreme-court-appears-strike-bans-ar-15-assault/story?id=138606992"
         },
         {
-          "name": "The Washington Post",
-          "url": "https://www.washingtonpost.com/politics/2026/12/02/supreme-court-appears-skeptical-that-bans-ar-15-rifles-are-constitutional/"
-        },
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/supreme-court-ar-15-semiautomatic-weapons-bans-connecticut-cook-county/"
-        },
-        {
           "name": "NBC News",
           "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-hears-major-gun-cases-challenging-bans-ar-15s-rcna610289"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/02/nx-s1-6061846/supreme-court-gun-case-ar15-connecticut-illinois"
+        },
+        {
+          "name": "The Washington Post",
+          "url": "https://www.washingtonpost.com/politics/2026/12/02/supreme-court-appears-skeptical-that-bans-ar-15-rifles-are-constitutional/"
         }
       ],
-      "sources_date": "December 05, 2026",
-      "sources_line": "Sourced from ABC News, The Washington Post, CBS News, NBC News, December 05, 2026."
+      "sources_date": "December 06, 2026",
+      "sources_line": "Sourced from ABC News, NBC News, NPR, The Washington Post, December 06, 2026."
     }
   ]
 }
