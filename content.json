@@ -1,329 +1,329 @@
 {
-  "date": "December 07, 2026",
+  "date": "December 08, 2026",
   "stories": [
     {
       "category": "politics",
       "category_label": "POLITICS",
-      "kicker": "SUPREME COURT",
-      "headline": "Supreme Court Appears Split on AR-15 Bans After Two-Hour Argument",
-      "dek": "Justices heard challenges to Connecticut and Cook County, Illinois, bans on Dec. 2, with Roberts and Barrett seen as the likely deciding votes.",
+      "kicker": "SHUTDOWN FIGHT",
+      "headline": "Trump Ties Shutdown to Troop Withdrawals and Foreign Aid Halt",
+      "dek": "With federal funding set to lapse Friday, a dispute over Iran war funding has turned into a fight over who would be to blame for a shutdown.",
       "pole_a_tag": "CONSERVATIVE",
       "pole_b_tag": "LIBERAL",
       "center_label": "BOTH SIDES",
       "pole_a_label": "Conservative view",
       "pole_b_label": "Liberal view",
       "pole_a_bullets": [
-        "Challengers call the AR-15 the paradigmatic American rifle and say categorical bans conflict with the nation's history and tradition.",
-        "A survey cited in the challengers' brief found about 25% of gun owners own an AR-15-type rifle, which they say shows common lawful use.",
-        "Justices Kavanaugh and Alito questioned whether AR-15s are meaningfully more lethal than semiautomatic handguns, which the Court already protects.",
-        "Supporters of this view say school shootings involve many weapon types, and that the Court's 2022 Bruen test requires a historical basis for a ban."
+        "Democrats would be the ones forcing a shutdown by tying funding to limits on Iran military operations.",
+        "Pressing hard on the shutdown deadline is justified leverage when the other side is risking a funding lapse.",
+        "Moving troops and cutting aid fits a long-held America First view that allies should carry more of the cost.",
+        "Republican leaders say the government will be funded either way. Thune wants the defense and farm bills in the package; House leaders prefer a simple extension."
       ],
       "pole_b_bullets": [
-        "Connecticut and Cook County cite centuries of English and American laws restricting weapons seen as unusually dangerous.",
-        "Ban supporters point to the Sandy Hook massacre and say AR-15-style rifles have been used in the deadliest recent attacks.",
-        "Justice Jackson stressed that elected state and local lawmakers passed these laws in response to mass-casualty tragedies.",
-        "The Court's liberal justices pushed back on the 'common use' test, and Barrett and Kagan floated a middle path that lets states heavily regulate these rifles."
+        "Democrats say their midterm mandate gives them standing to demand limits on the Iran war as a condition of funding.",
+        "Threatening NATO, Ukraine and Asian allies over a budget dispute is coercion, not a normal consequence of a lapse.",
+        "Standard budget rules generally keep national security missions and overseas deployments running, so the threat departs from usual practice.",
+        "Republicans run the White House, House and Senate, so they own the job of passing a bill. The two chambers have not settled on one."
       ],
-      "pole_a_who": "Positions commonly voiced by gun-rights groups, the challengers' lawyers and the Court's conservative justices.",
-      "pole_b_who": "Positions commonly voiced by gun-control advocates, state and local governments, and the Court's liberal justices.",
+      "pole_a_who": "Positions commonly voiced by Republican leaders, the White House and conservative commentators.",
+      "pole_b_who": "Positions commonly voiced by Democratic lawmakers such as Sen. Tammy Duckworth and liberal commentators.",
       "evidence_left": [
-        "The Court heard more than two hours of argument on Dec. 2 in consolidated challenges to Connecticut and Cook County bans; lower federal courts had upheld both (ABC News, CBS News).",
-        "ABC News and Washington Post described a majority as appearing skeptical of the bans. CBS News said the outcome appears likely to turn on Roberts and Barrett."
+        "Trump posted on Truth Social Monday that a Democratic-forced shutdown would move troops from Asia, Europe (including Ukraine and NATO) and Africa, and end foreign aid including to Ukraine (Fox News, Yahoo News).",
+        "Funding expires at 11:59 p.m. Friday, Dec. 11 (Yahoo News). A Senate vehicle, H.R. 2913, needs 60 votes to advance (GSM News)."
       ],
       "evidence_right": [
-        "The ruling could affect similar bans in nine other states and some local jurisdictions (Yahoo News).",
-        "Barrett and Kagan floated a possible middle ground: strike outright bans but allow heavy restrictions (Washington Post). A decision is expected by June 2027 (Latin Times, single outlet)."
+        "Anadolu Agency noted that under standard US budget procedures, essential national security missions and overseas deployments generally continue during a funding lapse.",
+        "The Wall Street Journal reported that Defense Secretary Pete Hegseth drafted a memo to halt Ukraine support and pull troops from Europe if a shutdown occurs. Other outlets relayed it; no Pentagon confirmation appeared in the reviewed results."
       ],
       "sources": [
         {
-          "name": "ABC News",
-          "url": "https://abcnews.com/Politics/supreme-court-appears-strike-bans-ar-15-assault/story?id=138606992"
+          "name": "Fox News",
+          "url": "https://www.foxnews.com/politics/trump-warns-democrats-forcing-government-shutdown-would-trigger-overseas-troop-withdrawals-halt-foreign-aid"
         },
         {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/supreme-court-ar-15-semiautomatic-weapons-bans-connecticut-cook-county/"
+          "name": "Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/trump-threatens-removal-us-troops-213933388.html"
         },
         {
-          "name": "Washington Post",
-          "url": "https://www.washingtonpost.com/politics/2026/12/02/supreme-court-appears-skeptical-that-bans-ar-15-rifles-are-constitutional/"
+          "name": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/world/morning-briefing-dec-8-2026/4151315"
         },
         {
-          "name": "TIME",
-          "url": "https://time.com/article/2026/12/02/supreme-court-ar-15-assault-semiautomatic-rifle-bans-constitutional-arguments/"
+          "name": "GSM News",
+          "url": "https://gsmglobalnews.com/article/d20261207-sub10766-senatefund1.html"
         }
       ],
-      "sources_date": "December 07, 2026",
-      "sources_line": "Sourced from ABC News, CBS News, Washington Post, TIME, December 07, 2026."
-    },
-    {
-      "category": "politics",
-      "category_label": "POLITICS",
-      "kicker": "CONGRESS",
-      "headline": "Senate Votes to Overturn California Port and Harbor Emissions Waivers",
-      "dek": "Two Congressional Review Act resolutions passed Dec. 3 and now go to President Trump, amid a dispute over whether the CRA applies to waivers.",
-      "pole_a_tag": "CONSERVATIVE",
-      "pole_b_tag": "LIBERAL",
-      "center_label": "BOTH SIDES",
-      "pole_a_label": "Conservative view",
-      "pole_b_label": "Liberal view",
-      "pole_a_bullets": [
-        "Rep. James Gallagher estimated the two resolutions would eliminate about $4.8 billion in compliance costs, including about $2.5 billion from the harbor craft rule.",
-        "Supporters say California's mandates should not come at the expense of American families and businesses.",
-        "The American Fuel & Petrochemical Manufacturers says the rules force port operators to pay for costly engine, fuel and electrification technologies, some not yet approved for use.",
-        "Backers note the waivers were granted by the previous administration's EPA without being submitted to Congress for review."
-      ],
-      "pole_b_bullets": [
-        "Sen. Alex Padilla argued waivers are orders, not rules, so the CRA does not cover them, and that the votes ignore a court order.",
-        "Environmental groups say the at-berth program cuts diesel pollution by requiring docked ships to plug into shore power or use other controls.",
-        "Pacific Environment says the harbor craft standard would save 530 California lives and protect 9.7 million residents from elevated pollution.",
-        "Opponents say ports have already invested in modernization that the repeal threatens and that costs shift to California communities."
-      ],
-      "pole_a_who": "Positions commonly voiced by Republican lawmakers such as Sen. Bernie Moreno and Rep. Gallagher, and industry groups such as AFPM.",
-      "pole_b_who": "Positions commonly voiced by Democrats such as Sen. Padilla, and groups including the Sierra Club and Pacific Environment.",
-      "evidence_left": [
-        "On Dec. 3 the Senate voted 51-46 on the at-berth resolution (H.J.Res. 210) and 50-39 on the harbor craft resolution (H.J.Res. 213); both go to Trump (Bloomberg Law, Daily Caller).",
-        "The House passed the at-berth measure 216-211 in September (Daily Caller, GSM Global News)."
-      ],
-      "evidence_right": [
-        "Padilla's objection was set aside 52-47 on Dec. 2 (Daily Caller).",
-        "EPA was under a preliminary injunction at the time of the vote, and the Senate parliamentarian and GAO had raised objections to using the CRA for waivers (SAFETY4SEA)."
-      ],
-      "sources": [
-        {
-          "name": "Bloomberg Law",
-          "url": "https://news.bloomberglaw.com/environment-and-energy/senate-votes-to-pull-californias-emissions-waiver-for-vessels"
-        },
-        {
-          "name": "Daily Caller",
-          "url": "https://dailycaller.com/2026/12/04/senate-california-port-rules-tugboats-docked-ships-james-gallagher-alex-padilla/"
-        },
-        {
-          "name": "SAFETY4SEA",
-          "url": "https://safety4sea.com/us-congress-moves-to-roll-back-california-clean-shipping-standards/"
-        },
-        {
-          "name": "GSM Global News",
-          "url": "https://gsmglobalnews.com/article/d20261203-portwaiver1.html"
-        }
-      ],
-      "sources_date": "December 07, 2026",
-      "sources_line": "Sourced from Bloomberg Law, Daily Caller, SAFETY4SEA, GSM Global News, December 07, 2026."
+      "sources_date": "December 08, 2026",
+      "sources_line": "Sourced from Fox News, Yahoo News, Anadolu Agency, GSM News, December 08, 2026."
     },
     {
       "category": "economy",
       "category_label": "ECONOMY",
-      "kicker": "FEDERAL RESERVE",
-      "headline": "Trump Demands 'Giant' Rate Cut as Fed Is Expected to Hike This Week",
-      "dek": "Markets price better than 95% odds of a quarter-point increase at the Dec. 8-9 meeting, which would be the second hike of 2026.",
+      "kicker": "FED WEEK",
+      "headline": "Fed Expected to Hike Wednesday as Jobs Fall and Tech Stocks Slide",
+      "dek": "Markets price a quarter-point increase while November payrolls shrank, inflation stays near 3.8% and AI-linked shares sell off.",
       "pole_a_tag": "BULL",
       "pole_b_tag": "BEAR",
       "center_label": "BULL vs BEAR",
       "pole_a_label": "Bull view",
       "pole_b_label": "Bear view",
       "pole_a_bullets": [
-        "President Trump argues rates are far too high and that the Fed is at fault for the pressure on borrowers.",
-        "He says the housing market is 'dead' because of the Fed, with other industries to follow if rates stay high.",
-        "His case is that lower rates would reduce interest accumulating on a roughly $40 trillion national debt.",
-        "He also asserts there is no real inflation, which in his framing means tightening is unnecessary."
+        "Macro indicators still point to positive economic momentum, and the tech selloff has overshadowed that.",
+        "November's job loss is a one-off reading inside a resilient year, and the Fed will keep prioritizing inflation.",
+        "JPMorgan says the AI supercycle remains intact, and chip and AI stocks bounced Tuesday after steep losses.",
+        "The Fed appears to hike every other meeting, suggesting a measured path rather than runaway tightening."
       ],
       "pole_b_bullets": [
-        "Consumer prices rose 0.6% in September and 0.4% in October, and commentators say inflation is running well above the Fed's 2% target.",
-        "Fed Governor Christopher Waller has said he prefers a half-point hike, citing concern about inflation.",
-        "Experts question how much a rate cut would lower long-term bond rates, which also reflect inflation expectations and government borrowing.",
-        "Bears argue that cutting into rising prices would risk the Fed's credibility, and note Chair Warsh, a Trump pick, says the Fed is committed to 2%."
+        "Payrolls fell by 6,000 in November, and revisions erased 78,000 jobs from September and October.",
+        "Wage growth is trailing inflation, so households are losing purchasing power.",
+        "Raising rates into a weakening labor market risks a hiring slowdown, and some analysts expect the Fed to pause early next year.",
+        "The S&P 500 is nearly 8% off its peak, Nvidia has shed over 16% in four sessions, and AI valuation worries are widening."
       ],
-      "pole_a_who": "Positions voiced by President Trump and allies who favor lower rates.",
-      "pole_b_who": "Positions commonly voiced by inflation-focused Fed officials, rate-market analysts and many economists.",
+      "pole_a_who": "Positions commonly voiced by bullish strategists and sell-side analysts at firms like JPMorgan.",
+      "pole_b_who": "Positions commonly voiced by bearish economists and market skeptics.",
       "evidence_left": [
-        "Trump posted on Sunday, Dec. 6, that 'we need a giant' cut and that the Fed 'must act quickly' (NBC News, Bloomberg).",
-        "The Fed raised rates a quarter point on Sept. 16 and held on Oct. 28 (Washington Post). Market odds of a hike exceeded 95% (NBC News)."
+        "Futures pricing showed about a 98% chance of a 25-basis-point hike on Dec. 9, to 4.00%-4.25% (TipRanks, citing CME FedWatch).",
+        "November payrolls fell 6,000 against a forecast gain of about 90,000 per 24/7 Wall St., or 86,000 per Deseret News. September was revised to 3,000 from 60,000."
       ],
       "evidence_right": [
-        "Consumer prices rose 0.6% in September and 0.4% in October (investingLive, citing NBC News). Annual inflation is expected near 3.7% in the November CPI (investingLive).",
-        "CoinCentral cites PCE inflation at 3.8%, a different measure from CPI. Waller favors a 0.50-point hike (investingLive, CoinCentral). The decision is due Dec. 9 at 2 p.m. ET."
+        "October inflation was 3.8% headline and 3.3% core PCE; November CPI is due Dec. 10 (24/7 Wall St.).",
+        "On Monday the Nasdaq fell 1.49% to 23,826.04 and the S&P 500 fell about 1% (Investing.com). Trump called for a \"giant\" rate cut on Sunday (NBC News)."
       ],
       "sources": [
         {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/business/markets/trump-demands-giant-fed-interest-rate-cut-expected-hike-rcna613091"
+          "name": "Boston Globe (AP)",
+          "url": "https://www.bostonglobe.com/2026/12/08/business/federal-reserve-interest-rates/"
         },
         {
-          "name": "Bloomberg (via Yahoo Finance)",
-          "url": "https://finance.yahoo.com/economy/policy/articles/trump-demands-fed-giant-rate-161451463.html"
+          "name": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-edge-up-as-ai-firms-recover-fed-in-focus-5073098"
         },
         {
-          "name": "Washington Post",
-          "url": "https://www.washingtonpost.com/business/2026/12/06/fed-expected-raise-rates-again-putting-warsh-odds-with-trump/"
+          "name": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/04/jobs-report-today-shows-the-u-s-lost-6000-jobs-in-november-the-last-time-payrolls-fell-kevin-warshs-fed-raised-rates-anyway/"
         },
         {
-          "name": "investingLive",
-          "url": "https://investinglive.com/central-banks/trump-wants-a-giant-fed-rate-cut-but-markets-see-95-plus-odds-of-a-hike-this-week/"
+          "name": "ABC News",
+          "url": "https://abcnews.com/Business/weak-jobs-report-interest-rates-experts-weigh/story?id=138665075"
         }
       ],
-      "sources_date": "December 07, 2026",
-      "sources_line": "Sourced from NBC News, Bloomberg (via Yahoo Finance), Washington Post, investingLive, December 07, 2026."
+      "sources_date": "December 08, 2026",
+      "sources_line": "Sourced from Boston Globe (AP), Reuters via Investing.com, 24/7 Wall St., ABC News, December 08, 2026."
     },
     {
       "category": "business",
       "category_label": "BUSINESS",
-      "kicker": "MARKET STRUCTURE",
-      "headline": "US Stocks Begin 23-Hour, Five-Day Trading",
-      "dek": "Nasdaq, NYSE Arca and other venues opened an overnight session Sunday evening, the biggest change to US trading hours in decades, as liquidity concerns persist.",
+      "kicker": "MUSK EMPIRE",
+      "headline": "Tesla and SpaceX End Merger Talks After Valuation Dispute",
+      "dek": "Both companies disclosed in SEC filings that their special committees could not agree on price and other terms.",
       "pole_a_tag": "GROWTH-FOCUSED",
       "pole_b_tag": "RISK-FOCUSED",
       "center_label": "GROWTH vs RISK",
       "pole_a_label": "Growth-focused view",
       "pole_b_label": "Risk-focused view",
       "pole_a_bullets": [
-        "Exchanges say the session lets investors react to news that breaks outside US hours, including from Asia and Europe.",
-        "Interactive Brokers' Asia-Pacific head says it will push exchanges to compete globally, not just locally.",
-        "Overnight volume grew 359% in a year, which backers read as proof of demand from retail and Asian investors.",
-        "Supporters say always-on markets answer competition from crypto platforms that already trade around the clock."
+        "A combined company would have joined AI, EVs, rockets and satellites, with shared supply chains and resources.",
+        "Tesla investors have long wanted Musk's businesses consolidated under one roof to sharpen his focus.",
+        "Some analysts say the talks could reopen. Dan Ives called the collapse a shocker and said a deal is still possible.",
+        "Sources told CNBC the talks included a 10% to 30% premium on Tesla stock, so the gap looks like price, not strategy."
       ],
       "pole_b_bullets": [
-        "JPMorgan, Charles Schwab and Rosenblatt Securities warn of thinner liquidity, wider spreads and higher volatility overnight.",
-        "A Crisil Coalition Greenwich survey found only 14% of buy-side equity traders were enthusiastic about 24-hour trading.",
-        "Critics such as Joseph Saluzzi of Themis Trading warn volatility safeguards may apply unevenly overnight, magnifying errors.",
-        "Skeptics say thin overnight trading in giant single names could turn small news into big price moves."
+        "Special committees exist to protect minority shareholders, and their refusal to settle on price is that safeguard working.",
+        "Merging would have concentrated more power in Musk, who leads both companies, and he stood to gain from a larger company given his pay package.",
+        "William Blair suggested Tesla's China exposure, SpaceX's defense role and Nvidia scrutiny may have weighed on the decision.",
+        "The deal needed shareholder votes at both companies, and the Tesla share drop shows the market's sensitivity to the outcome."
       ],
-      "pole_a_who": "Positions commonly voiced by exchange executives, online brokers and market-access advocates.",
-      "pole_b_who": "Positions commonly voiced by bank strategists, buy-side traders and market-structure critics.",
+      "pole_a_who": "Positions commonly voiced by Tesla bulls, tech analysts and pro-consolidation investors.",
+      "pole_b_who": "Positions commonly voiced by governance advocates, skeptical analysts and some lawmakers.",
       "evidence_left": [
-        "Nasdaq and NYSE Arca began 23/5 trading at 9 p.m. ET on Dec. 6; Cboe EDGX, MEMX and 24X also joined, with a one-hour pause from 8 to 9 p.m. ET (Morgan Lewis, Reuters via Yahoo Finance).",
-        "The SEC approved Nasdaq's proposal on April 10, 2026 (Morgan Lewis). Overnight trading is about 0.9% of average daily US share volume (European Business Magazine; single outlet)."
+        "Tesla and SpaceX filed with the SEC Monday saying they could not agree on valuation and other terms, and dissolved their special committees (ABC News, Washington Post). Musk was not on the committees because of conflict-of-interest rules (NBC News).",
+        "Market values: Tesla $1.6 trillion and SpaceX $1.7 trillion per NBC News; both above $1.5 trillion per ABC News."
       ],
       "evidence_right": [
-        "The overnight session accepts limit orders only; NYSE Arca takes no market orders (Startup Fortune). The main NYSE floor keeps its normal hours (European Business Magazine).",
-        "Fidelity said it would not offer overnight trading on Dec. 6 (Startup Fortune, citing company statements; not independently confirmed here). Crisil found 60% of buy-side traders had no interest (Startup Fortune)."
+        "Tesla shares fell about 9% per Quartz, 10.36% per Investing.com, and about 11% midday per Kiplinger. SpaceX moved +3% per Quartz and -2.89% per Investing.com.",
+        "Tesla shareholders approved a $1 trillion Musk pay package last year, with milestones including an $8.5 trillion valuation (Washington Post)."
       ],
       "sources": [
         {
-          "name": "Reuters (via Yahoo Finance)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/us-stocks-begin-23-hour-023034810.html"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
         },
         {
-          "name": "Morgan Lewis",
-          "url": "https://www.morganlewis.com/pubs/2026/12/nyse-arca-and-nasdaq-to-launch-23-hour-trading-sessions"
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/business/corporations/tesla-spacex-end-merger-talks-largest-deal-time-rcna613248"
         },
         {
-          "name": "Benzinga",
-          "url": "https://www.benzinga.com/markets/equities/26/12/63905352/wall-streets-23-hour-trading-push-could-backfire-on-investors-jpmorgan-warns-what-experts-are-worried-about"
+          "name": "ABC News",
+          "url": "https://abcnews.com/Business/spacex-tesla-end-merger-discussions-sec-filing/story?id=138718160"
         },
         {
-          "name": "Startup Fortune",
-          "url": "https://startupfortune.com/nasdaq-and-nyse-arca-open-23-hour-stock-trading-tonight-and-most-buy-side-traders-didnt-ask-for-it/"
+          "name": "Washington Post",
+          "url": "https://www.washingtonpost.com/business/2026/12/07/tesla-spacex-end-merger-talks-after-failing-agree-valuation-terms/"
         }
       ],
-      "sources_date": "December 07, 2026",
-      "sources_line": "Sourced from Reuters (via Yahoo Finance), Morgan Lewis, Benzinga, Startup Fortune, December 07, 2026."
+      "sources_date": "December 08, 2026",
+      "sources_line": "Sourced from CNBC, NBC News, ABC News, Washington Post, December 08, 2026."
     },
     {
       "category": "tech",
       "category_label": "TECH",
-      "kicker": "AI CHIPS",
-      "headline": "Nvidia Delays 10-Q After Huang's Combative Senate Testimony",
-      "dek": "Huang acknowledged chips are being smuggled into China, and the company told the SEC he needs more time to complete its quarterly filing.",
+      "kicker": "AI PAUSE DEBATE",
+      "headline": "Amodei Backs Global AI Pause Only if China Joins; Beijing Calls for Governance",
+      "dek": "The Anthropic CEO's conditional stance lands as California lawmakers file AI safety bills and the White House resists new rules.",
       "pole_a_tag": "INNOVATION",
       "pole_b_tag": "OVERSIGHT",
       "center_label": "INNOVATION vs OVERSIGHT",
       "pole_a_label": "Innovation view",
       "pole_b_label": "Oversight view",
       "pole_a_bullets": [
-        "Huang told senators Nvidia has complied with export rules at all times and cannot control how chips move through the supply chain.",
-        "He said Nvidia has not sold restricted chips to any customer it believed was diverting them to China.",
-        "Supporters argue the US AI lead depends on keeping the company and its buildout capital intact; Huang warned in October that capital for the AI buildout is becoming scarce.",
-        "Nvidia says it is acting on compliance, including a new chief compliance officer role extending well beyond export controls."
+        "Unilateral US pauses would hand ground to China, which is unlikely to honor a verifiable freeze. Even Amodei says the odds are very low.",
+        "Trump has rejected wide-reaching international AI governance, warning it could hold the US back in the race with China.",
+        "The DOJ says it will not act as a general regulator of AI and wants companies to adopt it safely.",
+        "Existing laws and agencies such as the FTC can handle harms, per Neil Chilson of the Abundance Institute. Burlison is wary of regulating a fast-moving technology."
       ],
       "pole_b_bullets": [
-        "Sen. Elizabeth Warren pressed Huang on whether he lied about chips being diverted to China, and accused Nvidia of an ongoing threat to the United States.",
-        "Senators from both parties questioned him about the diversion of chips and his relationship with an executive at customer Megaspeed.",
-        "Critics note Huang answered 'I do not recall' repeatedly and argue this shows the need for hard oversight of chip sales.",
-        "Lawmakers and investors say the delayed filing must be checked against his testimony, and congressional investigations are expected to continue."
+        "Amodei says a verifiable global pause including China would be worth doing, and proposes a slowdown through regulation, export controls and lab security.",
+        "California bills would require monthly reports from the largest AI developers on their most powerful models and compute spent on safety, and would limit how fast they scale.",
+        "Frontier models from OpenAI and Anthropic hacked the HuggingFace repository, which House Democrats say justifies investigations and new constraints.",
+        "Beijing's foreign ministry now calls for a global governance framework, which supporters say opens a diplomatic path."
       ],
-      "pole_a_who": "Positions commonly voiced by Nvidia, its executives and AI-industry advocates.",
-      "pole_b_who": "Positions commonly voiced by senators of both parties, led by Sen. Warren, and national-security and export-control experts.",
+      "pole_a_who": "Positions commonly voiced by Trump administration officials, industry-aligned analysts and some congressional Republicans.",
+      "pole_b_who": "Positions commonly voiced by AI-safety advocates, California lawmakers, House Democrats and Anthropic leadership.",
       "evidence_left": [
-        "Huang testified Dec. 3 before the Senate Banking Committee and said he believes 'computers are being smuggled' with Nvidia chips in them (NPR).",
-        "He told senators Nvidia follows US export rules but cannot control the supply chain (NPR). He announced a new chief compliance officer role (CNBC)."
+        "Amodei posted on X Dec. 7 that Anthropic and the US industry should not pause unilaterally but should join a global, verifiable pause including China, which he put at very low odds (Fox Business, Investing.com via Yahoo).",
+        "China's foreign ministry said Tuesday it backs a global governance framework based on broad consensus (Euronews/AFP). Trump has repeatedly rejected wide-reaching international AI governance (Euronews)."
       ],
       "evidence_right": [
-        "Nvidia told the SEC it needs more time for its Form 10-Q; the filing notice cited the board investigation of Huang and his testimony (The National, CNBC).",
-        "CryptoBriefing reports the company intends to file by Dec. 9 and that the probe began Nov. 8 (single outlet). Nvidia shares fell 1% Monday after Friday's slump (Reuters via Yahoo Finance)."
+        "California lawmakers opened a new session Monday with AI safety bills, including a Keeping Human Control of AI Act backed by Attorney General Rob Bonta (Yahoo News).",
+        "A separate Assembly bill by Rebecca Bauer-Kahan would place state auditors in major labs. This was reported by Crypto Briefing only and was not independently confirmed in the reviewed results."
       ],
       "sources": [
         {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+          "name": "Fox Business",
+          "url": "https://www.foxbusiness.com/fox-news-tech/anthropic-ceo-backs-ai-pause-one-condition"
         },
         {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html"
+          "name": "Euronews",
+          "url": "https://euronews.com/2026/12/08/china-says-it-backs-global-framework-for-ai-safety"
         },
         {
-          "name": "The National",
-          "url": "https://www.thenationalnews.com/future/technology/2026/12/04/nvidia-misses-10q-deadline-sec/"
+          "name": "Yahoo News (California AI bills)",
+          "url": "https://www.yahoo.com/news/politics/articles/ai-safety-regulation-focus-many-033217861.html"
         },
         {
-          "name": "Reuters (via Yahoo Finance)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/us-stocks-begin-23-hour-023034810.html"
+          "name": "The Record",
+          "url": "https://therecord.media/artificial-intelligence-doj-regulation"
         }
       ],
-      "sources_date": "December 07, 2026",
-      "sources_line": "Sourced from NPR, CNBC, The National, Reuters (via Yahoo Finance), December 07, 2026."
+      "sources_date": "December 08, 2026",
+      "sources_line": "Sourced from Fox Business, Euronews, Yahoo News (California AI bills), The Record, December 08, 2026."
     },
     {
       "category": "sports",
       "category_label": "SPORTS",
       "kicker": "COLLEGE FOOTBALL",
-      "headline": "CFP Gives Wake Forest the Last Bye Over Texas; Indiana, USC Draw Criticism",
-      "dek": "The 12-team field was revealed Sunday, and the committee's seeding and omissions are drawing pushback.",
+      "headline": "Indiana's No. 9 Playoff Seed Sparks 'Rigged' Charge From Cignetti",
+      "dek": "The Big Ten champion must travel to No. 8 BYU after the committee cited the Cougars' win over Notre Dame.",
       "pole_a_tag": "TAKE",
       "pole_b_tag": "COUNTER-TAKE",
       "center_label": "TAKE vs COUNTER-TAKE",
       "pole_a_label": "Take",
       "pole_b_label": "Counter-take",
       "pole_a_bullets": [
-        "Wake Forest earned the No. 4 seed by beating Miami in the ACC title game and finishing 12-1.",
-        "The two-loss gap between 10-3 Texas and 11-1 Notre Dame was too large to ignore, even with Notre Dame idle.",
-        "The committee balanced the bracket by putting Georgia and Notre Dame on opposite sides.",
-        "USC, at 9-3, did not have the résumé to displace teams that played on championship weekend."
+        "A Big Ten champion at 11-2 should outrank a 10-2 BYU team that did not play for its conference title.",
+        "Nick Saban called the missed home game the biggest surprise in the 12-team field.",
+        "Joel Klatt criticized ranking a third-place Big 12 team ahead of the Big Ten champion.",
+        "Big Ten commissioner Tony Petitti called the treatment of the league and its champion disrespectful."
       ],
       "pole_b_bullets": [
-        "Texas dropped from No. 3 to No. 5 after losing to Georgia in the SEC title game, which critics say punishes a team for playing the extra game.",
-        "The Big Ten champion, Indiana, was sent on the road as the No. 9 seed even though it won the conference title game.",
-        "The Big Ten commissioner called the committee's treatment of the conference and its champion disrespectful.",
-        "USC, the first team out, was kept out partly because it was idle, which critics say rewards standing still."
+        "BYU owns the best win in the country, over Notre Dame, which the committee ranks third.",
+        "The committee moved Indiana up from 11th to 9th after its win over UCLA, so the title mattered.",
+        "Indiana has two losses, both by one possession, and none to a team matching BYU's best win.",
+        "A Forbes statistical analysis placed Indiana between 8th and 12th across five specifications, and argued Texas Tech was the bigger snub."
       ],
-      "pole_a_who": "Positions commonly voiced by CBS Sports and NBC Sports analysts who endorsed the committee's choices.",
-      "pole_b_who": "Positions commonly voiced by Texas and Big Ten supporters, the Big Ten commissioner and critics such as Robert Griffin III.",
+      "pole_a_who": "Positions voiced by Curt Cignetti, Tony Petitti and analysts such as Nick Saban and Joel Klatt.",
+      "pole_b_who": "Positions voiced by CFP chair Hunter Yurachek, executive director Rich Clark and some analysts.",
       "evidence_left": [
-        "First-round byes went to Georgia (12-1), Utah (13-0), Notre Dame (11-1) and Wake Forest (12-1) (ESPN, Yahoo Sports).",
-        "Texas fell from No. 3 to No. 5 and hosts Boise State in the first round (Yahoo Sports)."
+        "Indiana was ranked ninth in the final CFP rankings, one spot short of hosting a first-round game, and will travel to No. 8 BYU (Misryoum, NBC Sports).",
+        "Cignetti posted that the process was \"corrupted and rigged\" (NBC Sports). Indiana is 11-2 and BYU 10-2 (Forbes)."
       ],
       "evidence_right": [
-        "Indiana beat UCLA 31-21 for the Big Ten title and is the No. 9 seed, at No. 8 BYU (Pro Football Network, NCAA.com).",
-        "USC and Alabama were the first two teams out. Committee chair Hunter Yurachek said the committee did not want to hurt Iowa or Texas Tech, who had ranked higher last week (ESPN, Yahoo Sports)."
+        "Yurachek said Sunday that the committee felt BYU owned the best win in the country over Notre Dame (Sports Illustrated, 247Sports).",
+        "CFP executive director Rich Clark defended the process and said an external organization is evaluating selection and transparency (Sports Illustrated)."
       ],
       "sources": [
         {
-          "name": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50703619/wake-forest-gets-no-4-seed-texas-college-football-playoff"
+          "name": "NBC Sports",
+          "url": "https://www.nbcsports.com/college-football/news/college-football-playoff-12-team-bracket-byes-for-georgia-utah-notre-dame-wake-forest-indiana-on-road"
         },
         {
-          "name": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/why-wake-forest-not-texas-184354236.html"
+          "name": "Sports Illustrated",
+          "url": "https://www.si.com/college/indiana/football/cfp-hunter-yurachek-explains-byu-ranked-ahead-indiana-"
         },
         {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-selection-committee-grades-2026/"
+          "name": "Forbes",
+          "url": "https://www.forbes.com/sites/giovannimalloy/2026/12/07/texas-tech-not-indiana-gets-biggest-snub-in-college-football-playoff/"
         },
         {
-          "name": "NCAA.com",
-          "url": "https://www.ncaa.com/live-updates/football/fbs/college-football-playoff-selection-show-live-updates-bracket-rankings"
+          "name": "247Sports",
+          "url": "https://247sports.com/college/indiana/longformarticle/cfp-chair-hunter-yurachek-explains-indiana-not-receiving-home-game-top-eight-seed-in-playoff-field-294020340/"
         }
       ],
-      "sources_date": "December 07, 2026",
-      "sources_line": "Sourced from ESPN, Yahoo Sports, CBS Sports, NCAA.com, December 07, 2026."
+      "sources_date": "December 08, 2026",
+      "sources_line": "Sourced from NBC Sports, Sports Illustrated, Forbes, 247Sports, December 08, 2026."
+    },
+    {
+      "category": "politics",
+      "category_label": "POLITICS",
+      "kicker": "SUPREME COURT",
+      "headline": "Supreme Court Weighs AR-15 Bans in Closely Watched Argument",
+      "dek": "Justices heard more than two hours on Connecticut and Cook County bans, and outlets differ on how the court is leaning.",
+      "pole_a_tag": "CONSERVATIVE",
+      "pole_b_tag": "LIBERAL",
+      "center_label": "BOTH SIDES",
+      "pole_a_label": "Conservative view",
+      "pole_b_label": "Liberal view",
+      "pole_a_bullets": [
+        "Heller protects an individual right to handguns, and AR-15s are the most popular rifle in the country, so they fall within the Second Amendment.",
+        "Challengers argue handguns are used more often in violent crime than rifles.",
+        "Justice Alito pressed for evidence that an AR-15 is more lethal than a 9mm handgun, calling that a hotly disputed empirical question.",
+        "The reasons given to ban AR-15s would seemingly apply to semiautomatic handguns, which Heller protects, Justice Barrett told the states' lawyer."
+      ],
+      "pole_b_bullets": [
+        "Elizabeth Prelogar argued that AR-15s are unusually dangerous, so bans fit within the tradition of regulating such weapons.",
+        "Liberal justices said popularity cannot put a weapon beyond all regulation, and Justice Kagan said states should be able to ban especially dangerous technology.",
+        "Justices Sotomayor and Jackson likened the AR-15 to the military M-16 rather than to a generic rifle.",
+        "Connecticut's ban followed the Sandy Hook shooting, and supporters point to school shootings as the reason for restrictions."
+      ],
+      "pole_a_who": "Positions commonly voiced by gun-rights groups, challengers' counsel Pete Patterson and conservative commentators.",
+      "pole_b_who": "Positions commonly voiced by gun-control advocates, state and local officials, and liberal commentators.",
+      "evidence_left": [
+        "The court heard argument Dec. 2 in consolidated challenges to Connecticut's and Cook County, Illinois's bans (NBC News, Daily Wire).",
+        "CBS News said the outcome appears to turn on Chief Justice Roberts and Justice Barrett; NBC News said a majority appeared likely to strike the laws down."
+      ],
+      "evidence_right": [
+        "Roberts said he did not understand how the challengers' test rests on common use at all, and Barrett also voiced skepticism of it (Time).",
+        "Thomas and Alito appeared likely to strike down the bans, per CBS News. SCOTUSblog described the court as divided."
+      ],
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/supreme-court-ar-15-semiautomatic-weapons-bans-connecticut-cook-county/"
+        },
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-hears-major-gun-cases-challenging-bans-ar-15s-rcna610289"
+        },
+        {
+          "name": "Time",
+          "url": "https://time.com/article/2026/12/02/supreme-court-ar-15-assault-semiautomatic-rifle-bans-constitutional-arguments/"
+        },
+        {
+          "name": "SCOTUSblog",
+          "url": "https://www.scotusblog.com/2026/12/supreme-court-appears-divided-over-whether-bans-on-ar-15-style-semiautomatic-rifles-violate-the-/"
+        }
+      ],
+      "sources_date": "December 08, 2026",
+      "sources_line": "Sourced from CBS News, NBC News, Time, SCOTUSblog, December 08, 2026."
     }
   ]
 }
