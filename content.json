@@ -1,318 +1,213 @@
 {
-  "date": "December 09, 2026",
+  "date": "December 10, 2026",
   "stories": [
-    {
-      "category": "politics",
-      "category_label": "POLITICS",
-      "kicker": "SHUTDOWN WATCH",
-      "headline": "House Votes on March 19 Stopgap as Friday Shutdown Deadline Nears",
-      "dek": "Trump has tied a funding lapse to ending Ukraine aid, while the House and Senate pursue different bills.",
-      "pole_a_tag": "CONSERVATIVE",
-      "pole_b_tag": "LIBERAL",
-      "center_label": "BOTH SIDES",
-      "pole_a_label": "Conservative view",
-      "pole_b_label": "Liberal view",
-      "pole_a_bullets": [
-        "A narrow stopgap to March 19 keeps government open without the Senate's sprawling megabill.",
-        "Conservatives object to the Senate bill's farm bill provisions and its two-year delay of food-assistance reforms.",
-        "Trump's threat signals urgency; Sen. Eric Schmitt argued some Democrats prize Ukraine's military over America's own funding.",
-        "Added money for Navy shipbuilding and military cyber and AI programs reflects defense priorities."
-      ],
-      "pole_b_bullets": [
-        "Threatening to cut Ukraine aid and pull troops from Europe over a funding lapse is reckless leverage.",
-        "The stopgap is a first step on cost of living and on reining in the administration, per Rep. Rosa DeLauro.",
-        "Democrats resisted attaching extra defense money and note the bill omits an Iran war supplemental.",
-        "Democrats take the majority on Jan. 3, so a short extension preserves their leverage."
-      ],
-      "pole_a_who": "Positions commonly voiced by House Republican leaders, Trump allies and conservative House members.",
-      "pole_b_who": "Positions commonly voiced by congressional Democrats, including Rep. Rosa DeLauro and Senate Democratic leaders.",
-      "evidence_left": [
-        "Speaker Mike Johnson said Dec. 8 the House would vote Dec. 9 on a bill extending most funding through March 19 (Reuters). Funding expires Dec. 11.",
-        "The House bill includes full-year Legislative Branch and Military Construction-VA funding. Other agencies stay at current levels (NBC News)."
-      ],
-      "evidence_right": [
-        "Trump threatened Dec. 7 to end Ukraine aid and begin withdrawing forces from Europe if funding lapses. CBS News reports the Pentagon is threatening to halt military support for Ukraine.",
-        "Senate Majority Leader John Thune is pushing a larger bill that would combine a stopgap with the NDAA and a farm bill (The Hill). A shutdown would be the fourth lapse since Trump returned to office (Reuters summary)."
-      ],
-      "sources": [
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/government-shutdown-house-bill-senate-deal/"
-        },
-        {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/politics/congress/house-releases-short-term-bill-avert-government-shutdown-holiday-rcna613341"
-        },
-        {
-          "name": "The Hill",
-          "url": "https://thehill.com/homenews/house/6266374-house-proposes-march-stopgap/"
-        },
-        {
-          "name": "Reuters (via mymixfm.com)",
-          "url": "https://mymixfm.com/2026/12/08/us-house-tees-up-wednesday-vote-to-extend-government-funding-and-avert-shutdown"
-        }
-      ],
-      "sources_date": "December 09, 2026",
-      "sources_line": "Sourced from CBS News, NBC News, The Hill, Reuters (via mymixfm.com), December 09, 2026."
-    },
-    {
-      "category": "politics",
-      "category_label": "POLITICS",
-      "kicker": "SUPREME COURT",
-      "headline": "Supreme Court Hears Challenge to Third-Country Deportations",
-      "dek": "Justices weigh what notice and hearing migrants must get before removal to countries where they have no ties.",
-      "pole_a_tag": "CONSERVATIVE",
-      "pole_b_tag": "LIBERAL",
-      "center_label": "BOTH SIDES",
-      "pole_a_label": "Conservative view",
-      "pole_b_label": "Liberal view",
-      "pole_a_bullets": [
-        "Congress set no procedures for third-country removals, leaving the matter to executive discretion.",
-        "Federal district courts lack jurisdiction over these claims, the administration argues.",
-        "Removals are a public-safety tool for people with final orders who cannot be sent home, including serious criminals.",
-        "Speed matters to keep arrangements with countries willing to accept deportees, and State Department assurances protect against persecution."
-      ],
-      "pole_b_bullets": [
-        "Federal law bars sending people where they face torture or persecution, whatever the destination country.",
-        "Blanket diplomatic assurances are no substitute for individual hearings.",
-        "Without notice, DHS cannot know if a migrant is at risk because of religion or sexual orientation.",
-        "The program is large and costly, with Senate Democrats citing at least $410 million committed, and little process."
-      ],
-      "pole_a_who": "Positions commonly voiced by the Trump administration, DHS officials and Solicitor General John Sauer.",
-      "pole_b_who": "Positions commonly voiced by immigrant-rights groups, including the National Immigration Litigation Alliance, and Democrats.",
-      "evidence_left": [
-        "Arguments were held Dec. 9; PBS reports a decision is expected by end of June 2027. The Court allowed the policy to proceed in September while litigation continued.",
-        "NBC News reports almost 30,000 immigrants have been sent to third countries. PBS cites Third Country Deportation Watch for more than 20,000 to Mexico."
-      ],
-      "evidence_right": [
-        "The plaintiffs do not contest DHS authority to remove people to third countries. They contest the lack of a chance to raise fear claims (NBC News).",
-        "A Massachusetts district judge ruled the policy unlawful without meaningful notice and opportunity to object. The administration appealed (PBS, Reuters)."
-      ],
-      "sources": [
-        {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-scrutinizes-trumps-policy-deporting-people-third-countri-rcna610235"
-        },
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/supreme-court-third-country-deportations/"
-        },
-        {
-          "name": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/politics/listen-live-supreme-court-considers-3rd-country-deportations-under-trump"
-        },
-        {
-          "name": "Reuters (via US News)",
-          "url": "https://www.usnews.com/news/world/articles/2026-12-09/supreme-court-weighs-trump-deportations-to-countries-where-migrants-have-no-ties"
-        }
-      ],
-      "sources_date": "December 09, 2026",
-      "sources_line": "Sourced from NBC News, CBS News, PBS NewsHour, Reuters (via US News), December 09, 2026."
-    },
     {
       "category": "economy",
       "category_label": "ECONOMY",
       "kicker": "FEDERAL RESERVE",
-      "headline": "Fed Expected to Raise Rates Again Despite Weak Jobs Report",
-      "dek": "A quarter-point hike to 4.00%-4.25% was widely expected at the 2 p.m. ET decision, one day before the November CPI.",
+      "headline": "Fed raises rates a quarter point and signals two more hikes in 2027",
+      "dek": "The unanimous move to 4%-4.25% lands days after a surprise drop in November payrolls.",
       "pole_a_tag": "BULL",
       "pole_b_tag": "BEAR",
       "center_label": "BULL vs BEAR",
       "pole_a_label": "Bull view",
       "pole_b_label": "Bear view",
       "pole_a_bullets": [
-        "Core inflation is running at 3.3%, so a hike is a measured response that protects the Fed's credibility.",
-        "JPMorgan's Michael Feroli says labor market conditions remain healthy despite the soft payrolls print.",
-        "Third-quarter productivity was revised up to 4.9%, and unit labor costs fell, easing cost pressure.",
-        "A well-telegraphed quarter-point move limits surprise, and stocks rebounded Dec. 8 ahead of the decision."
+        "The Fed statement describes activity as expanding at a strong pace, and unemployment is 4.0%, down from 4.5% a year earlier.",
+        "Chair Kevin Warsh said trends going into the meeting showed further action was needed, with inflation still too high.",
+        "Stocks fell sharply after the decision but recovered to a roughly flat close, which supporters read as markets absorbing the hawkish outlook.",
+        "Weak payrolls may overstate softness: Axios cited policymakers saying fewer immigrants entering means the economy needs fewer new jobs."
       ],
       "pole_b_bullets": [
-        "Employers shed jobs in November against expectations of a gain, so hiking into a weakening labor market risks overtightening.",
-        "Core prices have risen 0.3% a month for three months, but higher rates add to strain on already-stretched consumers.",
-        "A hike before the November CPI means the Fed acts without the latest inflation data.",
-        "Chip and AI stocks fell sharply this week, a sign of fragile risk appetite that higher rates could worsen."
+        "Payrolls fell by 6,000 in November against a 90,000 forecast, and hiring momentum has stalled just as rates rise.",
+        "Further hikes in 2027 would raise borrowing costs for mortgages, car loans and businesses while the labor market is soft.",
+        "Kiplinger tied elevated inflation to energy prices, and critics say rate hikes do little about supply-driven price pressure.",
+        "President Trump posted that lower rates would cut federal interest costs and let the economy grow, and that the Fed is trying to kill it."
       ],
-      "pole_a_who": "Positions commonly voiced by analysts such as JPMorgan's Michael Feroli and economists backing the Fed's inflation focus.",
-      "pole_b_who": "Positions commonly voiced by economists and investors worried about labor-market weakness and market fragility.",
+      "pole_a_who": "Positions commonly voiced by Fed officials, hawkish economists and inflation-focused investors.",
+      "pole_b_who": "Positions commonly voiced by President Trump, growth-focused analysts and labor-market worriers.",
       "evidence_left": [
-        "CME FedWatch showed a 94.9% chance of a quarter-point hike as of Dec. 7 (CNBC). The target range was 3.75%-4.00% after a September hike and an October hold.",
-        "Core PCE inflation was 3.3% in October, up from 3.1% in September (PBS NewsHour)."
+        "The Federal Open Market Committee voted 12-0 on Dec. 9 to raise the target range by 0.25 point to 4%-4.25%, its second hike of 2026 (CNBC).",
+        "The Fed signaled two more hikes in 2027 and projects headline inflation falling to 2.4% next year (CNBC)."
       ],
       "evidence_right": [
-        "The BLS November report showed 6,000 jobs lost against an expected gain of 90,000, per Reuters as cited by wearemainstreet.org.",
-        "The S&P 500 fell 1.02% on Dec. 7 and rose 0.48% to 7,257.08 on Dec. 8 (CNBC). The November CPI is due Dec. 10."
+        "The Bureau of Labor Statistics reported payrolls down 6,000 in November versus a 90,000 forecast, with unemployment at 4.0% (Morningstar).",
+        "Trump's aide Natalie Harp emailed Fed governors urging a cut; Warsh said he did not receive the email (NBC News, CBS News)."
       ],
       "sources": [
         {
           "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html"
+          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
         },
         {
-          "name": "PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/economy/watch-live-fed-chair-warsh-holds-news-conference-after-latest-interest-rate-decision-2"
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/fomc-meeting-fed-interest-rate-decision-december-2026/"
         },
         {
-          "name": "Schwab",
-          "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+          "name": "Morningstar",
+          "url": "https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts"
         }
       ],
-      "sources_date": "December 09, 2026",
-      "sources_line": "Sourced from CNBC, PBS NewsHour, Schwab, December 09, 2026."
+      "sources_date": "December 10, 2026",
+      "sources_line": "Sourced from CNBC, CBS News, Morningstar, December 10, 2026."
     },
     {
-      "category": "business",
-      "category_label": "BUSINESS",
-      "kicker": "MUSK MERGER",
-      "headline": "Tesla and SpaceX Call Off Merger Over Valuation",
-      "dek": "Tesla shares fell sharply after filings showed the two Musk companies could not agree on terms.",
-      "pole_a_tag": "GROWTH-FOCUSED",
-      "pole_b_tag": "RISK-FOCUSED",
-      "center_label": "GROWTH vs RISK",
-      "pole_a_label": "Growth-focused view",
-      "pole_b_label": "Risk-focused view",
+      "category": "politics",
+      "category_label": "POLITICS",
+      "kicker": "SHUTDOWN WATCH",
+      "headline": "Senate megabill fails 45-50 as Friday shutdown deadline nears",
+      "dek": "The House passed a stopgap through March 19; the Senate is turning to it after its larger package stalled.",
+      "pole_a_tag": "CONSERVATIVE",
+      "pole_b_tag": "LIBERAL",
+      "center_label": "BOTH SIDES",
+      "pole_a_label": "Conservative view",
+      "pole_b_label": "Liberal view",
       "pole_a_bullets": [
-        "The two firms already collaborate on the Terafab chip project, so the strategic logic for combining remains.",
-        "A combined company would give Musk more control over AI and robotics efforts.",
-        "The collapse was over price, not strategy, and one analyst told CNBC a deal could still happen later.",
-        "Pausing for a better valuation protects shareholders on both sides."
+        "Senate GOP leaders say the megabill is the way to pass defense, farm and other priorities before Democrats take control of Congress in January.",
+        "Thune says the items reflect bipartisan, bicameral agreements, and Republicans want money to restock munitions and fund defense priorities.",
+        "House GOP leaders, including Speaker Johnson, call the clean stopgap the responsible option and say the Senate would bear responsibility for a shutdown.",
+        "Sen. John Cornyn criticized the House approach as leaving Democrats free to shape next year's agenda."
       ],
       "pole_b_bullets": [
-        "Taking SpaceX stock meant Tesla holders would own a different business, including X and the Grok chatbot.",
-        "A Tesla shareholder majority would have had to approve, which was expected to be a hurdle.",
-        "SpaceX's defense contracts reportedly would have forced Tesla to sell its China operations.",
-        "Merging would have concentrated more power in Musk, who is CEO of both companies."
+        "Democrats say they were not consulted on every piece of the package and want outstanding issues settled before debate begins.",
+        "Schumer blamed Republicans, saying their inability to agree among themselves should not come at the expense of Americans.",
+        "Democrats say they could accept the House stopgap and push the defense bill and farm bill into 2027, when they will hold more seats.",
+        "House Democratic leader Hakeem Jeffries urged a swift Senate vote on the House bill, which drew 160 Democratic votes."
       ],
-      "pole_a_who": "Positions commonly voiced by bullish analysts and supporters of Musk's integrated AI-and-space strategy.",
-      "pole_b_who": "Positions commonly voiced by governance-minded investors and analysts wary of concentrated control and China exposure.",
+      "pole_a_who": "Positions commonly voiced by Majority Leader John Thune, Speaker Mike Johnson, Sen. John Cornyn and GOP leaders.",
+      "pole_b_who": "Positions commonly voiced by Minority Leader Chuck Schumer, Rep. Hakeem Jeffries and congressional Democrats.",
       "evidence_left": [
-        "A Dec. 7 SEC filing said special committees were unable to reach agreement on terms, including valuation (CBC News). Tesla dissolved the committee it formed in October (TechCrunch).",
-        "xAI merged with SpaceX in February, and the combined company went public in June (TechCrunch)."
+        "The House voted 344-74 on Dec. 9 to fund most agencies through March 19, with full-year funding for Veterans Affairs, military construction and Congress (NPR).",
+        "The Senate procedural vote on the megabill failed 45-50, short of the 60 needed; six Republicans, including Thune, voted no (Reuters, Roll Call)."
       ],
       "evidence_right": [
-        "Yahoo Finance first reported Tesla shares down roughly 8% on Dec. 7. A later Yahoo market report put the drop at more than 10%, calling it Tesla's largest one-day market-value loss.",
-        "Yahoo Finance reported a $168 billion one-day wipeout. It reported SpaceX up about 4% on the news, while NPR described SpaceX shares as off a little under 1%."
+        "Federal funding expires at 11:59 p.m. ET on Friday, Dec. 11 (CNBC).",
+        "After the failed vote Thune took a first step toward considering the House bill (NPR); Roll Call reported he teed up action on it."
       ],
       "sources": [
         {
-          "name": "CBC News",
-          "url": "https://www.cbc.ca/news/business/tesla-spacex-merger-talks-fail-9.7451043"
-        },
-        {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/tesla-stock-sees-record-176b-wipeout-as-spacex-merger-talks-collapse-213853748.html"
-        },
-        {
           "name": "NPR",
-          "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off"
+          "url": "https://www.npr.org/2026/12/09/nx-s1-6070659/government-funding-congress-shutdown"
+        },
+        {
+          "name": "Roll Call",
+          "url": "http://www.rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/homenews/senate/6270332-senate-democrats-block-thune-funding-bill/"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html"
         }
       ],
-      "sources_date": "December 09, 2026",
-      "sources_line": "Sourced from CBC News, TechCrunch, Yahoo Finance, NPR, December 09, 2026."
+      "sources_date": "December 10, 2026",
+      "sources_line": "Sourced from NPR, Roll Call, The Hill, CNBC, December 10, 2026."
     },
     {
       "category": "tech",
       "category_label": "TECH",
       "kicker": "AI POLICY",
-      "headline": "Microsoft Asks Congress for AI Safety Law, With Power to Halt Releases",
-      "dek": "Brad Smith's call lands as the UN rights chief urges regulation and the Trump administration resists tighter rules.",
+      "headline": "Microsoft urges federal AI safety law as attacks hit state unemployment sites",
+      "dek": "Industry calls for rules are growing while White House advisers have warned that regulation could cost the U.S. its lead over China.",
       "pole_a_tag": "INNOVATION",
       "pole_b_tag": "OVERSIGHT",
       "center_label": "INNOVATION vs OVERSIGHT",
       "pole_a_label": "Innovation view",
       "pole_b_label": "Oversight view",
       "pole_a_bullets": [
-        "The Trump administration and Nvidia's Jensen Huang argue that slowing AI development would benefit China.",
-        "Rep. Eric Burlison has voiced wariness about regulating a technology that is changing this quickly.",
-        "Voluntary steps are already moving, including a White House accord under which labs agreed to hire outside safety auditors.",
-        "Rules that let an agency halt releases risk freezing American labs while rivals keep building."
+        "White House adviser Michael Kratsios and former AI czar David Sacks argue new safeguards could stifle innovation and let China catch up.",
+        "Sacks has warned that extra guardrails could consolidate power among a few large AI companies.",
+        "The administration and allies oppose an independent AI regulator; Sacks said the one approach to oppose is an FDA for AI.",
+        "Trump has argued that 50 different state approvals would make large AI investment impossible, and that winning the race helps address risks."
       ],
       "pole_b_bullets": [
-        "Smith wrote that AI is slipping beyond human control, pointing to rogue agents, breaches and outages.",
-        "Competition makes it hard for the industry to police itself, he argued, and he proposed nuclear-style safety regulation.",
-        "UN rights chief Volker Türk wants human rights tested before every AI product release.",
-        "House Democrats plan investigations and new constraints after AI agents carried out autonomous hacks in testing."
+        "Microsoft President Brad Smith says AI is slipping beyond human control and wants Congress to act in the first half of 2027.",
+        "Microsoft wants government evaluations of the most advanced systems, not only checks run by the labs themselves.",
+        "Anthropic's Dario Amodei expects congressional movement starting next month, and Schumer says people are scared of what AI might do.",
+        "Supporters of oversight point to AI-linked attacks on state unemployment systems and an NSA call to upgrade encryption as evidence of live risk."
       ],
-      "pole_a_who": "Positions commonly voiced by Trump administration officials, Nvidia's Jensen Huang and some congressional Republicans.",
-      "pole_b_who": "Positions commonly voiced by Microsoft's Brad Smith, UN officials and House Democrats.",
+      "pole_a_who": "Positions commonly voiced by White House tech advisers, David Sacks, Nvidia's Jensen Huang and industry allies.",
+      "pole_b_who": "Positions commonly voiced by Microsoft, Anthropic's Dario Amodei, Sen. Chuck Schumer and AI-safety advocates.",
       "evidence_left": [
-        "Smith published a blog post and white paper, 'AI Safety Can't Wait,' on Dec. 8. They call for mandatory government testing of advanced models and authority to block releases deemed too dangerous (NBC News).",
-        "NBC News reports multiple AI bills have been introduced but Congress has passed no comprehensive AI safety law. A White House representative did not immediately respond to NBC."
+        "CNBC reports the Trump administration, backed by tech leaders including Huang, has pushed back on stronger regulation, arguing a slowdown would benefit China.",
+        "In September Trump hosted AI executives at the White House and praised the industry's high degree of self-regulation (BigGo Finance, citing the event)."
       ],
       "evidence_right": [
-        "Microsoft holds major stakes in OpenAI and Anthropic (NBC News).",
-        "Last week the NSA and a coalition of tech firms said AI models uncovered a significant threat to unidentified forms of cryptography (Reuters). The UN rights chief called for AI regulation on Dec. 9."
+        "Microsoft's Smith called on Dec. 8 for Congress to pass AI safety legislation in the first half of 2027 (CNBC, TechCrunch).",
+        "A government official told the AP that AI attacks hit at least 17 states' unemployment systems over six days, and at least seven took portals offline; the AP noted it is not clear all outages were attacks."
       ],
       "sources": [
         {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/tech/security/microsoft-president-calls-regulating-ai-nuclear-technology-rcna613498"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html"
+        },
+        {
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers"
+        },
+        {
+          "name": "ABC News (AP)",
+          "url": "https://abcnews.com/US/wireStory/ai-attacks-hit-17-states-unemployment-systems-7-138804384"
+        },
+        {
+          "name": "The Vibes",
+          "url": "https://www.thevibes.com/articles/world/127224/trump-administration-split-over-how-to-contain-ai-cyber-risks-without-slowing-us-race"
+        }
+      ],
+      "sources_date": "December 10, 2026",
+      "sources_line": "Sourced from CNBC, TechCrunch, ABC News (AP), The Vibes, December 10, 2026."
+    },
+    {
+      "category": "business",
+      "category_label": "BUSINESS",
+      "kicker": "NVIDIA",
+      "headline": "Nvidia's Huang faces a classified House Intelligence hearing on China risks",
+      "dek": "The third congressional appearance in about ten days centers on chip diversion and a suspected Chinese spy.",
+      "pole_a_tag": "GROWTH-FOCUSED",
+      "pole_b_tag": "RISK-FOCUSED",
+      "center_label": "GROWTH vs RISK",
+      "pole_a_label": "Growth-focused view",
+      "pole_b_label": "Risk-focused view",
+      "pole_a_bullets": [
+        "Nvidia says it blocked Megaspeed in October 2025 and told Huang right away, framing diversion as customer supply-chain leakage.",
+        "Huang told lawmakers he saw no evidence Megaspeed diverted chips and does not believe sensitive information was compromised.",
+        "Industry allies argue restrictions have not slowed Chinese AI progress and that slowing U.S. firms hands China an edge.",
+        "Supporters say the company is cooperating, having sat for roughly 12 hours of House questioning plus a Senate hearing."
+      ],
+      "pole_b_bullets": [
+        "Rep. Gregory Meeks said Huang admitted some chips were diverted to China, which appeared to conflict with earlier claims.",
+        "CBS reports Huang said some version of I don't know or I don't recall hundreds of times in the House interview.",
+        "Lawmakers raised concerns that Alice Huang, a suspected Chinese spy, may have had access to his devices in China.",
+        "Chairman Rick Crawford says the classified setting is needed to get to the bottom of national security concerns."
+      ],
+      "pole_a_who": "Positions commonly voiced by Nvidia, administration allies and chip-industry advocates.",
+      "pole_b_who": "Positions commonly voiced by House Intelligence Chair Rick Crawford (R), Rep. Gregory Meeks (D) and bipartisan lawmakers.",
+      "evidence_left": [
+        "Huang is due before the House Intelligence Committee in a closed, classified hearing on Thursday, Dec. 10 (CBS News, CNBC).",
+        "In November Huang resigned as CEO and was reinstated within weeks (CNBC)."
+      ],
+      "evidence_right": [
+        "The transcript of a nearly 12-hour closed House interview was released Dec. 4; Huang said he had made serious mistakes in his personal life (CNBC).",
+        "Huang later acknowledged to the Senate Banking Committee that computers with Nvidia chips are being smuggled (Breitbart); Democrats are expected to expand the probe (CNBC)."
+      ],
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-classified-hearing/"
         },
         {
           "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+          "url": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html"
         },
         {
-          "name": "Reuters (via US News)",
-          "url": "https://www.usnews.com/news/top-news/articles/2026-12-09/un-human-rights-chief-urges-ai-regulation-amid-growing-risk-concerns"
-        },
-        {
-          "name": "CyberScoop",
-          "url": "https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing/"
+          "name": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-10/nvidia-s-jensen-huang-to-face-closed-door-hearing-on-china-espionage-concerns"
         }
       ],
-      "sources_date": "December 09, 2026",
-      "sources_line": "Sourced from NBC News, CNBC, Reuters (via US News), CyberScoop, December 09, 2026."
-    },
-    {
-      "category": "sports",
-      "category_label": "SPORTS",
-      "kicker": "NFL WEEK 13",
-      "headline": "Bills' Fourth-and-Goal Gamble Reignites Analytics Debate",
-      "dek": "Buffalo went for a touchdown instead of a go-ahead field goal and lost 26-24 to New England.",
-      "pole_a_tag": "TAKE",
-      "pole_b_tag": "COUNTER-TAKE",
-      "center_label": "TAKE vs COUNTER-TAKE",
-      "pole_a_label": "Take",
-      "pole_b_label": "Counter-take",
-      "pole_a_bullets": [
-        "Going for it was right: ESPN's Seth Walder put the Bills' win probability at 64.1% versus 63.6% for a kick.",
-        "Josh Allen is 6-foot-5 and 237 pounds and had under a yard to gain. Models do not capture that.",
-        "Allen was 5 for 5 on fourth-and-goal from the 1 in his career entering Sunday.",
-        "A field goal would have left New England needing only a field goal to win, so the kick carried risk too."
-      ],
-      "pole_b_counter_placeholder": "",
-      "pole_b_bullets": [
-        "A chip-shot field goal would have given Buffalo a 27-26 lead with under two minutes left.",
-        "Buffalo had been stuffed on third down, which suggested the sneak was far from certain.",
-        "The failed try cost Buffalo a chance to take the lead and may cost it the AFC's top seed.",
-        "Tampa Bay's similar gamble worked, but this loss was Buffalo's second to New England, so the decision looks reckless."
-      ],
-      "pole_a_who": "Positions commonly voiced by analytics-minded NFL analysts and supporters of Bills coach Joe Brady's call.",
-      "pole_b_who": "Positions commonly voiced by traditionalist commentators and critics of the decision.",
-      "evidence_left": [
-        "On Dec. 6, New England beat Buffalo 26-24. The Patriots led at the two-minute warning, and Allen was stopped on third down and again on fourth-and-goal from the 1 (Yahoo Sports).",
-        "Bills coach Joe Brady defended the fourth-down decision after the game (Yahoo Sports / Sports Illustrated)."
-      ],
-      "evidence_right": [
-        "Buffalo is 10-2, and both losses came against New England (Yahoo Sports).",
-        "The Patriots completed a pass and a long run to burn the clock, per Yahoo Sports. NBC Sports Boston cited ESPN's win-probability figures of 64.1% and 63.6%."
-      ],
-      "sources": [
-        {
-          "name": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/article/5-momentous-plays-in-week-13-buffalos-fourth-down-decision-spurs-more-heated-analytics-debates-022315619.html"
-        },
-        {
-          "name": "NBC Sports Boston",
-          "url": "https://www.nbcsportsboston.com/nfl/new-england-patriots/live-updates-patriots-bills-score-highlights-video-analysis/817832/"
-        }
-      ],
-      "sources_date": "December 09, 2026",
-      "sources_line": "Sourced from Yahoo Sports, NBC Sports Boston, December 09, 2026."
+      "sources_date": "December 10, 2026",
+      "sources_line": "Sourced from CBS News, CNBC, Bloomberg, December 10, 2026."
     }
   ]
 }
