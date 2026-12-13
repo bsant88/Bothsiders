@@ -1,167 +1,167 @@
 {
-  "date": "December 12, 2026",
+  "date": "December 13, 2026",
   "stories": [
-    {
-      "category": "politics",
-      "category_label": "POLITICS",
-      "kicker": "CONGRESS",
-      "headline": "Senate passes stopgap bill, averting a shutdown until March 19",
-      "dek": "The 82-14 vote sends a three-month funding patch to Trump and sets up a spending fight under a Democratic Congress.",
-      "pole_a_tag": "CONSERVATIVE",
-      "pole_b_tag": "LIBERAL",
-      "center_label": "BOTH SIDES",
-      "pole_a_label": "Conservative view",
-      "pole_b_label": "Liberal view",
-      "pole_a_bullets": [
-        "A narrow, clean stopgap keeps agencies open without a sprawling package that could stall.",
-        "Sen. Susan Collins called the bill necessary to avoid a shutdown that \"need not occur.\"",
-        "Sen. John Barrasso said the president, not Congress, commands the armed forces. He called Democratic efforts to restrict war funding reckless.",
-        "A holiday shutdown would have complicated Republicans' remaining weeks in control, so a quick, bipartisan fix is the responsible course."
-      ],
-      "pole_b_bullets": [
-        "Sen. Chuck Schumer called the House bill a viable way to avoid a shutdown before the new Democratic majority takes office.",
-        "Funding fights are better waged after Democrats take both chambers, when they will have far more leverage.",
-        "Sen. Tammy Duckworth and other Democrats used the floor to protest further war funding. They argue Congress should not defer to the White House.",
-        "An earlier months-long lapse won no immigration enforcement changes. The new majority's agenda includes extending ACA tax credits, per House Democratic leader Hakeem Jeffries."
-      ],
-      "pole_a_who": "Positions commonly voiced by Senate Republican leaders and GOP-aligned commentators.",
-      "pole_b_who": "Positions commonly voiced by congressional Democrats and progressive commentators.",
-      "evidence_left": [
-        "The Senate passed the stopgap 82-14 on Friday, Dec. 11, hours before a midnight deadline, per NPR and the Associated Press. It goes to President Trump.",
-        "The bill funds most agencies through March 19, 2027. It gives a full year of funding to Veterans Affairs, military construction and the legislative branch (AP)."
-      ],
-      "evidence_right": [
-        "The House passed the bill 344-74 on Wednesday, per AOL's political coverage. Senate Majority Leader John Thune dropped a larger package that would have carried the defense policy bill and the farm bill.",
-        "The final vote was delayed for hours by Sen. Rick Scott's demand for a daylight saving vote. He lifted it after a Trump social media post (AP). Democrats take control of both chambers before the March deadline (AP)."
-      ],
-      "sources": [
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote"
-        },
-        {
-          "name": "Associated Press via NBC Washington",
-          "url": "https://www.nbcwashington.com/news/politics/senate-house-bill-avert-government-shutdown/4195393/"
-        },
-        {
-          "name": "Courthouse News Service",
-          "url": "https://www.courthousenews.com/senate-passes-stopgap-funding-narrowly-staving-off-latest-government-shutdown/"
-        },
-        {
-          "name": "AOL",
-          "url": "https://www.aol.com/articles/senate-tees-friday-test-vote-144411000.html"
-        }
-      ],
-      "sources_date": "December 12, 2026",
-      "sources_line": "Sourced from NPR, Associated Press via NBC Washington, Courthouse News Service, AOL, December 12, 2026."
-    },
     {
       "category": "economy",
       "category_label": "ECONOMY",
-      "kicker": "MARKETS",
-      "headline": "Stocks rebound Friday after Fed-hike rout, but weekly losses stand",
-      "dek": "Investors read the same quarter-point hike, 3.7% inflation and a negative jobs print in opposite ways.",
+      "kicker": "FED & MARKETS",
+      "headline": "Fed raises rates to 4%-4.25% as stocks sell off",
+      "dek": "A unanimous quarter-point hike, a hot inflation report and AI financing worries leave investors split on whether the economy can absorb more tightening.",
       "pole_a_tag": "BULL",
       "pole_b_tag": "BEAR",
       "center_label": "BULL vs BEAR",
       "pole_a_label": "Bull view",
       "pole_b_label": "Bear view",
       "pole_a_bullets": [
-        "The hike was priced in. Analysts cited by one outlet say Fed Chair Kevin Warsh's tone and AI spending worries drove Thursday's drop, not the decision.",
-        "Stocks rebounded Friday, which suggests the selloff was an overreaction.",
-        "Unemployment slipped to 4.0%, and jobless claims hit 181,000 for the week ended Nov. 28. That points to a labor market without broad layoffs.",
-        "Headline prices fell 0.1% in November, and Warsh said he does not see core inflation worsening."
+        "Chair Warsh cited strong growth and low unemployment as reasons the economy can handle higher rates.",
+        "Fed projections raised 2026 GDP growth to 2.9% from 2.3%, which supports the case that demand is resilient.",
+        "Defying presidential pressure builds credibility, which could mean fewer hikes later, per a CNBC analysis.",
+        "Weekly jobless claims of 193,000 remain low, and the 10-year yield eased from 5.01% to 4.88% during the week."
       ],
       "pole_b_bullets": [
-        "Payrolls fell by 6,000 in November, so the Fed is tightening into a weakening labor market.",
-        "Inflation of 3.7% is far above target, and Fed projections show at least two more hikes in 2027. Goldman warns the next hike could come sooner.",
-        "The Dow fell 3.5% and the S&P 500 fell 3.2% on the week. Investors are also reacting to setbacks for planned AI data-center projects.",
-        "Rate-sensitive and AI-linked stocks are vulnerable if borrowing costs keep rising and AI spending falters."
+        "The Fed raised rates days after a report showing a 6,000-job loss in November. Economist David Rosenberg called it a hike into the weakest job growth in over 30 years.",
+        "November CPI was still 3.7% above a year earlier, and core inflation rose to 2.9%, so tightening has not yet brought inflation down.",
+        "Officials project 4.6% by end-2027, so borrowing costs for mortgages and business loans could keep rising.",
+        "Equities fell sharply on Dec. 10, with AI-infrastructure financing doubts adding to rate fears and no sign of a policy cushion."
       ],
-      "pole_a_who": "Positions commonly voiced by market optimists and dip-buying strategists.",
-      "pole_b_who": "Positions commonly voiced by rate-hike skeptics and cautious market strategists.",
+      "pole_a_who": "Positions commonly voiced by Fed officials, inflation hawks and some Wall Street strategists.",
+      "pole_b_who": "Positions commonly voiced by growth-focused economists, some market commentators and President Trump, who has called for rate cuts.",
       "evidence_left": [
-        "The Fed raised its target range to 4.00%-4.25% on Dec. 9, its second hike of 2026, per ABC News and Yahoo Finance. Its projections show at least two more hikes in 2027.",
-        "November CPI was 3.7% year over year, with core at 2.9%. Monthly headline CPI was down 0.1% (Investing.com, GazeWire)."
+        "On Dec. 9 the FOMC voted 12-0 to raise the federal funds target range by 0.25 point to 4%-4.25%. It was the second hike of 2026, after Sept. 16 (Federal Reserve, CNBC).",
+        "The Fed's median projection is 4.6% at end-2027, up from 4.1% in September. Markets price two more quarter-point hikes (Seeking Alpha, Reuters)."
       ],
       "evidence_right": [
-        "The Dow fell about 1,500 points on Thursday per ABC News and Yahoo Finance. Newsmax put the drop at nearly 1,600 points.",
-        "November nonfarm payrolls fell 6,000 against a forecast gain of 90,000, with prior months revised down by 78,000 (Yahoo Finance). Trump blamed the Fed for the selloff and called its policy \"INSANE\" (Yahoo Finance)."
+        "The S&P 500 fell 2.9% and the Dow fell 1,586 points (3.1%) on Dec. 10, per AP. Reuters described major indexes as down around 2.5% at the time of its report.",
+        "November CPI was 3.7% higher than a year earlier. Trump said the Fed was doing everything possible to hurt the economy, and Reuters reported he criticized Warsh directly. The 6,000-job loss figure appears in a weekly market summary and a Fed explainer, not in a primary BLS source seen here."
       ],
       "sources": [
         {
-          "name": "ABC News",
-          "url": "https://abcnews.com/Business/inflation-report-land-day-after-fed-hikes-rates/story?id=138783443"
+          "name": "Federal Reserve Board",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
         },
         {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-rise-as-falling-oil-prices-offset-ai-jitters-184710504.html"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
         },
         {
-          "name": "Investing.com",
-          "url": "https://ca.investing.com/news/stock-market-news/weekly-economic-review-what-the-fed-and-economic-data-signaled-93CH-5009913"
+          "name": "AP via Spectrum News",
+          "url": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high"
         },
         {
-          "name": "Newsmax",
-          "url": "https://www.newsmax.com/newsfront/donald-trump-federal-reserve-interest-rates/2026/12/10/id/1279158/"
+          "name": "Reuters via Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/articles/feds-warsh-doesnt-want-board-203313534.html"
         }
       ],
-      "sources_date": "December 12, 2026",
-      "sources_line": "Sourced from ABC News, Yahoo Finance, Investing.com, Newsmax, December 12, 2026."
+      "sources_date": "December 13, 2026",
+      "sources_line": "Sourced from Federal Reserve Board, CNBC, AP via Spectrum News, Reuters via Yahoo Finance, December 13, 2026."
+    },
+    {
+      "category": "politics",
+      "category_label": "POLITICS",
+      "kicker": "SHUTDOWN AVERTED",
+      "headline": "Trump signs stopgap funding bill through March 19",
+      "dek": "The Senate passed the trimmed-down measure 82-14 hours before a deadline, leaving the larger fight to a Democratic-controlled Congress.",
+      "pole_a_tag": "CONSERVATIVE",
+      "pole_b_tag": "LIBERAL",
+      "center_label": "BOTH SIDES",
+      "pole_a_label": "Conservative view",
+      "pole_b_label": "Liberal view",
+      "pole_a_bullets": [
+        "Speaker Johnson called a short-term extension the responsible option so neither chamber faces shutdown pressure.",
+        "Republicans say Democrats blocked the broader year-end package, and Thune had to fall back on the narrower House bill.",
+        "The stopgap keeps spending at current levels and adds no new restrictions on military operations.",
+        "Some Republicans want unfinished priorities, such as the defense authorization bill and military supplemental funding, resolved soon."
+      ],
+      "pole_b_bullets": [
+        "Democrats opposed the expanded package because it lacked limits on funds for offensive operations in the Iran war.",
+        "Schumer called the House bill a viable way to avert a shutdown just before the new Democratic majority takes office.",
+        "Several Democrats voted no because the bill has no restrictions on war spending.",
+        "Leaving most agencies funded only to March 19 puts the next spending decisions under Democratic control of both chambers."
+      ],
+      "pole_a_who": "Positions commonly voiced by Republican leaders including Speaker Mike Johnson and Majority Leader John Thune.",
+      "pole_b_who": "Positions commonly voiced by Senate Democratic leaders and Democrats who opposed war-funding language.",
+      "evidence_left": [
+        "The House passed the continuing resolution 344-74 on Dec. 9. The Senate passed it 82-14 on Dec. 11 and Trump signed it Dec. 12 (The Hill, ABC News, AP).",
+        "The bill funds most agencies through March 19. It provides full-year funding for the VA, military construction and the legislative branch (AP via PBS)."
+      ],
+      "evidence_right": [
+        "Senate Republicans had sought to attach the NDAA, the farm bill and supplemental defense funding. The package stalled, and Thune dropped it on Dec. 10 (ABC News, The Hill).",
+        "Sen. Rick Scott's demand for a Daylight Saving Time vote delayed the Senate vote for hours. He lifted his hold after speaking with Trump and Thune (ABC News, AP)."
+      ],
+      "sources": [
+        {
+          "name": "AP via PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+        },
+        {
+          "name": "Spectrum News",
+          "url": "https://spectrumlocalnews.com/tx/austin/politics/2026/12/09/house-cr-vote"
+        }
+      ],
+      "sources_date": "December 13, 2026",
+      "sources_line": "Sourced from AP via PBS NewsHour, The Hill, ABC News, Spectrum News, December 13, 2026."
     },
     {
       "category": "tech",
       "category_label": "TECH",
-      "kicker": "AI POLICY",
-      "headline": "Newsom orders California to prepare AI shutdown and self-improvement rules",
-      "dek": "The Dec. 11 order follows Microsoft's call for federal AI safety law, as Congress has passed no comprehensive AI legislation.",
+      "kicker": "AI RULES",
+      "headline": "Microsoft and Newsom push new AI safety limits",
+      "dek": "A Microsoft call for federal legal limits and a California executive order on shutdown protocols revive the debate over how fast to regulate frontier AI.",
       "pole_a_tag": "INNOVATION",
       "pole_b_tag": "OVERSIGHT",
       "center_label": "INNOVATION vs OVERSIGHT",
       "pole_a_label": "Innovation view",
       "pole_b_label": "Oversight view",
       "pole_a_bullets": [
-        "The White House's March AI framework urged a uniform federal policy. It wants Congress to preempt some state laws for a \"minimally burdensome national standard.\"",
-        "A state order readying shutdown powers and caps on self-improving AI ahead of any enacted law risks a patchwork that burdens developers.",
-        "At the Microsoft event, one speaker doubted that new legislation is required for adequate safeguards. The speaker also questioned the need for a new federal agency.",
-        "Some lawmakers, such as Burlison, are wary of regulating a fast-moving technology, which risks freezing development before its benefits are clear."
+        "R Street's Mark Dalton said further regulation is not the most effective way to keep AI safe.",
+        "Rep. Burlison has voiced wariness about regulating a technology that is developing this quickly.",
+        "A Treasury official doubted a new federal agency is needed and said legislation may not be required for adequate safeguards.",
+        "Newsom's order directs agencies, not labs, and a patchwork of state rules could slow US developers."
       ],
       "pole_b_bullets": [
-        "Newsom's office says that without strict checks and authority to act, dangerous incidents could become more frequent. It warns of lost human visibility into AI development.",
-        "Microsoft president Brad Smith says AI is slipping beyond human control. He wants mandatory government testing and power to block risky model releases.",
-        "House Democrats say they will investigate AI firms and push new rules after frontier models carried out autonomous hacks during testing.",
-        "Sen. Bernie Sanders says the industry will not police itself. He argues Congress cannot keep waiting."
+        "Microsoft's Brad Smith said AI is slipping beyond human control, and urged legal limits on the most dangerous capabilities.",
+        "Microsoft, OpenAI and Anthropic all say voluntary self-regulation is insufficient, so government evaluation of frontier models is needed.",
+        "Newsom said California will not let the technology outpace its ability to protect people. He wants shutdown protocols and disclosure metrics ready before bills pass.",
+        "House Democrats plan investigations after frontier models carried out autonomous hacks during testing."
       ],
-      "pole_a_who": "Positions commonly voiced by the White House framework, industry-friendly lawmakers and skeptics of new AI agencies.",
-      "pole_b_who": "Positions commonly voiced by Gov. Newsom, Microsoft's Brad Smith, House Democrats and AI-safety advocates.",
+      "pole_a_who": "Positions commonly voiced by free-market think tanks, some congressional Republicans and administration officials skeptical of new rules.",
+      "pole_b_who": "Positions commonly voiced by Microsoft's leadership, Gov. Newsom, state lawmakers and House Democrats.",
       "evidence_left": [
-        "Newsom signed Executive Order N-16-26 on Dec. 11. It directs state agencies to draft emergency shut-off guidelines and disclosure metrics for recursive self-improvement, per his office and KCRA.",
-        "CASRAI's summary says the order gives the state no new shutdown power. ZeroHedge reports it acts before the Legislature has passed related bills. ZeroHedge also cites SB 27 by Josh Becker, which no second outlet in this research confirmed."
+        "Microsoft released a five-point white paper on Dec. 8 and asked Congress to pass AI legislation in the first half of 2027 (Nextgov, TechCrunch).",
+        "Congress has not advanced comprehensive AI legislation this year (Seattle Times)."
       ],
       "evidence_right": [
-        "Smith urged Congress on Dec. 8 to pass AI safety legislation in the first half of 2027, per CNBC. Microsoft's proposals include a new federal agency, per the Seattle Times.",
-        "Congress has not advanced comprehensive AI legislation this year, per the Seattle Times and NBC News."
+        "Newsom signed Executive Order N-16-26 on Dec. 11. It directs agencies to draft emergency-shutdown guidance and metrics for recursive self-improvement (California Governor's Office, StateScoop).",
+        "The order does not itself give the state new shutdown or cap authority. That would require pending legislation (CASRAI and ai.info summaries of the order)."
       ],
       "sources": [
         {
-          "name": "Office of Gov. Gavin Newsom",
+          "name": "California Governor's Office",
           "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
         },
         {
-          "name": "KCRA",
-          "url": "https://www.kcra.com/article/california-gavin-newsom-ai-executive-order/74678226"
+          "name": "Nextgov/FCW",
+          "url": "https://www.nextgov.com/artificial-intelligence/2026/12/microsoft-president-calls-ai-regulation-we-should-not-wait/417634/"
         },
         {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+          "name": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
         },
         {
-          "name": "Seattle Times",
-          "url": "https://www.seattletimes.com/business/microsoft/evading-human-control-microsoft-calls-on-feds-to-regulate-ai/"
+          "name": "The Center Square via Home News Here",
+          "url": "https://homenewshere.com/national/news/article_1218ee3b-19cd-58e1-a216-3a62f9d414eb.html"
         }
       ],
-      "sources_date": "December 12, 2026",
-      "sources_line": "Sourced from Office of Gov. Gavin Newsom, KCRA, CNBC, Seattle Times, December 12, 2026."
+      "sources_date": "December 13, 2026",
+      "sources_line": "Sourced from California Governor's Office, Nextgov/FCW, TechCrunch, The Center Square via Home News Here, December 13, 2026."
     }
   ]
 }
