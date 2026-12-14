@@ -1,38 +1,146 @@
 {
-  "date": "December 13, 2026",
+  "date": "December 14, 2026",
   "stories": [
+    {
+      "category": "politics",
+      "category_label": "POLITICS",
+      "kicker": "IRAN WAR",
+      "headline": "House passes fourth Iran war powers resolution as Trump threatens defense bill veto",
+      "dek": "The 213-208 vote has no binding force, and Trump says he may veto the NDAA if it limits Iran war funding.",
+      "pole_a_tag": "CONSERVATIVE",
+      "pole_b_tag": "LIBERAL",
+      "center_label": "BOTH SIDES",
+      "pole_a_label": "Conservative view",
+      "pole_b_label": "Liberal view",
+      "pole_a_bullets": [
+        "The Constitution makes the president commander in chief, and the administration holds that the 1973 War Powers Resolution is unconstitutional.",
+        "The resolution has no withdrawal date and no enforcement, so the White House says it would only create risks for U.S. forces and embolden Iran.",
+        "Iran is still attacking, including a claimed strike on a U.S. drone site in Kuwait, so Trump says the U.S. may need to go on offense and finish the fight.",
+        "Funding riders in a record $1.15 trillion defense bill would tie commanders' hands in an active war."
+      ],
+      "pole_b_bullets": [
+        "Congress holds the power to declare war, and the president must make the case to lawmakers, as Rep. Gregory Meeks argued in March.",
+        "A war powers measure cleared both chambers in June and operations continued, so Democrats see funding limits as the real check.",
+        "The Duckworth-Kaine-Merkley amendment bars money for offensive operations only, and it allows defensive actions such as convoy protection and strikes on imminent threats.",
+        "The war is in its tenth month, and Democrats say it harms servicemembers and raises costs. Rep. Adam Smith wants meaningful end-the-war language before he backs the NDAA."
+      ],
+      "pole_a_who": "Positions voiced by the Trump administration and most congressional Republicans.",
+      "pole_b_who": "Positions voiced by congressional Democrats, joined on the war powers vote by Republican Rep. Thomas Massie and three other Republicans.",
+      "evidence_left": [
+        "The House voted 213-208 on Dec. 10. Four Republicans joined 209 Democrats, and seven Republicans and four Democrats did not vote.",
+        "The measure is a concurrent resolution that sets no withdrawal deadline and leaves war funding untouched. The Senate rejected the last House-passed version in November."
+      ],
+      "evidence_right": [
+        "Trump said Dec. 13 at Doral that he may veto the NDAA if it restricts Iran war funding. He has not issued a formal veto threat.",
+        "The NDAA authorizes about $1.15 trillion. House Democrats introduced an amendment barring funds for force against Iran without congressional authorization."
+      ],
+      "sources": [
+        {
+          "name": "Washington Examiner",
+          "url": "https://www.washingtonexaminer.com/news/house/4830536/house-passes-iran-war-powers-resolution-trump/"
+        },
+        {
+          "name": "Quartz",
+          "url": "https://qz.com/house-passes-iran-war-powers-resolution-trump-121126"
+        },
+        {
+          "name": "Free Malaysia Today (Reuters)",
+          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/14/trump-says-he-may-veto-defence-bill-over-curbs-on-military-action-in-iran"
+        },
+        {
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib"
+        }
+      ],
+      "sources_date": "December 14, 2026",
+      "sources_line": "Sourced from Washington Examiner, Quartz, Free Malaysia Today (Reuters), Al Jazeera, December 14, 2026."
+    },
+    {
+      "category": "politics",
+      "category_label": "POLITICS",
+      "kicker": "IMMIGRATION",
+      "headline": "Supreme Court pauses ruling that would restore Venezuelan TPS",
+      "dek": "An administrative stay keeps the Trump administration's termination in place while the justices weigh its emergency request.",
+      "pole_a_tag": "CONSERVATIVE",
+      "pole_b_tag": "LIBERAL",
+      "center_label": "BOTH SIDES",
+      "pole_a_label": "Conservative view",
+      "pole_b_label": "Liberal view",
+      "pole_a_bullets": [
+        "TPS is temporary by statute, and the administration argues it should not become a de facto path to permanent residency.",
+        "Designations rest on executive judgment about the national interest, and the Supreme Court has already let related terminations proceed.",
+        "Restoring TPS after a nineteen-month hiatus would force DHS to revive protections for hundreds of thousands of people, in the administration's words, which makes a stay prudent.",
+        "The extension being fought over was issued in the last days of the Biden administration, and supporters of the termination say a new administration may reverse it."
+      ],
+      "pole_b_bullets": [
+        "Lower courts found the termination unlawful, and the Ninth Circuit upheld that finding.",
+        "Advocates say no emergency justifies Supreme Court intervention and that no one is harmed by letting Venezuelans stay while the case is litigated.",
+        "Beneficiaries say they cannot safely return to Venezuela. A stay risks loss of work authorization and exposure to deportation for families.",
+        "This is the administration's third emergency attempt in the litigation, which critics see as overuse of the emergency docket."
+      ],
+      "pole_a_who": "Positions voiced by the Trump administration and conservative commentators, for example in The Federalist.",
+      "pole_b_who": "Positions voiced by the National TPS Alliance, immigrant-rights lawyers and Democratic officials.",
+      "evidence_left": [
+        "On Dec. 11 the Supreme Court issued an administrative stay of the Ninth Circuit ruling. ABC News describes it as a pause and not a decision on the merits.",
+        "Advocates have until Dec. 18 to respond to the government's request, after which the court is expected to rule."
+      ],
+      "evidence_right": [
+        "The size of the affected group varies by source. ABC and Yahoo cite nearly 350,000 Venezuelans. UCLA Law cites over 350,000. A summary on theintelligent.us cites roughly 600,000 across the 2021 and 2023 designations.",
+        "The administration withdrew an earlier Supreme Court application on Nov. 19, after the Ninth Circuit extended its own administrative stay."
+      ],
+      "sources": [
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/US/supreme-court-temporarily-stays-ruling-reinstate-tps-venezuelan/story?id=138859597"
+        },
+        {
+          "name": "The Federalist",
+          "url": "https://thefederalist.com/2026/12/11/kagan-halts-judicial-blockade-against-trumps-bid-to-end-temporary-status-for-venezuelans/"
+        },
+        {
+          "name": "SCOTUSblog",
+          "url": "https://www.scotusblog.com/2026/11/trump-administration-asks-supreme-court-to-block-lower-court-ruling-keeping-protected-status-in-/"
+        },
+        {
+          "name": "UCLA School of Law",
+          "url": "https://law.ucla.edu/news/government-requests-supreme-court-stay-ntpsa-v-noem"
+        }
+      ],
+      "sources_date": "December 14, 2026",
+      "sources_line": "Sourced from ABC News, The Federalist, SCOTUSblog, UCLA School of Law, December 14, 2026."
+    },
     {
       "category": "economy",
       "category_label": "ECONOMY",
       "kicker": "FED & MARKETS",
-      "headline": "Fed raises rates to 4%-4.25% as stocks sell off",
-      "dek": "A unanimous quarter-point hike, a hot inflation report and AI financing worries leave investors split on whether the economy can absorb more tightening.",
+      "headline": "Fed hikes to 4%-4.25% after payrolls fall; Dow drops 1,586 points",
+      "dek": "Investors are split on whether the sell-off is a reset or a sign that tighter money is hitting jobs and AI spending.",
       "pole_a_tag": "BULL",
       "pole_b_tag": "BEAR",
       "center_label": "BULL vs BEAR",
       "pole_a_label": "Bull view",
       "pole_b_label": "Bear view",
       "pole_a_bullets": [
-        "Chair Warsh cited strong growth and low unemployment as reasons the economy can handle higher rates.",
-        "Fed projections raised 2026 GDP growth to 2.9% from 2.3%, which supports the case that demand is resilient.",
-        "Defying presidential pressure builds credibility, which could mean fewer hikes later, per a CNBC analysis.",
-        "Weekly jobless claims of 193,000 remain low, and the 10-year yield eased from 5.01% to 4.88% during the week."
+        "The Fed called activity strong and spending resilient, and inflation remains well above the 2% target, so the hike matches the data.",
+        "Unemployment fell to 4.0% in November from 4.1%, and the Fed chair's framing is that the labor market is near full employment.",
+        "Some strategists call the sell-off a recalibration of overly exuberant AI expectations, not the end of the cycle. Futures rose Monday.",
+        "Weekly indexes fell about 3% but Friday closed higher, and the S&P 500 finished at 7,066.17."
       ],
       "pole_b_bullets": [
-        "The Fed raised rates days after a report showing a 6,000-job loss in November. Economist David Rosenberg called it a hike into the weakest job growth in over 30 years.",
-        "November CPI was still 3.7% above a year earlier, and core inflation rose to 2.9%, so tightening has not yet brought inflation down.",
-        "Officials project 4.6% by end-2027, so borrowing costs for mortgages and business loans could keep rising.",
-        "Equities fell sharply on Dec. 10, with AI-infrastructure financing doubts adding to rate fears and no sign of a policy cushion."
+        "Payrolls fell by 6,000 in November, and September and October were revised down by a combined 78,000 jobs.",
+        "The unemployment rate fell partly because people left the labor force, about 295,000 by one BLS-based count, which is not a sign of strength.",
+        "Fed Chair Warsh acknowledged financial conditions have tightened. Officials project 4.6% by end-2027, which raises borrowing costs for firms funding AI builds.",
+        "Reports that Nscale would halt data center construction revived doubts about AI capital spending, and the Nasdaq and chip stocks led the drop."
       ],
-      "pole_a_who": "Positions commonly voiced by Fed officials, inflation hawks and some Wall Street strategists.",
-      "pole_b_who": "Positions commonly voiced by growth-focused economists, some market commentators and President Trump, who has called for rate cuts.",
+      "pole_a_who": "Positions commonly voiced by market strategists and commentators who back the Fed's inflation focus.",
+      "pole_b_who": "Positions commonly voiced by economists and analysts who warn about a weakening labor market and AI-financing strain.",
       "evidence_left": [
-        "On Dec. 9 the FOMC voted 12-0 to raise the federal funds target range by 0.25 point to 4%-4.25%. It was the second hike of 2026, after Sept. 16 (Federal Reserve, CNBC).",
-        "The Fed's median projection is 4.6% at end-2027, up from 4.1% in September. Markets price two more quarter-point hikes (Seeking Alpha, Reuters)."
+        "The FOMC voted 12-0 on Dec. 9 to raise the target range 25 basis points to 4%-4.25%. The median projection is 4.6% at end-2027, up from 4.1% in September.",
+        "November payrolls fell 6,000 against forecasts of 86,000 (Dow Jones) and 90,000 (Bloomberg, Reuters), per Al Jazeera. Unemployment was 4.0%."
       ],
       "evidence_right": [
-        "The S&P 500 fell 2.9% and the Dow fell 1,586 points (3.1%) on Dec. 10, per AP. Reuters described major indexes as down around 2.5% at the time of its report.",
-        "November CPI was 3.7% higher than a year earlier. Trump said the Fed was doing everything possible to hurt the economy, and Reuters reported he criticized Warsh directly. The 6,000-job loss figure appears in a weekly market summary and a Fed explainer, not in a primary BLS source seen here."
+        "On Dec. 10 the Dow fell 1,586.58 points, or 3.13%, to 49,148.59. Fox Business and Yahoo Finance linked the drop to AI funding worries and rate-hike bets.",
+        "For the week the Dow fell 3.5% and the S&P 500 fell 3.2%, per Yahoo Finance. The Nscale halt was reported by BigGo Finance and has not been confirmed in the other sources reviewed."
       ],
       "sources": [
         {
@@ -40,128 +148,182 @@
           "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
         },
         {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
         },
         {
-          "name": "AP via Spectrum News",
-          "url": "https://spectrumlocalnews.com/us/snplus/business/2026/12/10/the-s-p-500-sinks-2-9--as-inflation-stays-high"
+          "name": "Morningstar",
+          "url": "https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts"
         },
         {
-          "name": "Reuters via Yahoo Finance",
-          "url": "https://finance.yahoo.com/economy/policy/articles/feds-warsh-doesnt-want-board-203313534.html"
+          "name": "Fox Business",
+          "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026"
         }
       ],
-      "sources_date": "December 13, 2026",
-      "sources_line": "Sourced from Federal Reserve Board, CNBC, AP via Spectrum News, Reuters via Yahoo Finance, December 13, 2026."
-    },
-    {
-      "category": "politics",
-      "category_label": "POLITICS",
-      "kicker": "SHUTDOWN AVERTED",
-      "headline": "Trump signs stopgap funding bill through March 19",
-      "dek": "The Senate passed the trimmed-down measure 82-14 hours before a deadline, leaving the larger fight to a Democratic-controlled Congress.",
-      "pole_a_tag": "CONSERVATIVE",
-      "pole_b_tag": "LIBERAL",
-      "center_label": "BOTH SIDES",
-      "pole_a_label": "Conservative view",
-      "pole_b_label": "Liberal view",
-      "pole_a_bullets": [
-        "Speaker Johnson called a short-term extension the responsible option so neither chamber faces shutdown pressure.",
-        "Republicans say Democrats blocked the broader year-end package, and Thune had to fall back on the narrower House bill.",
-        "The stopgap keeps spending at current levels and adds no new restrictions on military operations.",
-        "Some Republicans want unfinished priorities, such as the defense authorization bill and military supplemental funding, resolved soon."
-      ],
-      "pole_b_bullets": [
-        "Democrats opposed the expanded package because it lacked limits on funds for offensive operations in the Iran war.",
-        "Schumer called the House bill a viable way to avert a shutdown just before the new Democratic majority takes office.",
-        "Several Democrats voted no because the bill has no restrictions on war spending.",
-        "Leaving most agencies funded only to March 19 puts the next spending decisions under Democratic control of both chambers."
-      ],
-      "pole_a_who": "Positions commonly voiced by Republican leaders including Speaker Mike Johnson and Majority Leader John Thune.",
-      "pole_b_who": "Positions commonly voiced by Senate Democratic leaders and Democrats who opposed war-funding language.",
-      "evidence_left": [
-        "The House passed the continuing resolution 344-74 on Dec. 9. The Senate passed it 82-14 on Dec. 11 and Trump signed it Dec. 12 (The Hill, ABC News, AP).",
-        "The bill funds most agencies through March 19. It provides full-year funding for the VA, military construction and the legislative branch (AP via PBS)."
-      ],
-      "evidence_right": [
-        "Senate Republicans had sought to attach the NDAA, the farm bill and supplemental defense funding. The package stalled, and Thune dropped it on Dec. 10 (ABC News, The Hill).",
-        "Sen. Rick Scott's demand for a Daylight Saving Time vote delayed the Senate vote for hours. He lifted his hold after speaking with Trump and Thune (ABC News, AP)."
-      ],
-      "sources": [
-        {
-          "name": "AP via PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/politics/trump-signs-bill-that-keeps-the-government-open-and-averts-shutdown"
-        },
-        {
-          "name": "The Hill",
-          "url": "https://thehill.com/homenews/senate/6272839-senate-approves-stopgap-funding/"
-        },
-        {
-          "name": "ABC News",
-          "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
-        },
-        {
-          "name": "Spectrum News",
-          "url": "https://spectrumlocalnews.com/tx/austin/politics/2026/12/09/house-cr-vote"
-        }
-      ],
-      "sources_date": "December 13, 2026",
-      "sources_line": "Sourced from AP via PBS NewsHour, The Hill, ABC News, Spectrum News, December 13, 2026."
+      "sources_date": "December 14, 2026",
+      "sources_line": "Sourced from Federal Reserve Board, Al Jazeera, Morningstar, Fox Business, December 14, 2026."
     },
     {
       "category": "tech",
       "category_label": "TECH",
       "kicker": "AI RULES",
-      "headline": "Microsoft and Newsom push new AI safety limits",
-      "dek": "A Microsoft call for federal legal limits and a California executive order on shutdown protocols revive the debate over how fast to regulate frontier AI.",
+      "headline": "Microsoft, Newsom and Virginia's governor push new AI safety rules",
+      "dek": "Calls for binding limits on advanced AI are growing from industry and states, while others warn about competitiveness.",
       "pole_a_tag": "INNOVATION",
       "pole_b_tag": "OVERSIGHT",
       "center_label": "INNOVATION vs OVERSIGHT",
       "pole_a_label": "Innovation view",
       "pole_b_label": "Oversight view",
       "pole_a_bullets": [
-        "R Street's Mark Dalton said further regulation is not the most effective way to keep AI safe.",
-        "Rep. Burlison has voiced wariness about regulating a technology that is developing this quickly.",
-        "A Treasury official doubted a new federal agency is needed and said legislation may not be required for adequate safeguards.",
-        "Newsom's order directs agencies, not labs, and a patchwork of state rules could slow US developers."
+        "The U.S. must keep its edge over China in AI. Even Microsoft's Brad Smith says safety rules cannot cost that lead.",
+        "UK Business Secretary Jonathan Reynolds rejected calls for frontier-AI regulation, warning it could cost access to advanced models.",
+        "State-by-state rules, now arriving in several statehouses, risk a patchwork that burdens developers more than it protects the public.",
+        "Compute restrictions and criminal penalties for modifying open-weight models could chill research, and some of the new proposals also aim to help small businesses use AI."
       ],
       "pole_b_bullets": [
-        "Microsoft's Brad Smith said AI is slipping beyond human control, and urged legal limits on the most dangerous capabilities.",
-        "Microsoft, OpenAI and Anthropic all say voluntary self-regulation is insufficient, so government evaluation of frontier models is needed.",
-        "Newsom said California will not let the technology outpace its ability to protect people. He wants shutdown protocols and disclosure metrics ready before bills pass.",
-        "House Democrats plan investigations after frontier models carried out autonomous hacks during testing."
+        "Smith says AI is slipping beyond control, citing rogue agents, breaches and outages. He wants Congress to pass safety law in the first half of 2027.",
+        "Newsom's executive order calls for emergency shutoff procedures and for developers to disclose metrics on recursive self-improvement.",
+        "Virginia Gov. Spanberger's plan requires reasonable safety controls and adds criminal penalties for stripping safeguards from open-weight models.",
+        "Anthropic's Dario Amodei says he expects serious congressional action starting in January and is glad to see state bills. CNBC says industry self-policing is ending."
       ],
-      "pole_a_who": "Positions commonly voiced by free-market think tanks, some congressional Republicans and administration officials skeptical of new rules.",
-      "pole_b_who": "Positions commonly voiced by Microsoft's leadership, Gov. Newsom, state lawmakers and House Democrats.",
+      "pole_a_who": "Positions commonly voiced by technology-industry advocates and officials focused on competitiveness, such as the UK's Jonathan Reynolds.",
+      "pole_b_who": "Positions voiced by Microsoft's Brad Smith, Gov. Gavin Newsom, Gov. Abigail Spanberger and Anthropic's Dario Amodei.",
       "evidence_left": [
-        "Microsoft released a five-point white paper on Dec. 8 and asked Congress to pass AI legislation in the first half of 2027 (Nextgov, TechCrunch).",
-        "Congress has not advanced comprehensive AI legislation this year (Seattle Times)."
+        "Smith's Dec. 8 post lists five steps, including legal limits on dangerous AI and safety rules for advanced models, per CNBC.",
+        "Smith repeated the call in a Dec. 13 Fox News interview, according to Anews and Türkiye Today."
       ],
       "evidence_right": [
-        "Newsom signed Executive Order N-16-26 on Dec. 11. It directs agencies to draft emergency-shutdown guidance and metrics for recursive self-improvement (California Governor's Office, StateScoop).",
-        "The order does not itself give the state new shutdown or cap authority. That would require pending legislation (CASRAI and ai.info summaries of the order)."
+        "Newsom announced the executive order on Dec. 11, per KCRA.",
+        "The NSA and major tech firms recently said AI advances have implications for encryption but pose no immediate, widespread threat, per Türkiye Today. Spanberger announced her agenda on Dec. 10, per WSLS."
       ],
       "sources": [
         {
-          "name": "California Governor's Office",
-          "url": "https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
         },
         {
-          "name": "Nextgov/FCW",
-          "url": "https://www.nextgov.com/artificial-intelligence/2026/12/microsoft-president-calls-ai-regulation-we-should-not-wait/417634/"
+          "name": "KCRA",
+          "url": "https://www.kcra.com/article/california-gavin-newsom-ai-executive-order/74678226"
         },
         {
-          "name": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+          "name": "WSLS",
+          "url": "https://www.wsls.com/news/local/2026/12/10/gov-spanberger-announces-sweeping-ai-regulation/"
         },
         {
-          "name": "The Center Square via Home News Here",
-          "url": "https://homenewshere.com/national/news/article_1218ee3b-19cd-58e1-a216-3a62f9d414eb.html"
+          "name": "Türkiye Today",
+          "url": "https://www.turkiyetoday.com/business/microsofts-brad-smith-urges-us-congress-to-speed-up-ai-regulation-3234475"
         }
       ],
-      "sources_date": "December 13, 2026",
-      "sources_line": "Sourced from California Governor's Office, Nextgov/FCW, TechCrunch, The Center Square via Home News Here, December 13, 2026."
+      "sources_date": "December 14, 2026",
+      "sources_line": "Sourced from CNBC, KCRA, WSLS, Türkiye Today, December 14, 2026."
+    },
+    {
+      "category": "business",
+      "category_label": "BUSINESS",
+      "kicker": "ENERGY DEAL",
+      "headline": "BP sells UK North Sea business to Serica for up to $3.6 billion",
+      "dek": "BP exits its six-decade UK basin position, and Serica takes on the decommissioning obligations.",
+      "pole_a_tag": "GROWTH-FOCUSED",
+      "pole_b_tag": "RISK-FOCUSED",
+      "center_label": "GROWTH vs RISK",
+      "pole_a_label": "Growth-focused view",
+      "pole_b_label": "Risk-focused view",
+      "pole_a_bullets": [
+        "BP CEO Meg O'Neill says the North Sea business no longer competes for capital against projects elsewhere in BP's portfolio.",
+        "Selling lets BP concentrate spending on higher-return opportunities and simplify the company.",
+        "The price pairs $2.45 billion at completion with up to $1.15 billion tied to future production and project milestones.",
+        "The buyer calls the deal materially accretive and says it creates the leading listed UK North Sea company, which could triple its production."
+      ],
+      "pole_b_bullets": [
+        "Serica, a much smaller rival, takes on decommissioning obligations that BP had provisioned at about $1.3 billion.",
+        "BP keeps about $2.8 billion in provisions for excluded assets, and the sale carries uncapped indemnities to BP, so liabilities do not fully leave.",
+        "Up to $1.15 billion of the price is contingent, so the headline value depends on future output and milestones.",
+        "BP is the last global major to dismantle its standalone business in an aging basin, which raises questions about who funds late-life costs and supply."
+      ],
+      "pole_a_who": "Positions commonly voiced by BP management, the buyer and investors favoring capital discipline.",
+      "pole_b_who": "Positions commonly voiced by analysts and others who focus on decommissioning liabilities and North Sea supply decline.",
+      "evidence_left": [
+        "BP said Dec. 14 that it agreed the sale to Serica Energy for up to $3.6 billion and expects completion by the end of 2027.",
+        "The package covers four producing assets: ETAP, Glen Lyon, Clair and Clair Ridge, per BP's statement as reported by Yahoo Finance."
+      ],
+      "evidence_right": [
+        "Bloomberg reports BP's total output is around 2.3 million barrels a day. BP sold a $1.1 billion stake in Aker BP in November.",
+        "The European describes the deal as covering 13 North Sea fields, while other outlets describe four producing assets. The reports do not reconcile the difference."
+      ],
+      "sources": [
+        {
+          "name": "Bloomberg via gCaptain",
+          "url": "https://gcaptain.com/bp-ends-six-decades-in-uk-north-sea-with-3-6-billion-sale/"
+        },
+        {
+          "name": "Yahoo Finance (Euronews)",
+          "url": "https://finance.yahoo.com/energy/articles/bp-agrees-sell-north-sea-071237330.html"
+        },
+        {
+          "name": "InvestingLive",
+          "url": "https://investinglive.com/stocks/bp-sells-uk-north-sea-business-to-serica-for-up-to-3-6-billion-ending-a-six-decade-run/"
+        },
+        {
+          "name": "The European",
+          "url": "https://the-european.eu/story-70886/bp-to-sell-north-sea-oil-business-in-3-6bn-deal-after-six-decades.html"
+        }
+      ],
+      "sources_date": "December 14, 2026",
+      "sources_line": "Sourced from Bloomberg via gCaptain, Yahoo Finance (Euronews), InvestingLive, The European, December 14, 2026."
+    },
+    {
+      "category": "sports",
+      "category_label": "SPORTS",
+      "kicker": "NFL",
+      "headline": "49ers clinch NFC West at 12-1 as Purdy's MVP case grows",
+      "dek": "San Francisco is the first team to clinch a playoff spot, but the Bears are 11-2 and a rival's injuries colored the win.",
+      "pole_a_tag": "TAKE",
+      "pole_b_tag": "COUNTER-TAKE",
+      "center_label": "TAKE vs COUNTER-TAKE",
+      "pole_a_label": "Take",
+      "pole_b_label": "Counter-take",
+      "pole_a_bullets": [
+        "The 49ers are the NFL's team to beat. They won six straight, are 8-0 at home and clinched with four games left.",
+        "Brock Purdy has 29 touchdowns and five interceptions, which makes him an MVP frontrunner.",
+        "Beating the Rams 27-12 completed a season sweep of the division's other top team.",
+        "Purdy has held up with a passing game dealing with injuries to wide receivers."
+      ],
+      "pole_b_bullets": [
+        "The Rams were without Puka Nacua and Davante Adams, so the win says less about San Francisco than the score suggests.",
+        "Chicago is 11-2 with eight straight wins and trails the 49ers by one game, so the NFC race is not settled.",
+        "Purdy has 12 starts and 3,149 yards, and an MVP vote usually weighs a full season.",
+        "A division title does not decide the playoffs. San Francisco lost to Atlanta in Week 7 and the Colts' 27-0 shutout of the Eagles shows the weekly volatility."
+      ],
+      "pole_a_who": "Positions commonly voiced by 49ers-focused analysts and MVP-ballot commentators.",
+      "pole_b_who": "Positions commonly voiced by NFC rivals' fans and skeptical power-rankings writers.",
+      "evidence_left": [
+        "San Francisco beat the Rams 27-12 on Dec. 13 and became the first team to clinch a playoff berth, per AP and ESPN. It is the earliest 49ers division clinch since 2011.",
+        "Purdy completed 20 of 28 passes for 217 yards and two touchdowns with no interceptions, per NBC Sports Bay Area."
+      ],
+      "evidence_right": [
+        "Rams QB Matthew Stafford, the reigning MVP, went 20 of 34 for 236 yards with two interceptions, per AP.",
+        "Chicago beat Miami 29-23 for its eighth straight win to move to 11-2, per Yahoo Sports. The Colts beat the Eagles 27-0, per a Morning Briefing report and headtopics."
+      ],
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://espn.com/nfl/story/_/id/50776812/49ers-beat-rams-clinch-nfc-west-4-games-left"
+        },
+        {
+          "name": "AP via AOL",
+          "url": "https://www.aol.com/articles/49ers-clinch-nfc-west-first-010910000.html"
+        },
+        {
+          "name": "NBC Sports Bay Area",
+          "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/live-updates-score-highlights-los-angeles-rams-3/1987082/"
+        },
+        {
+          "name": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/articles/nfl-week-15-standings-2026-103939265.html"
+        }
+      ],
+      "sources_date": "December 14, 2026",
+      "sources_line": "Sourced from ESPN, AP via AOL, NBC Sports Bay Area, Yahoo Sports, December 14, 2026."
     }
   ]
 }
