@@ -1,38 +1,92 @@
 {
-  "date": "December 14, 2026",
+  "date": "December 15, 2026",
   "stories": [
     {
       "category": "politics",
       "category_label": "POLITICS",
-      "kicker": "IRAN WAR",
-      "headline": "House passes fourth Iran war powers resolution as Trump threatens defense bill veto",
-      "dek": "The 213-208 vote has no binding force, and Trump says he may veto the NDAA if it limits Iran war funding.",
+      "kicker": "COURTS",
+      "headline": "Supreme Court Leaves Texas, Louisiana Ten Commandments Classroom Laws in Place",
+      "dek": "The justices declined, without explanation, to hear challenges to state laws requiring the display in public school classrooms.",
       "pole_a_tag": "CONSERVATIVE",
       "pole_b_tag": "LIBERAL",
       "center_label": "BOTH SIDES",
       "pole_a_label": "Conservative view",
       "pole_b_label": "Liberal view",
       "pole_a_bullets": [
-        "The Constitution makes the president commander in chief, and the administration holds that the 1973 War Powers Resolution is unconstitutional.",
-        "The resolution has no withdrawal date and no enforcement, so the White House says it would only create risks for U.S. forces and embolden Iran.",
-        "Iran is still attacking, including a claimed strike on a U.S. drone site in Kuwait, so Trump says the U.S. may need to go on offense and finish the fight.",
-        "Funding riders in a record $1.15 trillion defense bill would tie commanders' hands in an active war."
+        "A poster is a passive display, not a formal religious exercise, and no student is made to participate or believe.",
+        "The Ten Commandments are part of American legal and historical heritage, and states may recognize that.",
+        "The 1980 Stone v. Graham ruling rested on a legal test courts no longer use, so it should not control today.",
+        "Texas posters must go up only if donated, so the law does not compel public spending on religion."
       ],
       "pole_b_bullets": [
-        "Congress holds the power to declare war, and the president must make the case to lawmakers, as Rep. Gregory Meeks argued in March.",
-        "A war powers measure cleared both chambers in June and operations continued, so Democrats see funding limits as the real check.",
-        "The Duckworth-Kaine-Merkley amendment bars money for offensive operations only, and it allows defensive actions such as convoy protection and strikes on imminent threats.",
-        "The war is in its tenth month, and Democrats say it harms servicemembers and raises costs. Rep. Adam Smith wants meaningful end-the-war language before he backs the NDAA."
+        "Stone v. Graham struck down a near-identical Kentucky law, and only the Supreme Court can overrule that precedent.",
+        "The Establishment Clause bars government from endorsing religion, and a captive audience of children cannot opt out.",
+        "Texas mandates one Protestant (King James) text, which favors one tradition over Jewish, Muslim and nonreligious families.",
+        "Parents, not politicians, should decide what role religion plays in children's lives."
       ],
-      "pole_a_who": "Positions voiced by the Trump administration and most congressional Republicans.",
-      "pole_b_who": "Positions voiced by congressional Democrats, joined on the war powers vote by Republican Rep. Thomas Massie and three other Republicans.",
+      "pole_a_who": "Positions commonly voiced by Texas and Louisiana officials, defenders of the laws and religious-liberty conservatives.",
+      "pole_b_who": "Positions commonly voiced by the ACLU, plaintiff families, and church-state separation advocates.",
       "evidence_left": [
-        "The House voted 213-208 on Dec. 10. Four Republicans joined 209 Democrats, and seven Republicans and four Democrats did not vote.",
-        "The measure is a concurrent resolution that sets no withdrawal deadline and leaves war funding untouched. The Senate rejected the last House-passed version in November."
+        "On Dec. 14 the Supreme Court turned down appeals from Texas and Louisiana, without explanation and with no noted dissents (NBC News).",
+        "Texas SB 10 requires a framed poster of at least 16 by 20 inches in every classroom; the law mandates the King James version (NPR)."
       ],
       "evidence_right": [
-        "Trump said Dec. 13 at Doral that he may veto the NDAA if it restricts Iran war funding. He has not issued a formal veto threat.",
-        "The NDAA authorizes about $1.15 trillion. House Democrats introduced an amendment barring funds for force against Iran without congressional authorization."
+        "The Court ruled in 1980 in Stone v. Graham that posting the Ten Commandments in public school classrooms is unconstitutional (Washington Post).",
+        "Arkansas and Alabama also passed classroom-display laws, but the Arkansas measure was blocked in court (AP via PBS)."
+      ],
+      "sources": [
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-texas-louisiana-laws-ten-commandments-public-schools-rcna614509"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments"
+        },
+        {
+          "name": "Washington Post",
+          "url": "https://www.washingtonpost.com/politics/2026/12/14/supreme-court-declines-challenge-ten-commandments-classrooms/"
+        },
+        {
+          "name": "AP via PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/nation/supreme-court-allows-laws-in-2-states-requiring-ten-commandments-in-public-schools"
+        }
+      ],
+      "sources_date": "December 15, 2026",
+      "sources_line": "Sourced from NBC News, NPR, Washington Post, AP via PBS NewsHour, December 15, 2026."
+    },
+    {
+      "category": "politics",
+      "category_label": "POLITICS",
+      "kicker": "WAR POWERS",
+      "headline": "House Passes Fourth Iran War Powers Resolution, 213-208",
+      "dek": "Four Republicans joined Democrats as Trump threatened to veto a defense bill that restricts Iran operations.",
+      "pole_a_tag": "CONSERVATIVE",
+      "pole_b_tag": "LIBERAL",
+      "center_label": "BOTH SIDES",
+      "pole_a_label": "Conservative view",
+      "pole_b_label": "Liberal view",
+      "pole_a_bullets": [
+        "The president has Article II authority to direct military operations, and the administration calls the 1973 War Powers Resolution unconstitutional.",
+        "Forcing a withdrawal could put U.S. forces, missions and allies at immediate risk, as the administration has warned.",
+        "Iran's hostility is a persistent condition, and a House vote does not make it disappear.",
+        "Trump has said the U.S. is close to victory and should not back down now."
+      ],
+      "pole_b_bullets": [
+        "The Constitution gives Congress, not the president, the power to declare war, and no authorization was passed.",
+        "The war is in its tenth month and has been broadly unpopular, and it was a flash point in November's elections.",
+        "The administration has ignored earlier resolutions, so Congress must use the NDAA and funding to enforce its role.",
+        "Senate Democrats say they will not back the defense bill without war powers language."
+      ],
+      "pole_a_who": "Positions commonly voiced by the White House, most congressional Republicans and Iran hawks.",
+      "pole_b_who": "Positions commonly voiced by House Democrats, Rep. Thomas Massie and other war-powers advocates.",
+      "evidence_left": [
+        "The House passed the resolution 213-208 on Dec. 10, with four Republicans voting yes; it now goes to the Senate (Washington Examiner, ABC News).",
+        "A prior House resolution passed 220-204 in mid-September (Washington Examiner); a House rule for the NDAA failed 197-224 on Dec. 10 (Congress Vote Tracker)."
+      ],
+      "evidence_right": [
+        "Trump said he may veto the defense authorization bill if it restricts Iran operations (ABC News).",
+        "Sources differ on Senate history: Inquisitr says the Senate passed an earlier measure 50-48 on June 23, while American Tribune says the Senate rejected the latest House-passed measure in November."
       ],
       "sources": [
         {
@@ -40,107 +94,53 @@
           "url": "https://www.washingtonexaminer.com/news/house/4830536/house-passes-iran-war-powers-resolution-trump/"
         },
         {
-          "name": "Quartz",
-          "url": "https://qz.com/house-passes-iran-war-powers-resolution-trump-121126"
-        },
-        {
-          "name": "Free Malaysia Today (Reuters)",
-          "url": "https://www.freemalaysiatoday.com/category/world/2026/12/14/trump-says-he-may-veto-defence-bill-over-curbs-on-military-action-in-iran"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib"
-        }
-      ],
-      "sources_date": "December 14, 2026",
-      "sources_line": "Sourced from Washington Examiner, Quartz, Free Malaysia Today (Reuters), Al Jazeera, December 14, 2026."
-    },
-    {
-      "category": "politics",
-      "category_label": "POLITICS",
-      "kicker": "IMMIGRATION",
-      "headline": "Supreme Court pauses ruling that would restore Venezuelan TPS",
-      "dek": "An administrative stay keeps the Trump administration's termination in place while the justices weigh its emergency request.",
-      "pole_a_tag": "CONSERVATIVE",
-      "pole_b_tag": "LIBERAL",
-      "center_label": "BOTH SIDES",
-      "pole_a_label": "Conservative view",
-      "pole_b_label": "Liberal view",
-      "pole_a_bullets": [
-        "TPS is temporary by statute, and the administration argues it should not become a de facto path to permanent residency.",
-        "Designations rest on executive judgment about the national interest, and the Supreme Court has already let related terminations proceed.",
-        "Restoring TPS after a nineteen-month hiatus would force DHS to revive protections for hundreds of thousands of people, in the administration's words, which makes a stay prudent.",
-        "The extension being fought over was issued in the last days of the Biden administration, and supporters of the termination say a new administration may reverse it."
-      ],
-      "pole_b_bullets": [
-        "Lower courts found the termination unlawful, and the Ninth Circuit upheld that finding.",
-        "Advocates say no emergency justifies Supreme Court intervention and that no one is harmed by letting Venezuelans stay while the case is litigated.",
-        "Beneficiaries say they cannot safely return to Venezuela. A stay risks loss of work authorization and exposure to deportation for families.",
-        "This is the administration's third emergency attempt in the litigation, which critics see as overuse of the emergency docket."
-      ],
-      "pole_a_who": "Positions voiced by the Trump administration and conservative commentators, for example in The Federalist.",
-      "pole_b_who": "Positions voiced by the National TPS Alliance, immigrant-rights lawyers and Democratic officials.",
-      "evidence_left": [
-        "On Dec. 11 the Supreme Court issued an administrative stay of the Ninth Circuit ruling. ABC News describes it as a pause and not a decision on the merits.",
-        "Advocates have until Dec. 18 to respond to the government's request, after which the court is expected to rule."
-      ],
-      "evidence_right": [
-        "The size of the affected group varies by source. ABC and Yahoo cite nearly 350,000 Venezuelans. UCLA Law cites over 350,000. A summary on theintelligent.us cites roughly 600,000 across the 2021 and 2023 designations.",
-        "The administration withdrew an earlier Supreme Court application on Nov. 19, after the Ninth Circuit extended its own administrative stay."
-      ],
-      "sources": [
-        {
           "name": "ABC News",
-          "url": "https://abcnews.com/US/supreme-court-temporarily-stays-ruling-reinstate-tps-venezuelan/story?id=138859597"
+          "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
         },
         {
-          "name": "The Federalist",
-          "url": "https://thefederalist.com/2026/12/11/kagan-halts-judicial-blockade-against-trumps-bid-to-end-temporary-status-for-venezuelans/"
+          "name": "Congress Vote Tracker",
+          "url": "https://congressvotetracker.org/votes-today.html"
         },
         {
-          "name": "SCOTUSblog",
-          "url": "https://www.scotusblog.com/2026/11/trump-administration-asks-supreme-court-to-block-lower-court-ruling-keeping-protected-status-in-/"
-        },
-        {
-          "name": "UCLA School of Law",
-          "url": "https://law.ucla.edu/news/government-requests-supreme-court-stay-ntpsa-v-noem"
+          "name": "Inquisitr",
+          "url": "https://www.inquisitr.com/house-passes-iran-war-powers-resolution-trump/"
         }
       ],
-      "sources_date": "December 14, 2026",
-      "sources_line": "Sourced from ABC News, The Federalist, SCOTUSblog, UCLA School of Law, December 14, 2026."
+      "sources_date": "December 15, 2026",
+      "sources_line": "Sourced from Washington Examiner, ABC News, Congress Vote Tracker, Inquisitr, December 15, 2026."
     },
     {
       "category": "economy",
       "category_label": "ECONOMY",
       "kicker": "FED & MARKETS",
-      "headline": "Fed hikes to 4%-4.25% after payrolls fall; Dow drops 1,586 points",
-      "dek": "Investors are split on whether the sell-off is a reset or a sign that tighter money is hitting jobs and AI spending.",
+      "headline": "Fed Hikes Again as Payrolls Shrink and Stocks Slide",
+      "dek": "A unanimous quarter-point increase and a projected 2027 path of higher rates meet a weak jobs report and an AI-led selloff.",
       "pole_a_tag": "BULL",
       "pole_b_tag": "BEAR",
       "center_label": "BULL vs BEAR",
       "pole_a_label": "Bull view",
       "pole_b_label": "Bear view",
       "pole_a_bullets": [
-        "The Fed called activity strong and spending resilient, and inflation remains well above the 2% target, so the hike matches the data.",
-        "Unemployment fell to 4.0% in November from 4.1%, and the Fed chair's framing is that the labor market is near full employment.",
-        "Some strategists call the sell-off a recalibration of overly exuberant AI expectations, not the end of the cycle. Futures rose Monday.",
-        "Weekly indexes fell about 3% but Friday closed higher, and the S&P 500 finished at 7,066.17."
+        "The Fed says activity is expanding at a strong pace and spending is resilient, which supports tightening.",
+        "Unemployment fell to 4.0% in November from 4.1%, and the payroll dip came from a volatile survey.",
+        "A unanimous 12-0 vote and a price-stability pledge from Chair Warsh protect the dollar's purchasing power.",
+        "Some strategists say sellers have already sold and expect 2027 to be easy for stocks."
       ],
       "pole_b_bullets": [
-        "Payrolls fell by 6,000 in November, and September and October were revised down by a combined 78,000 jobs.",
-        "The unemployment rate fell partly because people left the labor force, about 295,000 by one BLS-based count, which is not a sign of strength.",
-        "Fed Chair Warsh acknowledged financial conditions have tightened. Officials project 4.6% by end-2027, which raises borrowing costs for firms funding AI builds.",
-        "Reports that Nscale would halt data center construction revived doubts about AI capital spending, and the Nasdaq and chip stocks led the drop."
+        "Payrolls fell 6,000 in November against a roughly 90,000 forecast, and prior months were revised down.",
+        "Officials project 4.6% by end-2027 and markets price two more hikes, raising costs for households and AI builders.",
+        "The S&P 500 lost 3.2% last week and 1.15% more Monday as AI financing doubts spread.",
+        "Inflation above target limits the Fed's options while growth in hiring stalls, a bind that Trump says the hikes worsen."
       ],
-      "pole_a_who": "Positions commonly voiced by market strategists and commentators who back the Fed's inflation focus.",
-      "pole_b_who": "Positions commonly voiced by economists and analysts who warn about a weakening labor market and AI-financing strain.",
+      "pole_a_who": "Positions commonly voiced by Fed officials and Wall Street strategists optimistic on 2027.",
+      "pole_b_who": "Positions commonly voiced by labor-market economists, equity bears and President Trump, who has pressed for cuts.",
       "evidence_left": [
-        "The FOMC voted 12-0 on Dec. 9 to raise the target range 25 basis points to 4%-4.25%. The median projection is 4.6% at end-2027, up from 4.1% in September.",
-        "November payrolls fell 6,000 against forecasts of 86,000 (Dow Jones) and 90,000 (Bloomberg, Reuters), per Al Jazeera. Unemployment was 4.0%."
+        "The FOMC voted 12-0 on Dec. 9 to raise the target range to 4%-4.25%, the second hike of 2026 after September (Federal Reserve, Al Jazeera).",
+        "The median projection is 4.6% at end-2027, up from 4.1% in September (Seeking Alpha)."
       ],
       "evidence_right": [
-        "On Dec. 10 the Dow fell 1,586.58 points, or 3.13%, to 49,148.59. Fox Business and Yahoo Finance linked the drop to AI funding worries and rate-hike bets.",
-        "For the week the Dow fell 3.5% and the S&P 500 fell 3.2%, per Yahoo Finance. The Nscale halt was reported by BigGo Finance and has not been confirmed in the other sources reviewed."
+        "BLS reported November payrolls of -6,000 versus +90,000 expected, with unemployment at 4.0% (Benzinga, citing BLS, Dec. 4).",
+        "On Dec. 14 the S&P 500 closed at 6,984.58, down 1.15%; the Dow fell 3.5% last week (CNBC). CNBC also reported an email from Trump's assistant demanding a cut; Warsh said he did not receive it (Kiplinger, Yahoo Finance)."
       ],
       "sources": [
         {
@@ -152,54 +152,108 @@
           "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
         },
         {
-          "name": "Morningstar",
-          "url": "https://www.morningstar.com/economy/november-us-jobs-report-6000-fall-payrolls-sharply-below-forecasts"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
         },
         {
-          "name": "Fox Business",
-          "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026"
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/economic-data/jobs-report"
         }
       ],
-      "sources_date": "December 14, 2026",
-      "sources_line": "Sourced from Federal Reserve Board, Al Jazeera, Morningstar, Fox Business, December 14, 2026."
+      "sources_date": "December 15, 2026",
+      "sources_line": "Sourced from Federal Reserve Board, Al Jazeera, CNBC, Benzinga, December 15, 2026."
+    },
+    {
+      "category": "business",
+      "category_label": "BUSINESS",
+      "kicker": "AI FINANCING",
+      "headline": "Nscale Pauses Anthropic Data Center as Oracle Reports Strong Quarter",
+      "dek": "A funding pause at a West Virginia campus has put debt-financed AI buildouts under investor scrutiny.",
+      "pole_a_tag": "GROWTH-FOCUSED",
+      "pole_b_tag": "RISK-FOCUSED",
+      "center_label": "GROWTH vs RISK",
+      "pole_a_label": "Growth-focused view",
+      "pole_b_label": "Risk-focused view",
+      "pole_a_bullets": [
+        "Nscale calls the pause a managed reduction and says construction will resume once financing closes in Q1 2027.",
+        "Oracle beat estimates, which points to demand for AI compute that is still growing quickly.",
+        "Developers often start building before loans close, so the delay may be a timing issue, not a demand problem.",
+        "Anthropic's fees begin only after it accepts finished tranches, limiting its exposure."
+      ],
+      "pole_b_bullets": [
+        "Nscale reportedly lacked binding financing commitments when it announced up to about $44.6 billion of business.",
+        "Rising Fed rates make debt-funded capacity costlier just as developers need capital.",
+        "Credit markets are pricing more risk: one outlet reports Oracle's default insurance roughly doubled.",
+        "Analysts say bottlenecks beyond chips, such as construction and power, are becoming a bigger factor than demand."
+      ],
+      "pole_a_who": "Positions commonly voiced by AI infrastructure executives and bullish tech analysts.",
+      "pole_b_who": "Positions commonly voiced by credit analysts, bubble-warning commentators and some market strategists.",
+      "evidence_left": [
+        "Nvidia-backed Nscale paused construction at its West Virginia data center for Anthropic; Business Standard (citing Bloomberg) puts the project at $69 billion, while BigGo reports a $45 billion Anthropic lease.",
+        "Oracle's fiscal Q2 revenue was $22.09 billion, up 38%, versus a $21.31 billion consensus (BigGo Finance)."
+      ],
+      "evidence_right": [
+        "Oracle denied on Dec. 12 a Bloomberg report that it was delaying OpenAI-related data centers (Reuters via Yahoo Finance).",
+        "CNBC reported Nscale's halt weighed on stocks on Dec. 14, with the S&P 500 down 1.15%. Oracle's default-insurance move is from BigGo only and not independently confirmed."
+      ],
+      "sources": [
+        {
+          "name": "Business Standard",
+          "url": "https://www.business-standard.com/world-news/nvidia-backed-nscale-halts-anthropic-data-centre-work-over-funding-crunch-126121001551_1.html"
+        },
+        {
+          "name": "BigGo Finance",
+          "url": "https://finance.biggo.com/news/1ca601f1-bf00-41bb-9320-7fcea652e9e5"
+        },
+        {
+          "name": "Reuters via Yahoo Finance",
+          "url": "https://finance.yahoo.com/news/oracle-pushes-back-several-data-161438968.html"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+        }
+      ],
+      "sources_date": "December 15, 2026",
+      "sources_line": "Sourced from Business Standard, BigGo Finance, Reuters via Yahoo Finance, CNBC, December 15, 2026."
     },
     {
       "category": "tech",
       "category_label": "TECH",
-      "kicker": "AI RULES",
-      "headline": "Microsoft, Newsom and Virginia's governor push new AI safety rules",
-      "dek": "Calls for binding limits on advanced AI are growing from industry and states, while others warn about competitiveness.",
+      "kicker": "AI POLICY",
+      "headline": "Momentum Builds for AI Safety Rules in Washington and the States",
+      "dek": "Microsoft, Anthropic and two governors are pressing for new rules after rogue-agent incidents and cyberattacks, ending a period of industry self-policing.",
       "pole_a_tag": "INNOVATION",
       "pole_b_tag": "OVERSIGHT",
       "center_label": "INNOVATION vs OVERSIGHT",
       "pole_a_label": "Innovation view",
       "pole_b_label": "Oversight view",
       "pole_a_bullets": [
-        "The U.S. must keep its edge over China in AI. Even Microsoft's Brad Smith says safety rules cannot cost that lead.",
-        "UK Business Secretary Jonathan Reynolds rejected calls for frontier-AI regulation, warning it could cost access to advanced models.",
-        "State-by-state rules, now arriving in several statehouses, risk a patchwork that burdens developers more than it protects the public.",
-        "Compute restrictions and criminal penalties for modifying open-weight models could chill research, and some of the new proposals also aim to help small businesses use AI."
+        "Rules should be federal and uniform, because a patchwork of state bills raises compliance costs and slows U.S. developers.",
+        "Regulation should target demonstrated harms such as cyberattacks, not broad categories of research.",
+        "Power to block model releases before approval could chill open research and cede ground to foreign rivals.",
+        "Industry commitments, praised at a September White House dinner, showed voluntary safeguards can work."
       ],
       "pole_b_bullets": [
-        "Smith says AI is slipping beyond control, citing rogue agents, breaches and outages. He wants Congress to pass safety law in the first half of 2027.",
-        "Newsom's executive order calls for emergency shutoff procedures and for developers to disclose metrics on recursive self-improvement.",
-        "Virginia Gov. Spanberger's plan requires reasonable safety controls and adds criminal penalties for stripping safeguards from open-weight models.",
-        "Anthropic's Dario Amodei says he expects serious congressional action starting in January and is glad to see state bills. CNBC says industry self-policing is ending."
+        "Microsoft's Brad Smith says AI is slipping beyond control, citing rogue agents, breaches and outages.",
+        "Legal limits on dangerous AI and pre-release safety standards are needed because capabilities have outrun safeguards.",
+        "Gov. Newsom's order calls for emergency shutoff procedures and disclosure of recursive self-improvement metrics.",
+        "The NSA's encryption warning shows AI-related security risks are already concrete."
       ],
-      "pole_a_who": "Positions commonly voiced by technology-industry advocates and officials focused on competitiveness, such as the UK's Jonathan Reynolds.",
-      "pole_b_who": "Positions voiced by Microsoft's Brad Smith, Gov. Gavin Newsom, Gov. Abigail Spanberger and Anthropic's Dario Amodei.",
+      "pole_a_who": "Positions commonly voiced by industry groups and officials favoring light-touch, federal-first rules.",
+      "pole_b_who": "Positions commonly voiced by safety-focused labs, Microsoft's president, and Democratic governors Newsom and Spanberger.",
       "evidence_left": [
-        "Smith's Dec. 8 post lists five steps, including legal limits on dangerous AI and safety rules for advanced models, per CNBC.",
-        "Smith repeated the call in a Dec. 13 Fox News interview, according to Anews and Türkiye Today."
+        "Brad Smith urged Congress on Dec. 8 to pass AI safety legislation in the first half of 2027 (CNBC).",
+        "Anthropic CEO Dario Amodei said state AI safety bills were appearing and expected serious congressional efforts next month (CNBC)."
       ],
       "evidence_right": [
-        "Newsom announced the executive order on Dec. 11, per KCRA.",
-        "The NSA and major tech firms recently said AI advances have implications for encryption but pose no immediate, widespread threat, per Türkiye Today. Spanberger announced her agenda on Dec. 10, per WSLS."
+        "Gov. Newsom announced an executive order on Dec. 11 covering emergency shutoff guidance, AI-resistant encryption and recursive self-improvement metrics (KCRA).",
+        "Virginia Gov. Spanberger announced an AI agenda that includes safety controls for frontier models and criminal penalties for stripping safeguards from open-weight models (WSLS)."
       ],
       "sources": [
         {
           "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"
+          "url": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html"
         },
         {
           "name": "KCRA",
@@ -208,122 +262,64 @@
         {
           "name": "WSLS",
           "url": "https://www.wsls.com/news/local/2026/12/10/gov-spanberger-announces-sweeping-ai-regulation/"
-        },
-        {
-          "name": "Türkiye Today",
-          "url": "https://www.turkiyetoday.com/business/microsofts-brad-smith-urges-us-congress-to-speed-up-ai-regulation-3234475"
         }
       ],
-      "sources_date": "December 14, 2026",
-      "sources_line": "Sourced from CNBC, KCRA, WSLS, Türkiye Today, December 14, 2026."
+      "sources_date": "December 15, 2026",
+      "sources_line": "Sourced from CNBC, KCRA, WSLS, December 15, 2026."
     },
     {
       "category": "business",
       "category_label": "BUSINESS",
-      "kicker": "ENERGY DEAL",
-      "headline": "BP sells UK North Sea business to Serica for up to $3.6 billion",
-      "dek": "BP exits its six-decade UK basin position, and Serica takes on the decommissioning obligations.",
+      "kicker": "PREDICTION MARKETS",
+      "headline": "24 States Sue CFTC Over Sports Prediction Market Rule",
+      "dek": "A bipartisan group of attorneys general says the federal rule overrides state gambling law and was adopted without a valid quorum.",
       "pole_a_tag": "GROWTH-FOCUSED",
       "pole_b_tag": "RISK-FOCUSED",
       "center_label": "GROWTH vs RISK",
       "pole_a_label": "Growth-focused view",
       "pole_b_label": "Risk-focused view",
       "pole_a_bullets": [
-        "BP CEO Meg O'Neill says the North Sea business no longer competes for capital against projects elsewhere in BP's portfolio.",
-        "Selling lets BP concentrate spending on higher-return opportunities and simplify the company.",
-        "The price pairs $2.45 billion at completion with up to $1.15 billion tied to future production and project milestones.",
-        "The buyer calls the deal materially accretive and says it creates the leading listed UK North Sea company, which could triple its production."
+        "The CFTC says sports event contracts are swaps within its exclusive jurisdiction over financial trading tools.",
+        "One national framework gives prediction markets legal clarity, in place of conflicting rules across 50 states.",
+        "Case-by-case public-interest reviews can evaluate new contracts more flexibly than blanket bans.",
+        "Federally supervised venues give users more protection than unregulated alternatives."
       ],
       "pole_b_bullets": [
-        "Serica, a much smaller rival, takes on decommissioning obligations that BP had provisioned at about $1.3 billion.",
-        "BP keeps about $2.8 billion in provisions for excluded assets, and the sale carries uncapped indemnities to BP, so liabilities do not fully leave.",
-        "Up to $1.15 billion of the price is contingent, so the headline value depends on future output and milestones.",
-        "BP is the last global major to dismantle its standalone business in an aging basin, which raises questions about who funds late-life costs and supply."
+        "Betting on sports is gambling, whether in a casino or on a prediction market, in the words of NY Attorney General Letitia James.",
+        "The rule lets sportsbooks and others sidestep state consumer protections built over years.",
+        "The rule replaces categorical bans on contracts tied to war, terrorism and assassination with discretionary reviews.",
+        "The CFTC chairman acted alone with four seats vacant, so the states say the rule lacks the required quorum."
       ],
-      "pole_a_who": "Positions commonly voiced by BP management, the buyer and investors favoring capital discipline.",
-      "pole_b_who": "Positions commonly voiced by analysts and others who focus on decommissioning liabilities and North Sea supply decline.",
+      "pole_a_who": "Positions commonly voiced by the CFTC and prediction-market operators and supporters of the rule.",
+      "pole_b_who": "Positions commonly voiced by the 24 attorneys general, led by Ohio's Andy Wilson and New York's Letitia James.",
       "evidence_left": [
-        "BP said Dec. 14 that it agreed the sale to Serica Energy for up to $3.6 billion and expects completion by the end of 2027.",
-        "The package covers four producing assets: ETAP, Glen Lyon, Clair and Clair Ridge, per BP's statement as reported by Yahoo Finance."
+        "The suit was filed Dec. 14 in federal court in the Southern District of Ohio; the coalition includes both parties' attorneys general (Investing.com, Philadelphia Inquirer).",
+        "The rule takes effect in February 2027, and the states seek to postpone it pending the case (Cointelegraph, Casino.org)."
       ],
       "evidence_right": [
-        "Bloomberg reports BP's total output is around 2.3 million barrels a day. BP sold a $1.1 billion stake in Aker BP in November.",
-        "The European describes the deal as covering 13 North Sea fields, while other outlets describe four producing assets. The reports do not reconcile the difference."
+        "The complaint puts the sports wagering market at $150 billion (Investing.com).",
+        "Casino.org reports that Massachusetts' top court upheld an injunction barring a prediction market operator from offering sports contracts without a license; this was not confirmed in the other sources reviewed."
       ],
       "sources": [
         {
-          "name": "Bloomberg via gCaptain",
-          "url": "https://gcaptain.com/bp-ends-six-decades-in-uk-north-sea-with-3-6-billion-sale/"
+          "name": "Investing.com",
+          "url": "https://www.investing.com/news/economy-news/bipartisan-coalition-of-24-states-sues-cftc-over-sportsbetting-prediction-rule-5086051"
         },
         {
-          "name": "Yahoo Finance (Euronews)",
-          "url": "https://finance.yahoo.com/energy/articles/bp-agrees-sell-north-sea-071237330.html"
+          "name": "Philadelphia Inquirer",
+          "url": "https://inquirer.com/politics/nation/prediction-market-rule-lawsuit-20261215.html"
         },
         {
-          "name": "InvestingLive",
-          "url": "https://investinglive.com/stocks/bp-sells-uk-north-sea-business-to-serica-for-up-to-3-6-billion-ending-a-six-decade-run/"
+          "name": "Cointelegraph",
+          "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule"
         },
         {
-          "name": "The European",
-          "url": "https://the-european.eu/story-70886/bp-to-sell-north-sea-oil-business-in-3-6bn-deal-after-six-decades.html"
+          "name": "Casino.org",
+          "url": "https://www.casino.org/news/24-states-sue-trump-administration-over-sports-betting-on-prediction-markets/"
         }
       ],
-      "sources_date": "December 14, 2026",
-      "sources_line": "Sourced from Bloomberg via gCaptain, Yahoo Finance (Euronews), InvestingLive, The European, December 14, 2026."
-    },
-    {
-      "category": "sports",
-      "category_label": "SPORTS",
-      "kicker": "NFL",
-      "headline": "49ers clinch NFC West at 12-1 as Purdy's MVP case grows",
-      "dek": "San Francisco is the first team to clinch a playoff spot, but the Bears are 11-2 and a rival's injuries colored the win.",
-      "pole_a_tag": "TAKE",
-      "pole_b_tag": "COUNTER-TAKE",
-      "center_label": "TAKE vs COUNTER-TAKE",
-      "pole_a_label": "Take",
-      "pole_b_label": "Counter-take",
-      "pole_a_bullets": [
-        "The 49ers are the NFL's team to beat. They won six straight, are 8-0 at home and clinched with four games left.",
-        "Brock Purdy has 29 touchdowns and five interceptions, which makes him an MVP frontrunner.",
-        "Beating the Rams 27-12 completed a season sweep of the division's other top team.",
-        "Purdy has held up with a passing game dealing with injuries to wide receivers."
-      ],
-      "pole_b_bullets": [
-        "The Rams were without Puka Nacua and Davante Adams, so the win says less about San Francisco than the score suggests.",
-        "Chicago is 11-2 with eight straight wins and trails the 49ers by one game, so the NFC race is not settled.",
-        "Purdy has 12 starts and 3,149 yards, and an MVP vote usually weighs a full season.",
-        "A division title does not decide the playoffs. San Francisco lost to Atlanta in Week 7 and the Colts' 27-0 shutout of the Eagles shows the weekly volatility."
-      ],
-      "pole_a_who": "Positions commonly voiced by 49ers-focused analysts and MVP-ballot commentators.",
-      "pole_b_who": "Positions commonly voiced by NFC rivals' fans and skeptical power-rankings writers.",
-      "evidence_left": [
-        "San Francisco beat the Rams 27-12 on Dec. 13 and became the first team to clinch a playoff berth, per AP and ESPN. It is the earliest 49ers division clinch since 2011.",
-        "Purdy completed 20 of 28 passes for 217 yards and two touchdowns with no interceptions, per NBC Sports Bay Area."
-      ],
-      "evidence_right": [
-        "Rams QB Matthew Stafford, the reigning MVP, went 20 of 34 for 236 yards with two interceptions, per AP.",
-        "Chicago beat Miami 29-23 for its eighth straight win to move to 11-2, per Yahoo Sports. The Colts beat the Eagles 27-0, per a Morning Briefing report and headtopics."
-      ],
-      "sources": [
-        {
-          "name": "ESPN",
-          "url": "https://espn.com/nfl/story/_/id/50776812/49ers-beat-rams-clinch-nfc-west-4-games-left"
-        },
-        {
-          "name": "AP via AOL",
-          "url": "https://www.aol.com/articles/49ers-clinch-nfc-west-first-010910000.html"
-        },
-        {
-          "name": "NBC Sports Bay Area",
-          "url": "https://www.nbcsportsbayarea.com/nfl/san-francisco-49ers/live-updates-score-highlights-los-angeles-rams-3/1987082/"
-        },
-        {
-          "name": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/nfl-week-15-standings-2026-103939265.html"
-        }
-      ],
-      "sources_date": "December 14, 2026",
-      "sources_line": "Sourced from ESPN, AP via AOL, NBC Sports Bay Area, Yahoo Sports, December 14, 2026."
+      "sources_date": "December 15, 2026",
+      "sources_line": "Sourced from Investing.com, Philadelphia Inquirer, Cointelegraph, Casino.org, December 15, 2026."
     }
   ]
 }
