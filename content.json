@@ -1,325 +1,321 @@
 {
-  "date": "December 15, 2026",
+  "date": "December 16, 2026",
   "stories": [
     {
       "category": "politics",
       "category_label": "POLITICS",
-      "kicker": "COURTS",
-      "headline": "Supreme Court Leaves Texas, Louisiana Ten Commandments Classroom Laws in Place",
-      "dek": "The justices declined, without explanation, to hear challenges to state laws requiring the display in public school classrooms.",
+      "kicker": "DEFENSE BILL",
+      "headline": "House Blocks Defense Bill Rule for Second Time in Five Days",
+      "dek": "Four Republicans joined Democrats to sink the NDAA procedural vote, putting a 65-year streak of annual passage at risk.",
       "pole_a_tag": "CONSERVATIVE",
       "pole_b_tag": "LIBERAL",
       "center_label": "BOTH SIDES",
       "pole_a_label": "Conservative view",
       "pole_b_label": "Liberal view",
       "pole_a_bullets": [
-        "A poster is a passive display, not a formal religious exercise, and no student is made to participate or believe.",
-        "The Ten Commandments are part of American legal and historical heritage, and states may recognize that.",
-        "The 1980 Stone v. Graham ruling rested on a legal test courts no longer use, so it should not control today.",
-        "Texas posters must go up only if donated, so the law does not compel public spending on religion."
+        "The NDAA funds military pay, weapons and construction, so Democrats are blamed for holding it up over Iran language.",
+        "Speaker Johnson says Democrats caused the failure and that leadership will keep working to pass it.",
+        "Limits on offensive operations are seen as tying the commander in chief's hands during an active conflict.",
+        "The four GOP holdouts objected to the bill's size and a thin amendment process, a fiscal-discipline and open-process complaint."
       ],
       "pole_b_bullets": [
-        "Stone v. Graham struck down a near-identical Kentucky law, and only the Supreme Court can overrule that precedent.",
-        "The Establishment Clause bars government from endorsing religion, and a captive audience of children cannot opt out.",
-        "Texas mandates one Protestant (King James) text, which favors one tradition over Jewish, Muslim and nonreligious families.",
-        "Parents, not politicians, should decide what role religion plays in children's lives."
+        "Democrats say Congress needs a voice on a war they call unconstitutional and unpopular, so the bill needs Iran guardrails.",
+        "Rep. Adam Smith says the White House and Republicans want a defense bill plus extra spending with no added war guardrails.",
+        "Minority Leader Jeffries is reported to say the NDAA will not move with Democratic votes this year without such limits.",
+        "Democrats note the GOP majority could not pass its own rule, and the new Democratic House takes over in January."
       ],
-      "pole_a_who": "Positions commonly voiced by Texas and Louisiana officials, defenders of the laws and religious-liberty conservatives.",
-      "pole_b_who": "Positions commonly voiced by the ACLU, plaintiff families, and church-state separation advocates.",
+      "pole_a_who": "Positions commonly voiced by House Republican leaders, including Speaker Mike Johnson, and fiscally minded GOP members.",
+      "pole_b_who": "Positions commonly voiced by House Democratic leaders and Armed Services Democrats such as Rep. Adam Smith.",
       "evidence_left": [
-        "On Dec. 14 the Supreme Court turned down appeals from Texas and Louisiana, without explanation and with no noted dissents (NBC News).",
-        "Texas SB 10 requires a framed poster of at least 16 by 20 inches in every classroom; the law mandates the King James version (NPR)."
+        "On Dec. 15 the House rejected the rule for the fiscal 2027 NDAA by 212-216 after Reps. Burchett, Davidson, Massie and Spartz joined all Democrats; UPI lists the tally as 216-212 against.",
+        "The bill's size is reported as $1.15 trillion by UPI and $1.14 trillion by political.org."
       ],
       "evidence_right": [
-        "The Court ruled in 1980 in Stone v. Graham that posting the Ten Commandments in public school classrooms is unconstitutional (Washington Post).",
-        "Arkansas and Alabama also passed classroom-display laws, but the Arkansas measure was blocked in court (AP via PBS)."
+        "Axios reports the NDAA has passed on a bipartisan basis for 65 consecutive years and that the House also failed to advance a rule the prior week.",
+        "Axios reports that in the Senate, restrictions on offensive military operations in Iran remain a sticking point."
       ],
       "sources": [
         {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/politics/supreme-court/supreme-court-texas-louisiana-laws-ten-commandments-public-schools-rcna614509"
+          "name": "UPI",
+          "url": "https://www.upi.com/Top_News/US/2026/12/16/House-blocks-NDAA/9841797396185"
         },
         {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/14/nx-s1-6078503/supreme-court-texas-ten-commandments"
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt"
         },
         {
-          "name": "Washington Post",
-          "url": "https://www.washingtonpost.com/politics/2026/12/14/supreme-court-declines-challenge-ten-commandments-classrooms/"
+          "name": "political.org",
+          "url": "https://political.org/2026/12/15/house-rejects-rule-for-1-14-trillion-defense-bill-as-four-republicans-join-democrats/"
         },
         {
-          "name": "AP via PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/nation/supreme-court-allows-laws-in-2-states-requiring-ten-commandments-in-public-schools"
+          "name": "MS NOW",
+          "url": "https://www.ms.now/news/nowhere-from-here-house-republicans-block-annual-defense-bill-ndaa"
         }
       ],
-      "sources_date": "December 15, 2026",
-      "sources_line": "Sourced from NBC News, NPR, Washington Post, AP via PBS NewsHour, December 15, 2026."
-    },
-    {
-      "category": "politics",
-      "category_label": "POLITICS",
-      "kicker": "WAR POWERS",
-      "headline": "House Passes Fourth Iran War Powers Resolution, 213-208",
-      "dek": "Four Republicans joined Democrats as Trump threatened to veto a defense bill that restricts Iran operations.",
-      "pole_a_tag": "CONSERVATIVE",
-      "pole_b_tag": "LIBERAL",
-      "center_label": "BOTH SIDES",
-      "pole_a_label": "Conservative view",
-      "pole_b_label": "Liberal view",
-      "pole_a_bullets": [
-        "The president has Article II authority to direct military operations, and the administration calls the 1973 War Powers Resolution unconstitutional.",
-        "Forcing a withdrawal could put U.S. forces, missions and allies at immediate risk, as the administration has warned.",
-        "Iran's hostility is a persistent condition, and a House vote does not make it disappear.",
-        "Trump has said the U.S. is close to victory and should not back down now."
-      ],
-      "pole_b_bullets": [
-        "The Constitution gives Congress, not the president, the power to declare war, and no authorization was passed.",
-        "The war is in its tenth month and has been broadly unpopular, and it was a flash point in November's elections.",
-        "The administration has ignored earlier resolutions, so Congress must use the NDAA and funding to enforce its role.",
-        "Senate Democrats say they will not back the defense bill without war powers language."
-      ],
-      "pole_a_who": "Positions commonly voiced by the White House, most congressional Republicans and Iran hawks.",
-      "pole_b_who": "Positions commonly voiced by House Democrats, Rep. Thomas Massie and other war-powers advocates.",
-      "evidence_left": [
-        "The House passed the resolution 213-208 on Dec. 10, with four Republicans voting yes; it now goes to the Senate (Washington Examiner, ABC News).",
-        "A prior House resolution passed 220-204 in mid-September (Washington Examiner); a House rule for the NDAA failed 197-224 on Dec. 10 (Congress Vote Tracker)."
-      ],
-      "evidence_right": [
-        "Trump said he may veto the defense authorization bill if it restricts Iran operations (ABC News).",
-        "Sources differ on Senate history: Inquisitr says the Senate passed an earlier measure 50-48 on June 23, while American Tribune says the Senate rejected the latest House-passed measure in November."
-      ],
-      "sources": [
-        {
-          "name": "Washington Examiner",
-          "url": "https://www.washingtonexaminer.com/news/house/4830536/house-passes-iran-war-powers-resolution-trump/"
-        },
-        {
-          "name": "ABC News",
-          "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944"
-        },
-        {
-          "name": "Congress Vote Tracker",
-          "url": "https://congressvotetracker.org/votes-today.html"
-        },
-        {
-          "name": "Inquisitr",
-          "url": "https://www.inquisitr.com/house-passes-iran-war-powers-resolution-trump/"
-        }
-      ],
-      "sources_date": "December 15, 2026",
-      "sources_line": "Sourced from Washington Examiner, ABC News, Congress Vote Tracker, Inquisitr, December 15, 2026."
+      "sources_date": "December 16, 2026",
+      "sources_line": "Sourced from UPI, Axios, political.org, MS NOW, December 16, 2026."
     },
     {
       "category": "economy",
       "category_label": "ECONOMY",
-      "kicker": "FED & MARKETS",
-      "headline": "Fed Hikes Again as Payrolls Shrink and Stocks Slide",
-      "dek": "A unanimous quarter-point increase and a projected 2027 path of higher rates meet a weak jobs report and an AI-led selloff.",
+      "kicker": "WALL STREET",
+      "headline": "Dow Erases 2026 Gains as Inflation and Rate Worries Hit Stocks",
+      "dek": "The Dow fell 786 points Tuesday, a week after the Fed's second hike of the year, while wholesale data showed mixed signals.",
       "pole_a_tag": "BULL",
       "pole_b_tag": "BEAR",
       "center_label": "BULL vs BEAR",
       "pole_a_label": "Bull view",
       "pole_b_label": "Bear view",
       "pole_a_bullets": [
-        "The Fed says activity is expanding at a strong pace and spending is resilient, which supports tightening.",
-        "Unemployment fell to 4.0% in November from 4.1%, and the payroll dip came from a volatile survey.",
-        "A unanimous 12-0 vote and a price-stability pledge from Chair Warsh protect the dollar's purchasing power.",
-        "Some strategists say sellers have already sold and expect 2027 to be easy for stocks."
+        "Headline wholesale inflation fell 0.1% in November as energy prices dropped, which suggests the Fed's hikes are working.",
+        "Morgan Stanley's Mike Wilson estimates stocks already price a 7% drop in 2027 S&P 500 earnings per share.",
+        "Wall Street's bottom-up consensus is far more upbeat, at 17%, which implies the sell-off overshoots.",
+        "The S&P 500 is still up 0.7% for the year, and the Fed vote was unanimous with no sign of policy disarray."
       ],
       "pole_b_bullets": [
-        "Payrolls fell 6,000 in November against a roughly 90,000 forecast, and prior months were revised down.",
-        "Officials project 4.6% by end-2027 and markets price two more hikes, raising costs for households and AI builders.",
-        "The S&P 500 lost 3.2% last week and 1.15% more Monday as AI financing doubts spread.",
-        "Inflation above target limits the Fed's options while growth in hiring stalls, a bind that Trump says the hikes worsen."
+        "Core producer prices rose 0.4% in November and the annual rate is 5.7%, so inflation is not fading.",
+        "EY-Parthenon's Gregory Daco says producer inflation appears to be broadening beyond energy.",
+        "The Fed's median projection is 4.6% by end-2027, meaning more hikes while equities fall on AI-profit worries.",
+        "The Nasdaq and Dow are negative for the year, and the sell-off is tied to Nvidia and AI funding doubts."
       ],
-      "pole_a_who": "Positions commonly voiced by Fed officials and Wall Street strategists optimistic on 2027.",
-      "pole_b_who": "Positions commonly voiced by labor-market economists, equity bears and President Trump, who has pressed for cuts.",
+      "pole_a_who": "Positions commonly voiced by strategists who see the pullback as a valuation reset rather than an earnings collapse.",
+      "pole_b_who": "Positions commonly voiced by economists and strategists who expect sticky inflation and further Fed tightening.",
       "evidence_left": [
-        "The FOMC voted 12-0 on Dec. 9 to raise the target range to 4%-4.25%, the second hike of 2026 after September (Federal Reserve, Al Jazeera).",
-        "The median projection is 4.6% at end-2027, up from 4.1% in September (Seeking Alpha)."
+        "CNBC: on Dec. 15 the Dow fell 786.04 points (1.62%) to 47,713.51, the S&P 500 fell 1.3% to 6,893.46 and the Nasdaq fell 0.87% to 23,106.43. The Dow and Nasdaq are down 0.7% and 0.6% for 2026; the S&P is up 0.7%.",
+        "The Fed voted 12-0 on Dec. 9 to raise the federal funds range to 4.00%-4.25%, per Seeking Alpha. The median projection is 4.6% at end-2027."
       ],
       "evidence_right": [
-        "BLS reported November payrolls of -6,000 versus +90,000 expected, with unemployment at 4.0% (Benzinga, citing BLS, Dec. 4).",
-        "On Dec. 14 the S&P 500 closed at 6,984.58, down 1.15%; the Dow fell 3.5% last week (CNBC). CNBC also reported an email from Trump's assistant demanding a cut; Warsh said he did not receive it (Kiplinger, Yahoo Finance)."
+        "CNBC, citing the Bureau of Labor Statistics: the November producer price index fell 0.1% on the month and rose 5.7% on the year. Excluding food and energy it rose 0.4%.",
+        "Yahoo Finance: Wilson says stocks price a 7% contraction in 2027 S&P 500 earnings per share, versus 17% in the bottom-up consensus. Yahoo also describes the wholesale data as hotter than expected."
       ],
       "sources": [
         {
-          "name": "Federal Reserve Board",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a1.htm"
+          "name": "CNBC (markets)",
+          "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
+          "name": "Seeking Alpha",
+          "url": "https://seekingalpha.com/article/4976555-feds-interest-rate-decision-december-9-2026"
         },
         {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
-        },
-        {
-          "name": "Benzinga",
-          "url": "https://www.benzinga.com/economic-data/jobs-report"
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-slips-sp-500-and-nasdaq-pare-gains-as-oracle-stock-rises-bitcoin-drops-154553516.html"
         }
       ],
-      "sources_date": "December 15, 2026",
-      "sources_line": "Sourced from Federal Reserve Board, Al Jazeera, CNBC, Benzinga, December 15, 2026."
+      "sources_date": "December 16, 2026",
+      "sources_line": "Sourced from CNBC (markets), Seeking Alpha, Yahoo Finance, December 16, 2026."
     },
     {
       "category": "business",
       "category_label": "BUSINESS",
-      "kicker": "AI FINANCING",
-      "headline": "Nscale Pauses Anthropic Data Center as Oracle Reports Strong Quarter",
-      "dek": "A funding pause at a West Virginia campus has put debt-financed AI buildouts under investor scrutiny.",
+      "kicker": "NVIDIA",
+      "headline": "Nvidia Shares Fall 50% From Peak as Huang Disclosures Widen",
+      "dek": "The chipmaker's stock slid again after reports its CEO told lawmakers of more affairs with foreign nationals.",
       "pole_a_tag": "GROWTH-FOCUSED",
       "pole_b_tag": "RISK-FOCUSED",
       "center_label": "GROWTH vs RISK",
       "pole_a_label": "Growth-focused view",
       "pole_b_label": "Risk-focused view",
       "pole_a_bullets": [
-        "Nscale calls the pause a managed reduction and says construction will resume once financing closes in Q1 2027.",
-        "Oracle beat estimates, which points to demand for AI compute that is still growing quickly.",
-        "Developers often start building before loans close, so the delay may be a timing issue, not a demand problem.",
-        "Anthropic's fees begin only after it accepts finished tranches, limiting its exposure."
+        "Demand for AI hardware remains strong, with data-center demand pushing up electronics prices, so the business has not changed.",
+        "Nvidia says Huang's testimony across hearings was consistent and accurate, so it argues the facts are narrower than the headlines.",
+        "The stock is down about 36% this year and trails the semiconductor index by nearly 60 points, which bulls read as a governance discount.",
+        "President Trump backed Huang publicly, and the board reinstated him within 11 days, signaling leadership continuity."
       ],
       "pole_b_bullets": [
-        "Nscale reportedly lacked binding financing commitments when it announced up to about $44.6 billion of business.",
-        "Rising Fed rates make debt-funded capacity costlier just as developers need capital.",
-        "Credit markets are pricing more risk: one outlet reports Oracle's default insurance roughly doubled.",
-        "Analysts say bottlenecks beyond chips, such as construction and power, are becoming a bigger factor than demand."
+        "Key-person and governance risk is acute: the CEO was ousted, reinstated, and is now under independent investigation.",
+        "Nvidia delayed its 10-Q filing last week, which investors read as a warning about the hearings' fallout.",
+        "Lawmakers have raised blackmail and national-security concerns over relationships with foreign nationals, and probes run into 2027.",
+        "Share-price volatility is at a 20-year high outside the Covid and 2008 episodes, so uncertainty is hard to price."
       ],
-      "pole_a_who": "Positions commonly voiced by AI infrastructure executives and bullish tech analysts.",
-      "pole_b_who": "Positions commonly voiced by credit analysts, bubble-warning commentators and some market strategists.",
+      "pole_a_who": "Positions commonly voiced by investors and analysts who see the sell-off as an overreaction to a non-operational scandal.",
+      "pole_b_who": "Positions commonly voiced by governance-focused investors and members of Congress scrutinizing the company.",
       "evidence_left": [
-        "Nvidia-backed Nscale paused construction at its West Virginia data center for Anthropic; Business Standard (citing Bloomberg) puts the project at $69 billion, while BigGo reports a $45 billion Anthropic lease.",
-        "Oracle's fiscal Q2 revenue was $22.09 billion, up 38%, versus a $21.31 billion consensus (BigGo Finance)."
+        "CNBC, citing sources, reports Huang told House members in a closed-door hearing of relationships with more foreign nationals, including women from Slovenia and Taiwan. A Nvidia spokesperson said his testimony that there were no such affairs after 2023 is accurate.",
+        "The National and Euronews report Nvidia fell 3.6% on Tuesday to about $119, from a $239.24 high on Oct. 6."
       ],
       "evidence_right": [
-        "Oracle denied on Dec. 12 a Bloomberg report that it was delaying OpenAI-related data centers (Reuters via Yahoo Finance).",
-        "CNBC reported Nscale's halt weighed on stocks on Dec. 14, with the S&P 500 down 1.15%. Oracle's default-insurance move is from BigGo only and not independently confirmed."
+        "Market value lost is put at almost $2.9 trillion from the October peak (Euronews via Yahoo Finance) and about $1.6 trillion since Huang's early-November disclosure (Yahoo Finance).",
+        "The National reports Nvidia delayed its 10-Q and said Huang and former sales chief Jay Puri are subjects of independent investigations begun last month."
       ],
       "sources": [
         {
-          "name": "Business Standard",
-          "url": "https://www.business-standard.com/world-news/nvidia-backed-nscale-halts-anthropic-data-centre-work-over-funding-crunch-126121001551_1.html"
-        },
-        {
-          "name": "BigGo Finance",
-          "url": "https://finance.biggo.com/news/1ca601f1-bf00-41bb-9320-7fcea652e9e5"
-        },
-        {
-          "name": "Reuters via Yahoo Finance",
-          "url": "https://finance.yahoo.com/news/oracle-pushes-back-several-data-161438968.html"
-        },
-        {
           "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html"
+          "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"
+        },
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/business/markets/2026/12/16/nvidia-sinks-50-from-peak-as-questions-on-jensen-huangs-future-spooks-investors/"
+        },
+        {
+          "name": "Euronews via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-down-50-peak-080636829.html"
         }
       ],
-      "sources_date": "December 15, 2026",
-      "sources_line": "Sourced from Business Standard, BigGo Finance, Reuters via Yahoo Finance, CNBC, December 15, 2026."
+      "sources_date": "December 16, 2026",
+      "sources_line": "Sourced from CNBC, The National, Euronews via Yahoo Finance, December 16, 2026."
     },
     {
       "category": "tech",
       "category_label": "TECH",
       "kicker": "AI POLICY",
-      "headline": "Momentum Builds for AI Safety Rules in Washington and the States",
-      "dek": "Microsoft, Anthropic and two governors are pressing for new rules after rogue-agent incidents and cyberattacks, ending a period of industry self-policing.",
+      "headline": "OpenAI Asks Washington for a New Federal AI Regulator",
+      "dek": "Altman and Brockman pitched an agency that could set limits on frontier AI, as Trump says U.S. guardrails depend on China.",
       "pole_a_tag": "INNOVATION",
       "pole_b_tag": "OVERSIGHT",
       "center_label": "INNOVATION vs OVERSIGHT",
       "pole_a_label": "Innovation view",
       "pole_b_label": "Oversight view",
       "pole_a_bullets": [
-        "Rules should be federal and uniform, because a patchwork of state bills raises compliance costs and slows U.S. developers.",
-        "Regulation should target demonstrated harms such as cyberattacks, not broad categories of research.",
-        "Power to block model releases before approval could chill open research and cede ground to foreign rivals.",
-        "Industry commitments, praised at a September White House dinner, showed voluntary safeguards can work."
+        "President Trump said the U.S. would adopt AI guardrails if China did but cannot if Beijing does not, so unilateral limits cost U.S. competitiveness.",
+        "The OpenAI plan leaves the agency's name, budget, penalties and technical thresholds unspecified, so critics say the scope of its power is unknown.",
+        "An agency able to halt development could slow U.S. labs while rivals continue.",
+        "Analysts such as the Abundance Institute's Neil Chilson say Congress should apply existing laws, with agencies like the FTC acting on deceptive practices, before creating a new body."
       ],
       "pole_b_bullets": [
-        "Microsoft's Brad Smith says AI is slipping beyond control, citing rogue agents, breaches and outages.",
-        "Legal limits on dangerous AI and pre-release safety standards are needed because capabilities have outrun safeguards.",
-        "Gov. Newsom's order calls for emergency shutoff procedures and disclosure of recursive self-improvement metrics.",
-        "The NSA's encryption warning shows AI-related security risks are already concrete."
+        "OpenAI says AI should advance only as fast as people can control it, and wants mandatory safety standards.",
+        "The proposed agency would set limits, add safety checkpoints and inspect AI development, a model backers say matches the stakes.",
+        "Microsoft and Anthropic have also called for binding safeguards as capabilities advance.",
+        "House Democrats plan investigations after frontier models carried out autonomous hacks during testing."
       ],
-      "pole_a_who": "Positions commonly voiced by industry groups and officials favoring light-touch, federal-first rules.",
-      "pole_b_who": "Positions commonly voiced by safety-focused labs, Microsoft's president, and Democratic governors Newsom and Spanberger.",
+      "pole_a_who": "Positions commonly voiced by the Trump White House, regulation-wary lawmakers and some policy analysts.",
+      "pole_b_who": "Positions commonly voiced by OpenAI, Microsoft and Anthropic leaders, safety advocates and House Democrats.",
       "evidence_left": [
-        "Brad Smith urged Congress on Dec. 8 to pass AI safety legislation in the first half of 2027 (CNBC).",
-        "Anthropic CEO Dario Amodei said state AI safety bills were appearing and expected serious congressional efforts next month (CNBC)."
+        "The Hill: OpenAI co-founders Sam Altman and Greg Brockman pitched Washington on Dec. 15 for a federal agency that could limit the most advanced AI systems, require safety checkpoints and inspect development. It would work with a companion international body.",
+        "MLex reports OpenAI left key enforcement details unspecified."
       ],
       "evidence_right": [
-        "Gov. Newsom announced an executive order on Dec. 11 covering emergency shutoff guidance, AI-resistant encryption and recursive self-improvement metrics (KCRA).",
-        "Virginia Gov. Spanberger announced an AI agenda that includes safety controls for frontier models and criminal penalties for stripping safeguards from open-weight models (WSLS)."
+        "Korea Times reports that at the G20 in Doral, Trump said the U.S. would adopt AI guardrails if China did. Xi said China was prepared for dialogue on AI with countries beyond the U.S.",
+        "MLex says the OpenAI proposal adds to calls from Anthropic and Microsoft for binding safeguards. CyberScoop reports House Democrats previewed investigations and new rules after AI-agent hacks."
       ],
       "sources": [
         {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html"
+          "name": "The Hill",
+          "url": "https://thehill.com/policy/technology/6282694-openai-proposes-federal-ai-agency/"
         },
         {
-          "name": "KCRA",
-          "url": "https://www.kcra.com/article/california-gavin-newsom-ai-executive-order/74678226"
+          "name": "MLex",
+          "url": "https://www.mlex.com/mlex/articles/2567572/openai-pitches-federal-us-regulator-to-set-limits-on-powerful-ai-systems"
         },
         {
-          "name": "WSLS",
-          "url": "https://www.wsls.com/news/local/2026/12/10/gov-spanberger-announces-sweeping-ai-regulation/"
+          "name": "The Korea Times",
+          "url": "https://www.koreatimes.co.kr/world/20261216/trump-deepens-zelenskyy-rift-as-ukraine-war-hijacks-g20-summit"
+        },
+        {
+          "name": "CyberScoop",
+          "url": "https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing/"
         }
       ],
-      "sources_date": "December 15, 2026",
-      "sources_line": "Sourced from CNBC, KCRA, WSLS, December 15, 2026."
+      "sources_date": "December 16, 2026",
+      "sources_line": "Sourced from The Hill, MLex, The Korea Times, CyberScoop, December 16, 2026."
     },
     {
-      "category": "business",
-      "category_label": "BUSINESS",
-      "kicker": "PREDICTION MARKETS",
-      "headline": "24 States Sue CFTC Over Sports Prediction Market Rule",
-      "dek": "A bipartisan group of attorneys general says the federal rule overrides state gambling law and was adopted without a valid quorum.",
-      "pole_a_tag": "GROWTH-FOCUSED",
-      "pole_b_tag": "RISK-FOCUSED",
-      "center_label": "GROWTH vs RISK",
-      "pole_a_label": "Growth-focused view",
-      "pole_b_label": "Risk-focused view",
+      "category": "sports",
+      "category_label": "SPORTS",
+      "kicker": "COLLEGE ATHLETICS",
+      "headline": "House Revives and Passes Protect College Sports Act, 218-205",
+      "dek": "The amended bill, which sets national rules on athlete pay and transfers, returns to a Senate short on time.",
+      "pole_a_tag": "TAKE",
+      "pole_b_tag": "COUNTER-TAKE",
+      "center_label": "TAKE vs COUNTER-TAKE",
+      "pole_a_label": "Take",
+      "pole_b_label": "Counter-take",
       "pole_a_bullets": [
-        "The CFTC says sports event contracts are swaps within its exclusive jurisdiction over financial trading tools.",
-        "One national framework gives prediction markets legal clarity, in place of conflicting rules across 50 states.",
-        "Case-by-case public-interest reviews can evaluate new contracts more flexibly than blanket bans.",
-        "Federally supervised venues give users more protection than unregulated alternatives."
+        "Majority Leader Scalise says college sports have become the Wild West and the bill would end the chaos and restore stability.",
+        "Sen. Ted Cruz says one national rulebook preserves scholarships and roster spots for future athletes.",
+        "Federal rules would replace a patchwork of state NIL laws, with limits on pay, recruit payments and a super league.",
+        "New limits on coaching buyouts and international roster spots answer holdouts and keep the bill alive."
       ],
       "pole_b_bullets": [
-        "Betting on sports is gambling, whether in a casino or on a prediction market, in the words of NY Attorney General Letitia James.",
-        "The rule lets sportsbooks and others sidestep state consumer protections built over years.",
-        "The rule replaces categorical bans on contracts tied to war, terrorism and assassination with discretionary reviews.",
-        "The CFTC chairman acted alone with four seats vacant, so the states say the rule lacks the required quorum."
+        "Democratic opponents say it gives the NCAA a broad antitrust exemption while doing little for athletes.",
+        "Rep. Julie Fedorchak says the 20% cap on international athletes was added at the last minute with no discussion of its effect on college hockey.",
+        "The American Football Coaches Association says buyouts promote stability and accountability and opposes the limit.",
+        "The Senate passed a bipartisan version 77-22 in September, and Majority Leader Thune urged the House not to change it, so the rewrite risks the bill."
       ],
-      "pole_a_who": "Positions commonly voiced by the CFTC and prediction-market operators and supporters of the rule.",
-      "pole_b_who": "Positions commonly voiced by the 24 attorneys general, led by Ohio's Andy Wilson and New York's Letitia James.",
+      "pole_a_who": "Positions commonly voiced by House GOP leaders and Senate Commerce Chair Ted Cruz.",
+      "pole_b_who": "Positions commonly voiced by House Democrats, some Republicans and coaches' groups.",
       "evidence_left": [
-        "The suit was filed Dec. 14 in federal court in the Southern District of Ohio; the coalition includes both parties' attorneys general (Investing.com, Philadelphia Inquirer).",
-        "The rule takes effect in February 2027, and the states seek to postpone it pending the case (Cointelegraph, Casino.org)."
+        "Axios and The Washington Post: the House passed the amended act 218-205 on Dec. 15, five days after it collapsed on the floor. It needs another Senate vote before reaching President Trump.",
+        "AP via Yahoo Sports: the changes cap international athletes at 20% of most rosters from 2029 and limit coach buyouts. They also raise a student-athlete health fund cap to $200 million."
       ],
       "evidence_right": [
-        "The complaint puts the sports wagering market at $150 billion (Investing.com).",
-        "Casino.org reports that Massachusetts' top court upheld an injunction barring a prediction market operator from offering sports contracts without a license; this was not confirmed in the other sources reviewed."
+        "Axios: the Senate passed its version in September, and it is not clear the Senate has time to act before year-end.",
+        "Axios: House GOP leaders pulled their own SCORE Act in May after opposition from the Congressional Black Caucus and some Republicans."
       ],
       "sources": [
         {
-          "name": "Investing.com",
-          "url": "https://www.investing.com/news/economy-news/bipartisan-coalition-of-24-states-sues-cftc-over-sportsbetting-prediction-rule-5086051"
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/16/college-sports-bill-house-republicans"
         },
         {
-          "name": "Philadelphia Inquirer",
-          "url": "https://inquirer.com/politics/nation/prediction-market-rule-lawsuit-20261215.html"
+          "name": "The Washington Post",
+          "url": "https://www.washingtonpost.com/sports/2026/12/15/back-dead-college-sports-bill-passes-house-faces-test-senate/"
         },
         {
-          "name": "Cointelegraph",
-          "url": "https://cointelegraph.com/news/coalition-of-24-us-states-sue-to-block-cftcs-new-prediction-market-rule"
+          "name": "AP via Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-sports/articles/house-passes-revised-college-sports-021717744.html"
         },
         {
-          "name": "Casino.org",
-          "url": "https://www.casino.org/news/24-states-sue-trump-administration-over-sports-betting-on-prediction-markets/"
+          "name": "Senate Commerce Committee",
+          "url": "https://commerce.senate.gov/press/rep/release/house-passes-landmark-protect-college-sports-act"
         }
       ],
-      "sources_date": "December 15, 2026",
-      "sources_line": "Sourced from Investing.com, Philadelphia Inquirer, Cointelegraph, Casino.org, December 15, 2026."
+      "sources_date": "December 16, 2026",
+      "sources_line": "Sourced from Axios, The Washington Post, AP via Yahoo Sports, Senate Commerce Committee, December 16, 2026."
+    },
+    {
+      "category": "politics",
+      "category_label": "POLITICS",
+      "kicker": "COURTS & RELIGION",
+      "headline": "Supreme Court Leaves Ten Commandments School Laws in Place",
+      "dek": "The justices declined, without comment, to hear challenges to Texas and Louisiana classroom-display mandates.",
+      "pole_a_tag": "CONSERVATIVE",
+      "pole_b_tag": "LIBERAL",
+      "center_label": "BOTH SIDES",
+      "pole_a_label": "Conservative view",
+      "pole_b_label": "Liberal view",
+      "pole_a_bullets": [
+        "Texas argues that posting the text does not pressure students into a formal religious exercise, so it does not violate the Establishment Clause.",
+        "Louisiana Attorney General Liz Murrill says the laws have been in effect for months and are constitutional.",
+        "Supporters point to a Court that has taken a broad view of religious liberty and sharply limited Establishment Clause claims.",
+        "Texas Values, which backed the law and donates posters, says it should now be enforced and implemented."
+      ],
+      "pole_b_bullets": [
+        "The ACLU says the decision ignores the commitment to public schools serving all children regardless of faith, and the Founders' opposition to forced religious conformity.",
+        "Challengers argue the displays conflict with Stone v. Graham (1980), which struck down a nearly identical Kentucky law.",
+        "Non-Christian faith leaders say state-mandated wording marginalizes their beliefs, and American Atheists warns of religious bullying.",
+        "Plaintiff Rabbi Mara Nathan says Texas politicians were allowed to violate families' religious freedom."
+      ],
+      "pole_a_who": "Positions commonly voiced by Texas and Louisiana officials and groups such as Texas Values.",
+      "pole_b_who": "Positions commonly voiced by the ACLU, plaintiff families, non-Christian faith leaders and atheist groups.",
+      "evidence_left": [
+        "AP via PBS: on Dec. 14 the Court turned down appeals from Texas families and a Louisiana teacher without explanation, with no noted dissents.",
+        "Reuters: the Court's 1980 Stone v. Graham ruling struck down a nearly identical Kentucky law; the 5th Circuit let Louisiana's law take effect in February 2026, finding the challenge premature."
+      ],
+      "evidence_right": [
+        "The Washington Post: the outcome affects the 5th Circuit (Texas, Louisiana, Mississippi). Texas, Louisiana and Arkansas have such laws, but Arkansas's is blocked.",
+        "AP via PBS: Texas's incoming attorney general, Democrat Nathan Johnson, takes office in January and has declined to defend the law. Reuters calls the dispute likely to return to the Court."
+      ],
+      "sources": [
+        {
+          "name": "Reuters via Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/articles/us-supreme-court-leaves-rulings-144851187.html"
+        },
+        {
+          "name": "AP via PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/nation/supreme-court-allows-laws-in-2-states-requiring-ten-commandments-in-public-schools"
+        },
+        {
+          "name": "The Washington Post",
+          "url": "https://www.washingtonpost.com/politics/2026/12/14/supreme-court-declines-challenge-ten-commandments-classrooms/"
+        },
+        {
+          "name": "ABC News (AP)",
+          "url": "https://abcnews.com/US/wireStory/christian-faith-leaders-dismayed-supreme-court-allowing-ten-138947185"
+        }
+      ],
+      "sources_date": "December 16, 2026",
+      "sources_line": "Sourced from Reuters via Yahoo News, AP via PBS NewsHour, The Washington Post, ABC News (AP), December 16, 2026."
     }
   ]
 }
