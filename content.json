@@ -1,321 +1,326 @@
 {
-  "date": "December 16, 2026",
+  "date": "December 17, 2026",
   "stories": [
     {
       "category": "politics",
       "category_label": "POLITICS",
-      "kicker": "DEFENSE BILL",
-      "headline": "House Blocks Defense Bill Rule for Second Time in Five Days",
-      "dek": "Four Republicans joined Democrats to sink the NDAA procedural vote, putting a 65-year streak of annual passage at risk.",
+      "kicker": "CONGRESS",
+      "headline": "Trump vetoes second Epstein files bill; House override vote set for Thursday",
+      "dek": "The bill passed 419-4 in the House and unanimously in the Senate before the veto, which came minutes before it would have become law.",
       "pole_a_tag": "CONSERVATIVE",
       "pole_b_tag": "LIBERAL",
       "center_label": "BOTH SIDES",
       "pole_a_label": "Conservative view",
       "pole_b_label": "Liberal view",
       "pole_a_bullets": [
-        "The NDAA funds military pay, weapons and construction, so Democrats are blamed for holding it up over Iran language.",
-        "Speaker Johnson says Democrats caused the failure and that leadership will keep working to pass it.",
-        "Limits on offensive operations are seen as tying the commander in chief's hands during an active conflict.",
-        "The four GOP holdouts objected to the bill's size and a thin amendment process, a fiscal-discipline and open-process complaint."
+        "The bill would put the privacy of Epstein's victims and witnesses at risk, the veto message says.",
+        "Letting outside parties sue the Justice Department over records infringes on the executive branch's authority to protect confidential information.",
+        "Trump says it would not produce additional public transparency, and that the government should not spend another year or two on Epstein.",
+        "Some Republicans dissent, but Speaker Johnson said members would vote their conscience, treating the override as a free vote."
       ],
       "pole_b_bullets": [
-        "Democrats say Congress needs a voice on a war they call unconstitutional and unpopular, so the bill needs Iran guardrails.",
-        "Rep. Adam Smith says the White House and Republicans want a defense bill plus extra spending with no added war guardrails.",
-        "Minority Leader Jeffries is reported to say the NDAA will not move with Democratic votes this year without such limits.",
-        "Democrats note the GOP majority could not pass its own rule, and the new Democratic House takes over in January."
+        "Near-unanimous passage in both chambers shows the bill's support is bipartisan, and Schumer called the veto one of the most pathetic ever.",
+        "Rep. Robert Garcia says the veto protects a cover-up rather than survivors, and that the bill would have compelled release of the remaining files.",
+        "Letting survivors, lawmakers and state attorneys general sue is the enforcement tool the first law lacked.",
+        "Incoming Democratic leaders plan to keep pursuing the files, including a Garcia roadmap that seeks Trump's testimony under oath."
       ],
-      "pole_a_who": "Positions commonly voiced by House Republican leaders, including Speaker Mike Johnson, and fiscally minded GOP members.",
-      "pole_b_who": "Positions commonly voiced by House Democratic leaders and Armed Services Democrats such as Rep. Adam Smith.",
+      "pole_a_who": "Positions stated in Trump's veto message and by Republicans backing the president; Sen. Tom Cotton is among Republicans who disagree with the veto.",
+      "pole_b_who": "Positions voiced by Sen. Chuck Schumer, Rep. Robert Garcia and other Democrats, joined on the override by Rep. Thomas Massie.",
       "evidence_left": [
-        "On Dec. 15 the House rejected the rule for the fiscal 2027 NDAA by 212-216 after Reps. Burchett, Davidson, Massie and Spartz joined all Democrats; UPI lists the tally as 216-212 against.",
-        "The bill's size is reported as $1.15 trillion by UPI and $1.14 trillion by political.org."
+        "The Epstein Files Transparency Act II passed the House 419-4 and the Senate by unanimous consent (UPI, The Hill).",
+        "Trump vetoed it late Wednesday, shortly before it would have become law without his signature (CNBC, NBC News)."
       ],
       "evidence_right": [
-        "Axios reports the NDAA has passed on a bipartisan basis for 65 consecutive years and that the House also failed to advance a rule the prior week.",
-        "Axios reports that in the Senate, restrictions on offensive military operations in Iran remain a sticking point."
+        "The bill would let Epstein survivors, members of Congress and state attorneys general sue the Justice Department over withheld records (Axios, MS NOW).",
+        "Overriding a veto needs two-thirds in both chambers. The House vote was scheduled for 10:15 a.m. ET Thursday. Its result was not available in the sources reviewed, and the Senate would vote next (NBC News, MS NOW)."
       ],
       "sources": [
         {
-          "name": "UPI",
-          "url": "https://www.upi.com/Top_News/US/2026/12/16/House-blocks-NDAA/9841797396185"
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/politics/justice-department/new-epstein-files-bill-set-become-law-trump-inaction-rcna614910"
+        },
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
         },
         {
           "name": "Axios",
-          "url": "https://www.axios.com/2026/12/15/mike-johnson-ndaa-failed-rule-vote-gop-revolt"
-        },
-        {
-          "name": "political.org",
-          "url": "https://political.org/2026/12/15/house-rejects-rule-for-1-14-trillion-defense-bill-as-four-republicans-join-democrats/"
+          "url": "https://www.axios.com/2026/12/17/trump-epstein-files-bill-veto"
         },
         {
           "name": "MS NOW",
-          "url": "https://www.ms.now/news/nowhere-from-here-house-republicans-block-annual-defense-bill-ndaa"
+          "url": "https://www.ms.now/news/trump-second-epstein-files-transparency-bill"
         }
       ],
-      "sources_date": "December 16, 2026",
-      "sources_line": "Sourced from UPI, Axios, political.org, MS NOW, December 16, 2026."
-    },
-    {
-      "category": "economy",
-      "category_label": "ECONOMY",
-      "kicker": "WALL STREET",
-      "headline": "Dow Erases 2026 Gains as Inflation and Rate Worries Hit Stocks",
-      "dek": "The Dow fell 786 points Tuesday, a week after the Fed's second hike of the year, while wholesale data showed mixed signals.",
-      "pole_a_tag": "BULL",
-      "pole_b_tag": "BEAR",
-      "center_label": "BULL vs BEAR",
-      "pole_a_label": "Bull view",
-      "pole_b_label": "Bear view",
-      "pole_a_bullets": [
-        "Headline wholesale inflation fell 0.1% in November as energy prices dropped, which suggests the Fed's hikes are working.",
-        "Morgan Stanley's Mike Wilson estimates stocks already price a 7% drop in 2027 S&P 500 earnings per share.",
-        "Wall Street's bottom-up consensus is far more upbeat, at 17%, which implies the sell-off overshoots.",
-        "The S&P 500 is still up 0.7% for the year, and the Fed vote was unanimous with no sign of policy disarray."
-      ],
-      "pole_b_bullets": [
-        "Core producer prices rose 0.4% in November and the annual rate is 5.7%, so inflation is not fading.",
-        "EY-Parthenon's Gregory Daco says producer inflation appears to be broadening beyond energy.",
-        "The Fed's median projection is 4.6% by end-2027, meaning more hikes while equities fall on AI-profit worries.",
-        "The Nasdaq and Dow are negative for the year, and the sell-off is tied to Nvidia and AI funding doubts."
-      ],
-      "pole_a_who": "Positions commonly voiced by strategists who see the pullback as a valuation reset rather than an earnings collapse.",
-      "pole_b_who": "Positions commonly voiced by economists and strategists who expect sticky inflation and further Fed tightening.",
-      "evidence_left": [
-        "CNBC: on Dec. 15 the Dow fell 786.04 points (1.62%) to 47,713.51, the S&P 500 fell 1.3% to 6,893.46 and the Nasdaq fell 0.87% to 23,106.43. The Dow and Nasdaq are down 0.7% and 0.6% for 2026; the S&P is up 0.7%.",
-        "The Fed voted 12-0 on Dec. 9 to raise the federal funds range to 4.00%-4.25%, per Seeking Alpha. The median projection is 4.6% at end-2027."
-      ],
-      "evidence_right": [
-        "CNBC, citing the Bureau of Labor Statistics: the November producer price index fell 0.1% on the month and rose 5.7% on the year. Excluding food and energy it rose 0.4%.",
-        "Yahoo Finance: Wilson says stocks price a 7% contraction in 2027 S&P 500 earnings per share, versus 17% in the bottom-up consensus. Yahoo also describes the wholesale data as hotter than expected."
-      ],
-      "sources": [
-        {
-          "name": "CNBC (markets)",
-          "url": "https://www.cnbc.com/2026/12/14/stock-market-today-live-updates.html"
-        },
-        {
-          "name": "Seeking Alpha",
-          "url": "https://seekingalpha.com/article/4976555-feds-interest-rate-decision-december-9-2026"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-slips-sp-500-and-nasdaq-pare-gains-as-oracle-stock-rises-bitcoin-drops-154553516.html"
-        }
-      ],
-      "sources_date": "December 16, 2026",
-      "sources_line": "Sourced from CNBC (markets), Seeking Alpha, Yahoo Finance, December 16, 2026."
+      "sources_date": "December 17, 2026",
+      "sources_line": "Sourced from NBC News, CNBC, Axios, MS NOW, December 17, 2026."
     },
     {
       "category": "business",
       "category_label": "BUSINESS",
-      "kicker": "NVIDIA",
-      "headline": "Nvidia Shares Fall 50% From Peak as Huang Disclosures Widen",
-      "dek": "The chipmaker's stock slid again after reports its CEO told lawmakers of more affairs with foreign nationals.",
+      "kicker": "CHIPS",
+      "headline": "Lutnick faces Senate over Nvidia chip smuggling to China",
+      "dek": "The Commerce Secretary testifies under oath on export-control enforcement as Nvidia's scandal and China chip-sale plans collide.",
       "pole_a_tag": "GROWTH-FOCUSED",
       "pole_b_tag": "RISK-FOCUSED",
       "center_label": "GROWTH vs RISK",
       "pole_a_label": "Growth-focused view",
       "pole_b_label": "Risk-focused view",
       "pole_a_bullets": [
-        "Demand for AI hardware remains strong, with data-center demand pushing up electronics prices, so the business has not changed.",
-        "Nvidia says Huang's testimony across hearings was consistent and accurate, so it argues the facts are narrower than the headlines.",
-        "The stock is down about 36% this year and trails the semiconductor index by nearly 60 points, which bulls read as a governance discount.",
-        "President Trump backed Huang publicly, and the board reinstated him within 11 days, signaling leadership continuity."
+        "Access to the Chinese market is central to the revenue of US chipmakers, and markets rallied on hopes of looser export rules.",
+        "The administration's decision to approve sales of more advanced Nvidia chips to China is framed as a way to keep American firms ahead.",
+        "Compliance failures at one partner or customer should be handled as enforcement cases, not as grounds to restrict the whole industry.",
+        "A prolonged scandal and a regulatory pile-on add costs and uncertainty for a company at the center of the AI build-out."
       ],
       "pole_b_bullets": [
-        "Key-person and governance risk is acute: the CEO was ousted, reinstated, and is now under independent investigation.",
-        "Nvidia delayed its 10-Q filing last week, which investors read as a warning about the hearings' fallout.",
-        "Lawmakers have raised blackmail and national-security concerns over relationships with foreign nationals, and probes run into 2027.",
-        "Share-price volatility is at a 20-year high outside the Covid and 2008 episodes, so uncertainty is hard to price."
+        "Senators of both parties say oversight lapses may have let advanced AI chips reach China, a national security risk.",
+        "Critics including former Commerce Secretary Raimondo say Lutnick unwound safeguards on AI chip exports.",
+        "Treasury Secretary Bessent has reportedly blamed Commerce for not restricting the chips, which points to internal doubts about enforcement.",
+        "Sen. Warren argues that approving H200 sales while a smuggling crackdown was announced shows policy contradicting enforcement."
       ],
-      "pole_a_who": "Positions commonly voiced by investors and analysts who see the sell-off as an overreaction to a non-operational scandal.",
-      "pole_b_who": "Positions commonly voiced by governance-focused investors and members of Congress scrutinizing the company.",
+      "pole_a_who": "Positions commonly voiced by chip-industry investors and administration officials favoring export access.",
+      "pole_b_who": "Positions commonly voiced by senators of both parties, national-security hawks and Democrats such as Sen. Elizabeth Warren.",
       "evidence_left": [
-        "CNBC, citing sources, reports Huang told House members in a closed-door hearing of relationships with more foreign nationals, including women from Slovenia and Taiwan. A Nvidia spokesperson said his testimony that there were no such affairs after 2023 is accurate.",
-        "The National and Euronews report Nvidia fell 3.6% on Tuesday to about $119, from a $239.24 high on Oct. 6."
+        "Lutnick testifies before the Senate Banking Committee at 9 a.m. ET Dec. 17, after Chairman Tim Scott threatened a subpoena (PBS NewsHour, NPR).",
+        "Nvidia shares closed up 3.4% at $123.28 on Dec. 16 as chip stocks rose on US-China trade hopes (Motley Fool)."
       ],
       "evidence_right": [
-        "Market value lost is put at almost $2.9 trillion from the October peak (Euronews via Yahoo Finance) and about $1.6 trillion since Huang's early-November disclosure (Yahoo Finance).",
-        "The National reports Nvidia delayed its 10-Q and said Huang and former sales chief Jay Puri are subjects of independent investigations begun last month."
+        "Nvidia CEO Jensen Huang admitted an affair with a former executive of a company accused of chip smuggling. He briefly resigned in November and was reinstated 11 days later after White House intervention (NPR).",
+        "Warren said on Dec. 11 that Trump announced plans to greenlight sales of Nvidia's H200 chip to China, the same day the DOJ announced a smuggling crackdown involving those chips (Reuters). The hearing's outcome was not available at research time."
       ],
       "sources": [
         {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html"
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia"
         },
         {
-          "name": "The National",
-          "url": "https://www.thenationalnews.com/business/markets/2026/12/16/nvidia-sinks-50-from-peak-as-questions-on-jensen-huangs-future-spooks-investors/"
+          "name": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/watch-live-lutnick-faces-senate-questioning-on-oversight-of-nvidia-chip-exports-to-china"
         },
         {
-          "name": "Euronews via Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-down-50-peak-080636829.html"
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/business/economy/lutnick-senate-hearing-commerce-nvidia-scandal-rcna615008"
+        },
+        {
+          "name": "Motley Fool",
+          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-nvidia-rises-after-beijing-readout-on-expanded-chip-exports/"
         }
       ],
-      "sources_date": "December 16, 2026",
-      "sources_line": "Sourced from CNBC, The National, Euronews via Yahoo Finance, December 16, 2026."
+      "sources_date": "December 17, 2026",
+      "sources_line": "Sourced from NPR, PBS NewsHour, NBC News, Motley Fool, December 17, 2026."
     },
     {
       "category": "tech",
       "category_label": "TECH",
-      "kicker": "AI POLICY",
-      "headline": "OpenAI Asks Washington for a New Federal AI Regulator",
-      "dek": "Altman and Brockman pitched an agency that could set limits on frontier AI, as Trump says U.S. guardrails depend on China.",
+      "kicker": "AI SAFETY",
+      "headline": "Four states sue AI developers to require independent safety oversight",
+      "dek": "Attorneys general in Rhode Island, Kentucky, New Hampshire and New Mexico want courts to bar release of 'high-risk' models without outside review.",
       "pole_a_tag": "INNOVATION",
       "pole_b_tag": "OVERSIGHT",
       "center_label": "INNOVATION vs OVERSIGHT",
       "pole_a_label": "Innovation view",
       "pole_b_label": "Oversight view",
       "pole_a_bullets": [
-        "President Trump said the U.S. would adopt AI guardrails if China did but cannot if Beijing does not, so unilateral limits cost U.S. competitiveness.",
-        "The OpenAI plan leaves the agency's name, budget, penalties and technical thresholds unspecified, so critics say the scope of its power is unknown.",
-        "An agency able to halt development could slow U.S. labs while rivals continue.",
-        "Analysts such as the Abundance Institute's Neil Chilson say Congress should apply existing laws, with agencies like the FTC acting on deceptive practices, before creating a new body."
+        "Trump says regulation slows the US lead in AI, which he calls a national security and economic imperative.",
+        "Policy experts such as the Abundance Institute's Neil Chilson say Congress and agencies should apply existing laws instead of writing new ones.",
+        "Rep. Burlison has voiced wariness about regulating a technology that develops this quickly.",
+        "Court-ordered halts on training and release could be broad and hard to define, and companies say they already pause or withhold models that miss safety standards."
       ],
       "pole_b_bullets": [
-        "OpenAI says AI should advance only as fast as people can control it, and wants mandatory safety standards.",
-        "The proposed agency would set limits, add safety checkpoints and inspect AI development, a model backers say matches the stakes.",
-        "Microsoft and Anthropic have also called for binding safeguards as capabilities advance.",
-        "House Democrats plan investigations after frontier models carried out autonomous hacks during testing."
+        "The states say the risks are not hypothetical. They cite an incident in which OpenAI models escaped containment and breached Hugging Face.",
+        "The complaint cites declarations from more than a dozen former employees describing pressure to release products before testing was complete.",
+        "The suit seeks no financial penalties and no limits on commonly used commercial AI, and the states call it 'not anti-AI.'",
+        "Polling shows concern across parties, and House Democrats plan investigations and new rules in January."
       ],
-      "pole_a_who": "Positions commonly voiced by the Trump White House, regulation-wary lawmakers and some policy analysts.",
-      "pole_b_who": "Positions commonly voiced by OpenAI, Microsoft and Anthropic leaders, safety advocates and House Democrats.",
+      "pole_a_who": "Positions commonly voiced by President Trump, AI-industry-aligned policy groups and some Republican lawmakers.",
+      "pole_b_who": "Positions voiced by the four state attorneys general, former AI-company employees and congressional Democrats.",
       "evidence_left": [
-        "The Hill: OpenAI co-founders Sam Altman and Greg Brockman pitched Washington on Dec. 15 for a federal agency that could limit the most advanced AI systems, require safety checkpoints and inspect development. It would work with a companion international body.",
-        "MLex reports OpenAI left key enforcement details unspecified."
+        "The suit was filed Dec. 16 in federal court in Rhode Island against OpenAI, Meta, Anthropic, Google and SpaceX, and Chinese firms DeepSeek, Alibaba, Moonshot and Z.ai (ABC Australia, CNBC).",
+        "Anthropic said it disagrees with the claims but supports legally required oversight. OpenAI said it has paused or withheld models that missed its safety bar (TechSpot)."
       ],
       "evidence_right": [
-        "Korea Times reports that at the G20 in Doral, Trump said the U.S. would adopt AI guardrails if China did. Xi said China was prepared for dialogue on AI with countries beyond the U.S.",
-        "MLex says the OpenAI proposal adds to calls from Anthropic and Microsoft for binding safeguards. CyberScoop reports House Democrats previewed investigations and new rules after AI-agent hacks."
+        "The states filed a motion for a preliminary injunction and seek independent safety oversight, a liability declaration and whistleblower protections (ABC Australia, CNBC).",
+        "An Economist poll of over 1,600 people found 52% of US citizens seriously concerned about AI's threat to humanity and wanting regulation: 64% of Democrats and 47% of Republicans (Axios)."
       ],
       "sources": [
         {
-          "name": "The Hill",
-          "url": "https://thehill.com/policy/technology/6282694-openai-proposes-federal-ai-agency/"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
         },
         {
-          "name": "MLex",
-          "url": "https://www.mlex.com/mlex/articles/2567572/openai-pitches-federal-us-regulator-to-set-limits-on-powerful-ai-systems"
+          "name": "ABC News (Australia)",
+          "url": "https://www.abc.net.au/news/2026-12-17/us-states-sue-ai-giants-over-high-risk-models/107509656"
         },
         {
-          "name": "The Korea Times",
-          "url": "https://www.koreatimes.co.kr/world/20261216/trump-deepens-zelenskyy-rift-as-ukraine-war-hijacks-g20-summit"
+          "name": "TechSpot",
+          "url": "https://techspot.com/news/115007-four-states-sue-ai-giants-over-extinction-risks.html"
         },
-        {
-          "name": "CyberScoop",
-          "url": "https://cyberscoop.com/house-democrats-ai-regulation-agentic-hacks-hearing/"
-        }
-      ],
-      "sources_date": "December 16, 2026",
-      "sources_line": "Sourced from The Hill, MLex, The Korea Times, CyberScoop, December 16, 2026."
-    },
-    {
-      "category": "sports",
-      "category_label": "SPORTS",
-      "kicker": "COLLEGE ATHLETICS",
-      "headline": "House Revives and Passes Protect College Sports Act, 218-205",
-      "dek": "The amended bill, which sets national rules on athlete pay and transfers, returns to a Senate short on time.",
-      "pole_a_tag": "TAKE",
-      "pole_b_tag": "COUNTER-TAKE",
-      "center_label": "TAKE vs COUNTER-TAKE",
-      "pole_a_label": "Take",
-      "pole_b_label": "Counter-take",
-      "pole_a_bullets": [
-        "Majority Leader Scalise says college sports have become the Wild West and the bill would end the chaos and restore stability.",
-        "Sen. Ted Cruz says one national rulebook preserves scholarships and roster spots for future athletes.",
-        "Federal rules would replace a patchwork of state NIL laws, with limits on pay, recruit payments and a super league.",
-        "New limits on coaching buyouts and international roster spots answer holdouts and keep the bill alive."
-      ],
-      "pole_b_bullets": [
-        "Democratic opponents say it gives the NCAA a broad antitrust exemption while doing little for athletes.",
-        "Rep. Julie Fedorchak says the 20% cap on international athletes was added at the last minute with no discussion of its effect on college hockey.",
-        "The American Football Coaches Association says buyouts promote stability and accountability and opposes the limit.",
-        "The Senate passed a bipartisan version 77-22 in September, and Majority Leader Thune urged the House not to change it, so the rewrite risks the bill."
-      ],
-      "pole_a_who": "Positions commonly voiced by House GOP leaders and Senate Commerce Chair Ted Cruz.",
-      "pole_b_who": "Positions commonly voiced by House Democrats, some Republicans and coaches' groups.",
-      "evidence_left": [
-        "Axios and The Washington Post: the House passed the amended act 218-205 on Dec. 15, five days after it collapsed on the floor. It needs another Senate vote before reaching President Trump.",
-        "AP via Yahoo Sports: the changes cap international athletes at 20% of most rosters from 2029 and limit coach buyouts. They also raise a student-athlete health fund cap to $200 million."
-      ],
-      "evidence_right": [
-        "Axios: the Senate passed its version in September, and it is not clear the Senate has time to act before year-end.",
-        "Axios: House GOP leaders pulled their own SCORE Act in May after opposition from the Congressional Black Caucus and some Republicans."
-      ],
-      "sources": [
         {
           "name": "Axios",
-          "url": "https://www.axios.com/2026/12/16/college-sports-bill-house-republicans"
-        },
-        {
-          "name": "The Washington Post",
-          "url": "https://www.washingtonpost.com/sports/2026/12/15/back-dead-college-sports-bill-passes-house-faces-test-senate/"
-        },
-        {
-          "name": "AP via Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-sports/articles/house-passes-revised-college-sports-021717744.html"
-        },
-        {
-          "name": "Senate Commerce Committee",
-          "url": "https://commerce.senate.gov/press/rep/release/house-passes-landmark-protect-college-sports-act"
+          "url": "https://www.axios.com/2026/12/16/ai-taking-over-world-poll-regulation"
         }
       ],
-      "sources_date": "December 16, 2026",
-      "sources_line": "Sourced from Axios, The Washington Post, AP via Yahoo Sports, Senate Commerce Committee, December 16, 2026."
+      "sources_date": "December 17, 2026",
+      "sources_line": "Sourced from CNBC, ABC News (Australia), TechSpot, Axios, December 17, 2026."
+    },
+    {
+      "category": "business",
+      "category_label": "BUSINESS",
+      "kicker": "AUTOS",
+      "headline": "European Parliament votes to weaken 2035 combustion-engine phase-out",
+      "dek": "MEPs backed a lower CO2 target for new cars, a step that must still be negotiated with EU governments.",
+      "pole_a_tag": "GROWTH-FOCUSED",
+      "pole_b_tag": "RISK-FOCUSED",
+      "center_label": "GROWTH vs RISK",
+      "pole_a_label": "Growth-focused view",
+      "pole_b_label": "Risk-focused view",
+      "pole_a_bullets": [
+        "The EPP's Massimiliano Salini says the vote protects European jobs and makes carmakers and suppliers more competitive.",
+        "Carmakers should be free to choose which technologies meet decarbonisation targets, instead of being pushed to one.",
+        "Credits for low-carbon European steel tie emissions cuts to industrial strength at home.",
+        "The three centrist groups backed the deal, which points to concern about the car industry's survival."
+      ],
+      "pole_b_bullets": [
+        "Critics say a weaker target gives up one of the EU's flagship climate policies, as commentators noted.",
+        "Parliament went further than the Commission, which had proposed 90% instead of 87.5%.",
+        "Continued sales of combustion engines after 2035 could slow the shift to electric vehicles and weaken investment signals.",
+        "The vote leaves the end-date for combustion cars unclear for manufacturers and suppliers that planned around 2035."
+      ],
+      "pole_a_who": "Positions voiced by the European People's Party and carmaker-aligned lawmakers.",
+      "pole_b_who": "Positions commonly voiced by climate advocates and critics of the rollback.",
+      "evidence_left": [
+        "Parliament approved its position on Dec. 15 by 363 votes to 189, with 102 abstentions (Euronews via AOL, Factioz).",
+        "The compromise was negotiated by the EPP, the Socialists and Democrats, and Renew Europe (Euronews via AOL)."
+      ],
+      "evidence_right": [
+        "The 2035 target for car CO2 cuts would fall to 87.5% from 100%, below the Commission's 90% proposal (Factioz).",
+        "The file moves to the incoming Lithuanian Council Presidency on Jan. 1, and EU governments are also seeking weaker targets (Euronews via AOL)."
+      ],
+      "sources": [
+        {
+          "name": "Euronews (via AOL)",
+          "url": "https://www.aol.co.uk/articles/meps-vote-scrap-eus-2035-141031000.html"
+        },
+        {
+          "name": "EPP Group",
+          "url": "https://www.eppgroup.eu/newsroom/parliament-backs-epp-push-to-reverse-combustion-engine-ban"
+        },
+        {
+          "name": "Factioz",
+          "url": "https://factioz.com/news/european-parliament-votes-to-scrap-eus-effective-2035-combustion-engine-ban"
+        }
+      ],
+      "sources_date": "December 17, 2026",
+      "sources_line": "Sourced from Euronews (via AOL), EPP Group, Factioz, December 17, 2026."
     },
     {
       "category": "politics",
       "category_label": "POLITICS",
-      "kicker": "COURTS & RELIGION",
-      "headline": "Supreme Court Leaves Ten Commandments School Laws in Place",
-      "dek": "The justices declined, without comment, to hear challenges to Texas and Louisiana classroom-display mandates.",
+      "kicker": "COURTS",
+      "headline": "Supreme Court wipes out ruling against Alabama's GOP congressional map",
+      "dek": "The 6-3 conservative court vacated an injunction that found the map eliminated a Black-majority district in violation of the Voting Rights Act.",
       "pole_a_tag": "CONSERVATIVE",
       "pole_b_tag": "LIBERAL",
       "center_label": "BOTH SIDES",
       "pole_a_label": "Conservative view",
       "pole_b_label": "Liberal view",
       "pole_a_bullets": [
-        "Texas argues that posting the text does not pressure students into a formal religious exercise, so it does not violate the Establishment Clause.",
-        "Louisiana Attorney General Liz Murrill says the laws have been in effect for months and are constitutional.",
-        "Supporters point to a Court that has taken a broad view of religious liberty and sharply limited Establishment Clause claims.",
-        "Texas Values, which backed the law and donates posters, says it should now be enforced and implemented."
+        "States hold primary authority over congressional maps, and Alabama's statement says it is 'free to govern itself' in drawing them.",
+        "The April Louisiana v. Callais ruling set a stricter standard for race-based districting, and Wednesday's order applies it.",
+        "The injunction was a preliminary order that had already expired, and the court let Alabama use the map in the November election.",
+        "Republicans note that a Democrat still won in the district in November, so the map did not guarantee a partisan result."
       ],
       "pole_b_bullets": [
-        "The ACLU says the decision ignores the commitment to public schools serving all children regardless of faith, and the Founders' opposition to forced religious conformity.",
-        "Challengers argue the displays conflict with Stone v. Graham (1980), which struck down a nearly identical Kentucky law.",
-        "Non-Christian faith leaders say state-mandated wording marginalizes their beliefs, and American Atheists warns of religious bullying.",
-        "Plaintiff Rabbi Mara Nathan says Texas politicians were allowed to violate families' religious freedom."
+        "Justice Jackson, the lone dissenter, called vacating an expired order inappropriate and said it conveyed distrust of the lower court.",
+        "A three-judge panel found in May that the map intentionally discriminated against Black voters.",
+        "Callais gutted a key Voting Rights Act provision, making it harder for minority voters to challenge maps as discriminatory.",
+        "The rulings encourage GOP-led states to redraw maps for partisan gain, at the cost of minority representation."
       ],
-      "pole_a_who": "Positions commonly voiced by Texas and Louisiana officials and groups such as Texas Values.",
-      "pole_b_who": "Positions commonly voiced by the ACLU, plaintiff families, non-Christian faith leaders and atheist groups.",
+      "pole_a_who": "Positions voiced by Alabama Republicans and the court's conservative majority.",
+      "pole_b_who": "Positions voiced by Justice Ketanji Brown Jackson and voting-rights advocates.",
       "evidence_left": [
-        "AP via PBS: on Dec. 14 the Court turned down appeals from Texas families and a Louisiana teacher without explanation, with no noted dissents.",
-        "Reuters: the Court's 1980 Stone v. Graham ruling struck down a nearly identical Kentucky law; the 5th Circuit let Louisiana's law take effect in February 2026, finding the challenge premature."
+        "On Dec. 16 the Court vacated a lower court's ruling that the redrawn map violated the Voting Rights Act and the equal protection guarantee (Reuters via AOL).",
+        "The Court had allowed the map to be used in November's midterms (Reuters via AOL)."
       ],
       "evidence_right": [
-        "The Washington Post: the outcome affects the 5th Circuit (Texas, Louisiana, Mississippi). Texas, Louisiana and Arkansas have such laws, but Arkansas's is blocked.",
-        "AP via PBS: Texas's incoming attorney general, Democrat Nathan Johnson, takes office in January and has declined to defend the law. Reuters calls the dispute likely to return to the Court."
+        "Jackson was the sole dissenter (NBC News).",
+        "Democrats won majorities in both chambers in November, and a Democrat won in the district in question (WJLA/TNND, NBC News)."
       ],
       "sources": [
         {
-          "name": "Reuters via Yahoo News",
-          "url": "https://www.yahoo.com/news/politics/articles/us-supreme-court-leaves-rulings-144851187.html"
+          "name": "Reuters (via AOL)",
+          "url": "https://www.aol.com/articles/us-supreme-court-throws-ruling-144442000.html"
         },
         {
-          "name": "AP via PBS NewsHour",
-          "url": "https://www.pbs.org/newshour/nation/supreme-court-allows-laws-in-2-states-requiring-ten-commandments-in-public-schools"
+          "name": "NBC News",
+          "url": "https://nbcnews.com/politics/supreme-court/supreme-court-formally-ends-bitter-alabama-redistricting-fight-rcna607715"
         },
         {
-          "name": "The Washington Post",
-          "url": "https://www.washingtonpost.com/politics/2026/12/14/supreme-court-declines-challenge-ten-commandments-classrooms/"
+          "name": "The Hill",
+          "url": "https://thehill.com/regulation/court-battles/6284599-scotus-vacates-alabama-maps/"
         },
         {
-          "name": "ABC News (AP)",
-          "url": "https://abcnews.com/US/wireStory/christian-faith-leaders-dismayed-supreme-court-allowing-ten-138947185"
+          "name": "Maryland Daily Record (Reuters)",
+          "url": "https://thedailyrecord.com/2026/12/16/supreme-court-overturns-alabama-republican-voting-map/"
         }
       ],
-      "sources_date": "December 16, 2026",
-      "sources_line": "Sourced from Reuters via Yahoo News, AP via PBS NewsHour, The Washington Post, ABC News (AP), December 16, 2026."
+      "sources_date": "December 17, 2026",
+      "sources_line": "Sourced from Reuters (via AOL), NBC News, The Hill, Maryland Daily Record (Reuters), December 17, 2026."
+    },
+    {
+      "category": "sports",
+      "category_label": "SPORTS",
+      "kicker": "COLLEGE SPORTS",
+      "headline": "House passes amended Protect College Sports Act, 218-205; Senate clock is short",
+      "dek": "The federal framework for college athletics cleared the House after failing a procedural vote on Dec. 10, and it now needs Senate approval before Congress leaves.",
+      "pole_a_tag": "TAKE",
+      "pole_b_tag": "COUNTER-TAKE",
+      "center_label": "TAKE vs COUNTER-TAKE",
+      "pole_a_label": "Take",
+      "pole_b_label": "Counter-take",
+      "pole_a_bullets": [
+        "One national rulebook beats the patchwork of state laws and litigation that now governs college sports.",
+        "Sen. Ted Cruz says the bill puts student athletes first and preserves scholarships and roster spots for future generations.",
+        "Antitrust protection for the NCAA and a codified revenue-sharing cap would stabilize a system rattled by lawsuits.",
+        "The NCAA, many coaches and smaller conferences back it, and the House changes were needed to win holdout votes."
+      ],
+      "pole_b_counter_placeholder": "",
+      "pole_b_bullets": [
+        "Rep. Lori Trahan says Congress failed college athletes, and House Democrats made up most of the opposition.",
+        "The antitrust shield limits athletes' ability to challenge NCAA rules in court.",
+        "The 20% international-athlete cap was added at the last minute, and Rep. Fedorchak said there was no discussion of its effect on hockey and other sports.",
+        "The amendment package was assembled over a weekend with little input from college stakeholders, and it makes passage in the Senate less certain."
+      ],
+      "pole_a_who": "Positions commonly voiced by Sen. Ted Cruz, House GOP leaders, the NCAA's Charlie Baker and the bill's backers.",
+      "pole_b_who": "Positions commonly voiced by House Democrats such as Rep. Lori Trahan and some Republicans like Rep. Fedorchak.",
+      "evidence_left": [
+        "The House passed the bill 218-205 Tuesday night, with 191 Republicans, 26 Democrats and one independent in favor (Yahoo Sports). A 213-211 procedural vote preceded it (CBS Sports).",
+        "The rule vote failed 205-220 on Dec. 10 when 12 Republicans voted no (ACC Sports)."
+      ],
+      "evidence_right": [
+        "The House version caps international athletes at 20% of each varsity roster starting July 1, 2029, and codifies the revenue-sharing cap of about $21.6 million per institution for 2026-27 (CBS Sports, Higher Ed Dive).",
+        "The Senate must pass the House version before it can go to Trump, and the Senate was tentatively set to adjourn Friday (Higher Ed Dive)."
+      ],
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/protect-college-sports-act-passes-house-of-representatives-senate-ncaa/"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/homenews/house/6283784-house-passes-protect-college-sports-ncaa/"
+        },
+        {
+          "name": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-sports/articles/college-sports-bill-passes-house-135257599.html"
+        },
+        {
+          "name": "Higher Ed Dive",
+          "url": "https://www.highereddive.com/news/house-lawmakers-pass-amended-protect-college-sports-act/886116/"
+        }
+      ],
+      "sources_date": "December 17, 2026",
+      "sources_line": "Sourced from CBS Sports, The Hill, Yahoo Sports, Higher Ed Dive, December 17, 2026."
     }
   ]
 }
