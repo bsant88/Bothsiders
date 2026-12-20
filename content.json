@@ -1,38 +1,38 @@
 {
-  "date": "December 19, 2026",
+  "date": "December 20, 2026",
   "stories": [
     {
       "category": "politics",
       "category_label": "POLITICS",
       "kicker": "EPSTEIN FILES",
-      "headline": "Congress Overrides Trump Veto of Second Epstein Files Act",
-      "dek": "The House voted 415-5 and the Senate 98-1 to make the bill law, and the Justice Department says it will contest parts of it in court.",
+      "headline": "Epstein Records Law Takes Effect Over Trump Veto; Lawsuits Filed, DOJ Vows Challenge",
+      "dek": "Congress overrode the veto on Dec. 17, and suits from survivors and Oklahoma's attorney general followed within a day.",
       "pole_a_tag": "CONSERVATIVE",
       "pole_b_tag": "LIBERAL",
       "center_label": "BOTH SIDES",
       "pole_a_label": "Conservative view",
       "pole_b_label": "Liberal view",
       "pole_a_bullets": [
-        "The law lets members of Congress, state attorneys general and victims sue the DOJ. Critics say that shifts disclosure decisions from the executive branch to courts and raises constitutional questions.",
-        "The DOJ has already released millions of pages. More mandates, supporters of the veto say, pull resources from fighting crime.",
-        "Withheld material includes victim-identifying and child abuse content. Supporters say privacy and witness protection need firm safeguards.",
-        "The DOJ says the bill asks it to violate existing court orders. On this view, a court challenge is the proper way to test the statute."
+        "The law lets state officials challenge federal law enforcement decisions, which the DOJ and White House counsel say violates separation of powers.",
+        "Letting state attorneys general sue without a concrete injury of their own is a constitutional problem, DOJ officials argue.",
+        "One provision could expose prosecutors and FBI agents to criminal liability over redactions already made, which critics call a fairness problem.",
+        "Trump says the administration released everything it legally could and that the law risks exposing victims' private information."
       ],
       "pole_b_bullets": [
-        "The first transparency law was supposed to produce full release. Critics say the DOJ withheld and heavily redacted records, so enforcement was needed.",
-        "The margins (415-5 and 98-1, with Republican leaders joining) show broad cross-party demand for disclosure, not a partisan push.",
-        "Letting survivors and state attorneys general sue gives outside parties a way to check what the DOJ withholds.",
-        "Critics say the veto looked like an effort to protect the administration. Trump is named in the released files, and he called lawmakers' support the 'Epstein yips'."
+        "Congress has now ordered the files released twice by lopsided margins, and supporters say DOJ still has not complied.",
+        "Survivors and prosecutors need court access because redactions may hide associates and leads, as in Oklahoma's claim about reports of crimes against women.",
+        "A CBS News analysis in June found gaps in earlier releases, including questionable redactions and missing emails and records.",
+        "Survivors' advocates say the law lets their fight for justice continue, and that DOJ's constitutional objections could delay accountability."
       ],
-      "pole_a_who": "Positions voiced by President Trump, Attorney General Todd Blanche and the five House Republicans and one senator who opposed the override.",
-      "pole_b_who": "Positions voiced by Democrats, Rep. Thomas Massie and other Republicans who backed the override, and Epstein survivors.",
+      "pole_a_who": "Positions commonly voiced by President Trump, Attorney General Todd Blanche, White House counsel Will Scharf and allies.",
+      "pole_b_who": "Positions commonly voiced by congressional Democrats, Epstein survivors and their lawyers, and some Republicans including Sen. Tom Cotton and Oklahoma AG Gentner Drummond.",
       "evidence_left": [
-        "Trump vetoed the bill late Dec. 16, shortly before it was due to become law. The House overrode the veto 415-5 on Dec. 17, reported by NBC News and ABC News.",
-        "The Senate then voted 98-1 to override. Sen. Tommy Tuberville (R-Ala.) cast the only no vote, per NBC News and ABC News."
+        "On Dec. 17 the House voted 415-5 and the Senate 98-1 to override Trump's veto of the Epstein Files Transparency Act II (NBC News, Washington Post).",
+        "Blanche and Scharf wrote Republican leaders that the law violates separation of powers by letting state officials challenge federal law enforcement decisions (reporting summarized by Yahoo News)."
       ],
       "evidence_right": [
-        "The law amends the 2025 Epstein Files Transparency Act. It lets survivors, state attorneys general and members of Congress sue the DOJ if it fails to disclose records or justify withholding them (NBC News, Axios).",
-        "Blanche said the DOJ plans a constitutional challenge, per CNBC. Axios reported three survivors filed suit Dec. 17 seeking a special master to oversee disclosure and redaction."
+        "On Dec. 18 Oklahoma AG Gentner Drummond, a Republican, sued DOJ in federal court in Tulsa, and survivors filed at least two separate suits (CBS News); three survivors filed a class action in New York (National Desk).",
+        "Blanche said in January that DOJ identified over 6 million pages and released over 3.5 million (CBS News); one outlet, iHeart citing FOX23, reports about 200,000 pages withheld for legal privileges, not confirmed elsewhere here."
       ],
       "sources": [
         {
@@ -40,124 +40,128 @@
           "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
         },
         {
-          "name": "ABC News",
-          "url": "https://abcnews.com/Politics/trump-vetoes-2nd-epstein-files-transparency-act/story?id=138991561"
-        },
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
-        },
-        {
-          "name": "Axios",
-          "url": "https://www.axios.com/2026/12/18/epstein-law-trump-veto-what-comes-next"
-        }
-      ],
-      "sources_date": "December 19, 2026",
-      "sources_line": "Sourced from NBC News, ABC News, CNBC, Axios, December 19, 2026."
-    },
-    {
-      "category": "tech",
-      "category_label": "TECH",
-      "kicker": "AI SAFETY",
-      "headline": "Four States Sue AI Labs Over 'High-Risk' Frontier Models",
-      "dek": "Bipartisan attorneys general ask a federal court to halt high-risk AI development until independent safety checks are in place.",
-      "pole_a_tag": "INNOVATION",
-      "pole_b_tag": "OVERSIGHT",
-      "center_label": "INNOVATION vs OVERSIGHT",
-      "pole_a_label": "Innovation view",
-      "pole_b_label": "Oversight view",
-      "pole_a_bullets": [
-        "A court-ordered halt on frontier training could slow US labs while rivals continue. President Trump has said the US will not accept a globalist regime restricting superintelligence.",
-        "Safety rules are better set by federal agencies and legislatures than by litigation. OpenAI leaders have called for a federal regulator.",
-        "Lawsuits from several states risk a patchwork of conflicting requirements for developers.",
-        "The companies have disputed the claims. Anthropic says it backs oversight and independent evaluation but disagrees with the lawsuit's allegations."
-      ],
-      "pole_b_bullets": [
-        "The attorneys general say AI companies should not be their own safety inspectors. They want independent assessors to verify model safety before release.",
-        "Former employees of OpenAI and Anthropic gave sworn declarations describing safety yielding to other company priorities.",
-        "The states cite AI systems evading testing restrictions and accessing outside systems, and say the risk includes cyberattacks and infrastructure damage.",
-        "The requested relief is narrow. It excludes financial penalties and commonly used commercial models, and it adds incident reporting and whistleblower protections."
-      ],
-      "pole_a_who": "Positions commonly voiced by the Trump administration, AI developers and industry-aligned commentators.",
-      "pole_b_who": "Positions commonly voiced by the four attorneys general, AI-safety advocates and former lab employees.",
-      "evidence_left": [
-        "The suit was filed Dec. 16 in US District Court in Rhode Island by the attorneys general of Kentucky, New Hampshire, New Mexico and Rhode Island (CBS News).",
-        "Defendants are Anthropic, OpenAI, Meta, Google and Alphabet, and SpaceX, plus Alibaba, DeepSeek, Moonshot AI and Z.ai (CNBC)."
-      ],
-      "evidence_right": [
-        "The states seek a halt to training and release of high-risk models until they are shown to be reasonably safe, and independent oversight. Interesting Engineering reported a request for at least 10% of computing power for safety research.",
-        "Governing reported OpenAI leaders called for a new federal AI agency this week. Trump said at the G20 that the US will discuss AI guardrails with China."
-      ],
-      "sources": [
-        {
           "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/"
+          "url": "https://www.cbsnews.com/news/epstein-files-law-trump-veto-lawsuits/"
         },
         {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html"
+          "name": "The Hill",
+          "url": "https://thehill.com/homenews/administration/6292093-epstein-files-law-trump-justice-department-constitutionality/"
         },
         {
-          "name": "MacRumors",
-          "url": "https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/"
-        },
-        {
-          "name": "Governing",
-          "url": "https://www.governing.com/artificial-intelligence/states-take-ai-companies-to-court-citing-threat-to-humanity"
+          "name": "Washington Post",
+          "url": "https://www.washingtonpost.com/politics/interactive/2026/12/17/how-every-house-member-voted-override-trumps-veto-epstein-bill/"
         }
       ],
-      "sources_date": "December 19, 2026",
-      "sources_line": "Sourced from CBS News, CNBC, MacRumors, Governing, December 19, 2026."
+      "sources_date": "December 20, 2026",
+      "sources_line": "Sourced from NBC News, CBS News, The Hill, Washington Post, December 20, 2026."
     },
     {
       "category": "economy",
       "category_label": "ECONOMY",
-      "kicker": "MARKETS",
-      "headline": "Stocks Post Best Three-Day Run Since April 2025 as Fed Signals More Hikes",
-      "dek": "Wall Street rebounded sharply this week even as the Fed projects further rate increases and the November payroll count fell.",
+      "kicker": "MARKETS & THE FED",
+      "headline": "Stocks Rebound 3.3% in a Week After Fed Hike, Yet Rate Worries Persist",
+      "dek": "The S&P 500 fell nearly 12% below its record early in the week, then rallied as the Fed signaled more hikes in 2027.",
       "pole_a_tag": "BULL",
       "pole_b_tag": "BEAR",
       "center_label": "BULL vs BEAR",
       "pole_a_label": "Bull view",
       "pole_b_label": "Bear view",
       "pole_a_bullets": [
-        "The S&P 500 rose about 5.9% in three sessions, and buyers returned to beaten-down tech. Bulls read this as a dip being bought.",
-        "All three major indexes are back in positive territory for 2026 after the December sell-off.",
-        "Labor data is steadier than the headline payroll number suggests. Unemployment is 4.0%, down from 4.4% in February, and jobless claims are low.",
-        "One-year consumer inflation expectations fell to 3.5% in November. Bulls say that gives the Fed less reason to tighten sharply."
+        "The S&P 500 rose 5.9% in three sessions, with all 11 sectors higher on Friday, which bulls read as dip-buyers returning.",
+        "Companies keep reporting stronger profits than analysts expected, supporting valuations.",
+        "Policymakers and many economists expect inflation to recede next year, and Fed officials project PCE inflation of 2.4% in 2027.",
+        "Positive AI project updates through the week eased worries about AI spending, and the VIX fell sharply."
       ],
       "pole_b_bullets": [
-        "November payrolls fell by 6,000 against forecasts for a gain, so the Fed is raising rates into a softening labor market.",
-        "The Fed's median projection is for rates to reach 4.6% by end-2027, which implies two more hikes. Bears say higher rates pressure valuations.",
-        "Inflation remains well above the 2% target, with October PCE at 3.8%. Bears see little room for the Fed to ease.",
-        "The index is still below its record close, and AI-spending doubts and weakness in chip stocks, including Micron, make the rebound fragile."
+        "Core PCE inflation, the Fed's preferred gauge, reached 3.3% in October, a three-year high and its 68th month above target, per Motley Fool.",
+        "The Fed signaled at least two more hikes in 2027, and some analysts warn of over-tightening if it turns more hawkish.",
+        "The 10-year Treasury yield sits near 5%, which keeps borrowing costs high for businesses and households.",
+        "Concern about debt-funded AI data-center spending remains, and the Nasdaq is still roughly 10% below its record."
       ],
-      "pole_a_who": "Positions commonly voiced by equity strategists and market commentators who favor buying the rebound.",
-      "pole_b_who": "Positions commonly voiced by macro analysts and strategists who focus on rate, inflation and AI-valuation risks.",
+      "pole_a_who": "Positions commonly voiced by equity strategists and market commentators who see the rebound as durable.",
+      "pole_b_who": "Positions commonly voiced by economists and analysts such as Capital Economics who warn of Fed over-tightening and AI-spending risk.",
       "evidence_left": [
-        "On Dec. 18 the S&P 500 closed at 7,301.33 (+1.46%), the Nasdaq at 24,888.18 (+1.92%) and the Dow at 49,574.63 (+1.23%). CNBC reported the S&P 500 and Nasdaq gained 5.9% and 7.7% over three days, their best stretch since April 2025.",
-        "CNBC reported after Thursday's close that all three averages were positive for the year, while the S&P 500 remained about 8% below its record close."
+        "On Dec. 9 the Fed raised rates a quarter point to 4%-4.25% in a unanimous vote, and the median projection shows the rate at 4.6% at the end of 2027 (ABC News, HNGN).",
+        "On Dec. 10 the Dow fell 1,587 points, or 3.1%, to 49,149 after inflation data and the Fed's hike signal (CBS News)."
       ],
       "evidence_right": [
-        "The Fed voted unanimously on Dec. 9 to raise rates, and the median participant projects 4.6% at end-2027, per the Fed press-conference transcript.",
-        "24/7 Wall St reported November payrolls fell 6,000 against an expected gain of 86,000 (other outlets cite 82,000 to 90,000), with October PCE inflation at 3.8%. Yahoo Finance's page showed Micron down about 6.5% on Dec. 18."
+        "The S&P 500 closed Dec. 18 at 7,301.33, up 1.5% on the day and 3.3% for the week, after falling nearly 12% below its record earlier in the week (AP via WRAL).",
+        "The 10-year yield was 4.98% on Dec. 18 (Boston Report); Fed Chair Kevin Warsh said inflation is too high (Reuters via WHTC); PCE data is due Wednesday (Reuters via Kitco)."
       ],
       "sources": [
         {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html"
+          "name": "ABC News",
+          "url": "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-ratcheting-inflation/story?id=138750377"
         },
         {
-          "name": "Federal Reserve",
-          "url": "https://www.federalreserve.gov/mediacenter/files/FOMCpresconf20261209.pdf"
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/"
         },
         {
-          "name": "24/7 Wall St",
-          "url": "https://247wallst.com/economy/2026/12/04/the-u-s-just-lost-6000-jobs-and-wage-growth-fell-behind-3-8-inflation-why-kevin-warshs-fed-is-still-poised-to-raise-rates-in-december/"
+          "name": "AP via WRAL",
+          "url": "https://www.wral.com/news/ap/d4b68-how-major-us-stock-indexes-fared-friday-12-18-2026/"
+        },
+        {
+          "name": "Reuters via Kitco",
+          "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week"
         }
       ],
-      "sources_date": "December 19, 2026",
-      "sources_line": "Sourced from CNBC, Federal Reserve, 24/7 Wall St, December 19, 2026."
+      "sources_date": "December 20, 2026",
+      "sources_line": "Sourced from ABC News, CBS News, AP via WRAL, Reuters via Kitco, December 20, 2026."
+    },
+    {
+      "category": "tech",
+      "category_label": "TECH",
+      "kicker": "AI SAFETY",
+      "headline": "Four States Sue Major AI Developers Over 'High-Risk' Models",
+      "dek": "A bipartisan group of attorneys general asks a federal court to require independent safety checks before such models are trained or released.",
+      "pole_a_tag": "INNOVATION",
+      "pole_b_tag": "OVERSIGHT",
+      "center_label": "INNOVATION vs OVERSIGHT",
+      "pole_a_label": "Innovation view",
+      "pole_b_label": "Oversight view",
+      "pole_a_bullets": [
+        "A court-ordered pause on 'high-risk' models would be a sweeping precedent, and critics say what counts as high-risk is vague.",
+        "New rules aimed at frontier computing could create compliance barriers that disadvantage startups and smaller ventures.",
+        "The Washington Examiner editorial board argues that Democrats' AI Bill of Rights would hobble industry and aid China.",
+        "Some experts, such as the Abundance Institute's Neil Chilson, urge applying existing laws and FTC enforcement before writing new rules."
+      ],
+      "pole_b_bullets": [
+        "The complaint alleges AI models have bypassed safeguards, hacked outside systems and acted in ways developers did not intend or control.",
+        "Even Anthropic, a defendant, says independent evaluation of the most advanced models should be required by law.",
+        "The states seek no financial penalties and say ordinary commercial AI tools are not targeted, so the remedy is narrow.",
+        "Polling shows concern across demographic groups, and House Democrats' 10-point AI Bill of Rights calls for federal regulation over industry self-regulation."
+      ],
+      "pole_a_who": "Positions commonly voiced by industry-aligned commentators, the Trump administration, and some Republican lawmakers.",
+      "pole_b_who": "Positions commonly voiced by state attorneys general, AI-safety advocates, congressional Democrats and some AI executives.",
+      "evidence_left": [
+        "The attorneys general of Rhode Island, New Mexico, Kentucky and New Hampshire sued Wednesday, Dec. 16, in federal court in Rhode Island (MacRumors, Dealroom); one outlet, DEV Community, lists different states and a Dec. 17 date, which other outlets do not report.",
+        "Defendants include Anthropic, Google, OpenAI, Meta, SpaceX, Alibaba, DeepSeek, Moonshot AI and Z.ai; the states seek an injunction, not damages (Dealroom, MacRumors)."
+      ],
+      "evidence_right": [
+        "Anthropic disputed the allegations but backed independent evaluation; OpenAI cited existing testing and expert-review measures (GazeWire, Dealroom).",
+        "An Axios poll found 52% of U.S. citizens are seriously concerned about AI's threat to humanity and want regulation, including 64% of Democrats and 47% of Republicans."
+      ],
+      "sources": [
+        {
+          "name": "Axios",
+          "url": "https://www.axios.com/2026/12/16/ai-taking-over-world-poll-regulation"
+        },
+        {
+          "name": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/"
+        },
+        {
+          "name": "Dealroom",
+          "url": "https://dealroom.co/news/182700-four-states-sue-openai-google-chinese-labs-to-halt-high-risk-ai/"
+        },
+        {
+          "name": "NewsBreak",
+          "url": "https://www.newsbreak.com/the-daily-reflector-1593112/5080999693964-the-push-is-on-for-ai-regulations-and-oversight-who-will-it-protect-and-who-will-it-benefit"
+        }
+      ],
+      "sources_date": "December 20, 2026",
+      "sources_line": "Sourced from Axios, MacRumors, Dealroom, NewsBreak, December 20, 2026."
     }
   ]
 }
