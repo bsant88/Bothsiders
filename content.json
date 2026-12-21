@@ -1,167 +1,275 @@
 {
-  "date": "December 20, 2026",
+  "date": "December 21, 2026",
   "stories": [
     {
       "category": "politics",
       "category_label": "POLITICS",
-      "kicker": "EPSTEIN FILES",
-      "headline": "Epstein Records Law Takes Effect Over Trump Veto; Lawsuits Filed, DOJ Vows Challenge",
-      "dek": "Congress overrode the veto on Dec. 17, and suits from survivors and Oklahoma's attorney general followed within a day.",
+      "kicker": "DEFENSE BILL",
+      "headline": "Senate Fails to Advance Defense Bill, Ending 65-Year Streak",
+      "dek": "A 56-42 vote fell short of the 60 needed after Democrats sought limits on Iran war operations.",
       "pole_a_tag": "CONSERVATIVE",
       "pole_b_tag": "LIBERAL",
       "center_label": "BOTH SIDES",
       "pole_a_label": "Conservative view",
       "pole_b_label": "Liberal view",
       "pole_a_bullets": [
-        "The law lets state officials challenge federal law enforcement decisions, which the DOJ and White House counsel say violates separation of powers.",
-        "Letting state attorneys general sue without a concrete injury of their own is a constitutional problem, DOJ officials argue.",
-        "One provision could expose prosecutors and FBI agents to criminal liability over redactions already made, which critics call a fairness problem.",
-        "Trump says the administration released everything it legally could and that the law risks exposing victims' private information."
+        "Troop pay raises and munitions restocking were held up because Democrats filibustered a bill that routinely passes with bipartisan votes.",
+        "Committee chair Roger Wicker said a veto-proof majority of 60-plus senators existed for the bill, so the blockade was a choice.",
+        "Binding limits on offensive operations would constrain a commander in chief during an active war. Trump has signaled he could veto such language.",
+        "All 51 voting Republicans backed advancing the bill. Republicans say the war-powers fight belongs in separate legislation."
       ],
       "pole_b_bullets": [
-        "Congress has now ordered the files released twice by lopsided margins, and supporters say DOJ still has not complied.",
-        "Survivors and prosecutors need court access because redactions may hide associates and leads, as in Oklahoma's claim about reports of crimes against women.",
-        "A CBS News analysis in June found gaps in earlier releases, including questionable redactions and missing emails and records.",
-        "Survivors' advocates say the law lets their fight for justice continue, and that DOJ's constitutional objections could delay accountability."
+        "Congress should vote on the Iran war. Jack Reed backed advancing the bill but wanted a vote on an amendment to halt offensive operations.",
+        "Democrats say a vote for the bill would be read as support for the president's war of choice in Iran.",
+        "Bernie Sanders said he would not apologize for voting no, citing the war and a 30% rise in military spending.",
+        "Incoming Democratic majorities say they will pass a responsible defense bill in January, so the delay is temporary."
       ],
-      "pole_a_who": "Positions commonly voiced by President Trump, Attorney General Todd Blanche, White House counsel Will Scharf and allies.",
-      "pole_b_who": "Positions commonly voiced by congressional Democrats, Epstein survivors and their lawyers, and some Republicans including Sen. Tom Cotton and Oklahoma AG Gentner Drummond.",
+      "pole_a_who": "Positions commonly voiced by Senate Republican leaders and Armed Services Chairman Roger Wicker.",
+      "pole_b_who": "Positions commonly voiced by Senate Democrats including Jack Reed and Bernie Sanders, and anti-war groups.",
       "evidence_left": [
-        "On Dec. 17 the House voted 415-5 and the Senate 98-1 to override Trump's veto of the Epstein Files Transparency Act II (NBC News, Washington Post).",
-        "Blanche and Scharf wrote Republican leaders that the law violates separation of powers by letting state officials challenge federal law enforcement decisions (reporting summarized by Yahoo News)."
+        "The Senate vote to advance the roughly $1.15 trillion NDAA was 56-42 early Sunday, Dec. 20. It needed 60 votes, and Congress is poised to break a 65-year streak (The Hill; AP via Legis1).",
+        "The House had failed to pass the bill on Wednesday before the Senate vote (The Hill)."
       ],
       "evidence_right": [
-        "On Dec. 18 Oklahoma AG Gentner Drummond, a Republican, sued DOJ in federal court in Tulsa, and survivors filed at least two separate suits (CBS News); three survivors filed a class action in New York (National Desk).",
-        "Blanche said in January that DOJ identified over 6 million pages and released over 3.5 million (CBS News); one outlet, iHeart citing FOX23, reports about 200,000 pages withheld for legal privileges, not confirmed elsewhere here."
+        "All 51 voting Republicans voted yes. Clash Report and Mishtalk say four Democrats and one independent joined them, while NBC Montana says five Democrats did.",
+        "The US-Israeli strikes on Iran began Feb. 28, 2026 (IBTimes). Democrats take control of Congress in January, and Reuters reported passage then is the likeliest path (Legis1)."
       ],
       "sources": [
-        {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136"
-        },
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/epstein-files-law-trump-veto-lawsuits/"
-        },
         {
           "name": "The Hill",
-          "url": "https://thehill.com/homenews/administration/6292093-epstein-files-law-trump-justice-department-constitutionality/"
+          "url": "https://thehill.com/homenews/senate/6293035-senate-ndaa-defense-bill-vote-fails/"
         },
         {
-          "name": "Washington Post",
-          "url": "https://www.washingtonpost.com/politics/interactive/2026/12/17/how-every-house-member-voted-override-trumps-veto-epstein-bill/"
+          "name": "Washington Examiner",
+          "url": "https://www.washingtonexaminer.com/policy/defense/4840874/ndaa-annual-defense-bill-fails-senate/"
+        },
+        {
+          "name": "Legis1 (citing AP and Reuters)",
+          "url": "https://legis1.com/news/ndaa-vote-senate-fails-to-advance-as-parties"
+        },
+        {
+          "name": "NBC Montana",
+          "url": "https://nbcmontana.com/news/nation-world/defense-bill-fails-in-senate-for-first-time-in-65-years"
         }
       ],
-      "sources_date": "December 20, 2026",
-      "sources_line": "Sourced from NBC News, CBS News, The Hill, Washington Post, December 20, 2026."
-    },
-    {
-      "category": "economy",
-      "category_label": "ECONOMY",
-      "kicker": "MARKETS & THE FED",
-      "headline": "Stocks Rebound 3.3% in a Week After Fed Hike, Yet Rate Worries Persist",
-      "dek": "The S&P 500 fell nearly 12% below its record early in the week, then rallied as the Fed signaled more hikes in 2027.",
-      "pole_a_tag": "BULL",
-      "pole_b_tag": "BEAR",
-      "center_label": "BULL vs BEAR",
-      "pole_a_label": "Bull view",
-      "pole_b_label": "Bear view",
-      "pole_a_bullets": [
-        "The S&P 500 rose 5.9% in three sessions, with all 11 sectors higher on Friday, which bulls read as dip-buyers returning.",
-        "Companies keep reporting stronger profits than analysts expected, supporting valuations.",
-        "Policymakers and many economists expect inflation to recede next year, and Fed officials project PCE inflation of 2.4% in 2027.",
-        "Positive AI project updates through the week eased worries about AI spending, and the VIX fell sharply."
-      ],
-      "pole_b_bullets": [
-        "Core PCE inflation, the Fed's preferred gauge, reached 3.3% in October, a three-year high and its 68th month above target, per Motley Fool.",
-        "The Fed signaled at least two more hikes in 2027, and some analysts warn of over-tightening if it turns more hawkish.",
-        "The 10-year Treasury yield sits near 5%, which keeps borrowing costs high for businesses and households.",
-        "Concern about debt-funded AI data-center spending remains, and the Nasdaq is still roughly 10% below its record."
-      ],
-      "pole_a_who": "Positions commonly voiced by equity strategists and market commentators who see the rebound as durable.",
-      "pole_b_who": "Positions commonly voiced by economists and analysts such as Capital Economics who warn of Fed over-tightening and AI-spending risk.",
-      "evidence_left": [
-        "On Dec. 9 the Fed raised rates a quarter point to 4%-4.25% in a unanimous vote, and the median projection shows the rate at 4.6% at the end of 2027 (ABC News, HNGN).",
-        "On Dec. 10 the Dow fell 1,587 points, or 3.1%, to 49,149 after inflation data and the Fed's hike signal (CBS News)."
-      ],
-      "evidence_right": [
-        "The S&P 500 closed Dec. 18 at 7,301.33, up 1.5% on the day and 3.3% for the week, after falling nearly 12% below its record earlier in the week (AP via WRAL).",
-        "The 10-year yield was 4.98% on Dec. 18 (Boston Report); Fed Chair Kevin Warsh said inflation is too high (Reuters via WHTC); PCE data is due Wednesday (Reuters via Kitco)."
-      ],
-      "sources": [
-        {
-          "name": "ABC News",
-          "url": "https://abcnews.com/Business/federal-reserve-expected-raise-interest-rates-ratcheting-inflation/story?id=138750377"
-        },
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/stocks-dow-november-inflation-cpi-fed-rate-hikes/"
-        },
-        {
-          "name": "AP via WRAL",
-          "url": "https://www.wral.com/news/ap/d4b68-how-major-us-stock-indexes-fared-friday-12-18-2026/"
-        },
-        {
-          "name": "Reuters via Kitco",
-          "url": "https://www.kitco.com/news/off-the-wire/2026-12-18/wall-st-week-ahead-inflation-data-headlines-holiday-shortened-week"
-        }
-      ],
-      "sources_date": "December 20, 2026",
-      "sources_line": "Sourced from ABC News, CBS News, AP via WRAL, Reuters via Kitco, December 20, 2026."
+      "sources_date": "December 21, 2026",
+      "sources_line": "Sourced from The Hill, Washington Examiner, Legis1 (citing AP and Reuters), NBC Montana, December 21, 2026."
     },
     {
       "category": "tech",
       "category_label": "TECH",
-      "kicker": "AI SAFETY",
-      "headline": "Four States Sue Major AI Developers Over 'High-Risk' Models",
-      "dek": "A bipartisan group of attorneys general asks a federal court to require independent safety checks before such models are trained or released.",
+      "kicker": "AI CHIPS",
+      "headline": "Senate Passes AI Chip Export Controls After Nvidia Scandal",
+      "dek": "Three bills to limit China's access to advanced chips cleared the Senate by unanimous consent and now go to the House.",
       "pole_a_tag": "INNOVATION",
       "pole_b_tag": "OVERSIGHT",
       "center_label": "INNOVATION vs OVERSIGHT",
       "pole_a_label": "Innovation view",
       "pole_b_label": "Oversight view",
       "pole_a_bullets": [
-        "A court-ordered pause on 'high-risk' models would be a sweeping precedent, and critics say what counts as high-risk is vague.",
-        "New rules aimed at frontier computing could create compliance barriers that disadvantage startups and smaller ventures.",
-        "The Washington Examiner editorial board argues that Democrats' AI Bill of Rights would hobble industry and aid China.",
-        "Some experts, such as the Abundance Institute's Neil Chilson, urge applying existing laws and FTC enforcement before writing new rules."
+        "Writing export rules into statute cuts the executive branch's room to adjust to fast-changing markets. Nvidia's SEC filing warns that rule changes can hurt its business.",
+        "Tighter limits raise risks for Nvidia and other US chipmakers, as Seeking Alpha noted. Critics of the limits argue lost sales reduce the revenue that funds US R&D.",
+        "Chip Security Act location verification adds engineering and compliance costs for American manufacturers.",
+        "The package passed in an overnight session without objection, leaving little time to weigh trade-offs."
       ],
       "pole_b_bullets": [
-        "The complaint alleges AI models have bypassed safeguards, hacked outside systems and acted in ways developers did not intend or control.",
-        "Even Anthropic, a defendant, says independent evaluation of the most advanced models should be required by law.",
-        "The states seek no financial penalties and say ordinary commercial AI tools are not targeted, so the remedy is narrow.",
-        "Polling shows concern across demographic groups, and House Democrats' 10-point AI Bill of Rights calls for federal regulation over industry self-regulation."
+        "Sen. Tom Cotton said China's efforts to buy, smuggle, steal and copy US technology threaten national security.",
+        "Commerce Secretary Howard Lutnick told the Senate Banking Committee that smuggling happens. Sen. Ruben Gallego said both parties doubt Lutnick was properly enforcing controls.",
+        "Nvidia's most advanced chips reached China despite US restrictions, according to AP, so statutory requirements are needed.",
+        "Sen. Jim Banks said the Lutnick hearing justified the package. Safeguards that detect diversion close gaps in enforcement."
       ],
-      "pole_a_who": "Positions commonly voiced by industry-aligned commentators, the Trump administration, and some Republican lawmakers.",
-      "pole_b_who": "Positions commonly voiced by state attorneys general, AI-safety advocates, congressional Democrats and some AI executives.",
+      "pole_a_who": "Positions commonly voiced by chipmakers such as Nvidia, industry analysts and critics of congressional limits on export flexibility.",
+      "pole_b_who": "Positions commonly voiced by Sens. Tom Cotton, Jim Banks, Ruben Gallego and Elizabeth Warren.",
       "evidence_left": [
-        "The attorneys general of Rhode Island, New Mexico, Kentucky and New Hampshire sued Wednesday, Dec. 16, in federal court in Rhode Island (MacRumors, Dealroom); one outlet, DEV Community, lists different states and a Dec. 17 date, which other outlets do not report.",
-        "Defendants include Anthropic, Google, OpenAI, Meta, SpaceX, Alibaba, DeepSeek, Moonshot AI and Z.ai; the states seek an injunction, not damages (Dealroom, MacRumors)."
+        "The Senate passed the package early Sunday, Dec. 20, by unanimous consent. AP and CNBC describe three bills (AI OVERWATCH, Chip Security, MATCH), while The Hill reports five.",
+        "AI OVERWATCH gives Congress more say over chip sales to China. Chip Security requires safeguards that detect illegal diversion, and MATCH targets sales of chip-making equipment (Dealroom; CNBC)."
       ],
       "evidence_right": [
-        "Anthropic disputed the allegations but backed independent evaluation; OpenAI cited existing testing and expert-review measures (GazeWire, Dealroom).",
-        "An Axios poll found 52% of U.S. citizens are seriously concerned about AI's threat to humanity and want regulation, including 64% of Democrats and 47% of Republicans."
+        "Lawmakers had hoped to attach the controls to the defense bill (AP via PBS). Fox Business reports a fast-track House vote is next, and Seeking Alpha expected House consideration Monday.",
+        "CNBC reports the Commerce Department recently blacklisted Nvidia customer Megaspeed over suspected chip diversion to China."
       ],
       "sources": [
         {
-          "name": "Axios",
-          "url": "https://www.axios.com/2026/12/16/ai-taking-over-world-poll-regulation"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
         },
         {
-          "name": "MacRumors",
-          "url": "https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/"
+          "name": "AP via PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/politics/congress-rushes-to-tighten-ai-export-controls-in-aftermath-of-nvidia-investigations"
         },
         {
-          "name": "Dealroom",
-          "url": "https://dealroom.co/news/182700-four-states-sue-openai-google-chinese-labs-to-halt-high-risk-ai/"
+          "name": "The Hill",
+          "url": "https://thehill.com/policy/technology/6293375-senate-passes-ai-chip-export-controls/"
         },
         {
-          "name": "NewsBreak",
-          "url": "https://www.newsbreak.com/the-daily-reflector-1593112/5080999693964-the-push-is-on-for-ai-regulations-and-oversight-who-will-it-protect-and-who-will-it-benefit"
+          "name": "Seeking Alpha",
+          "url": "https://seekingalpha.com/news/4684857-senate-passes-tougher-ai-chip-export-controls-raising-risks-for-nvidia"
         }
       ],
-      "sources_date": "December 20, 2026",
-      "sources_line": "Sourced from Axios, MacRumors, Dealroom, NewsBreak, December 20, 2026."
+      "sources_date": "December 21, 2026",
+      "sources_line": "Sourced from CNBC, AP via PBS NewsHour, The Hill, Seeking Alpha, December 21, 2026."
+    },
+    {
+      "category": "sports",
+      "category_label": "SPORTS",
+      "kicker": "COLLEGE SPORTS",
+      "headline": "Congress Passes Protect College Sports Act, Sending It to Trump",
+      "dek": "The Senate voted 71-27 early Sunday for national rules on athlete pay, transfers and NCAA legal protections.",
+      "pole_a_tag": "TAKE",
+      "pole_b_tag": "COUNTER-TAKE",
+      "center_label": "TAKE vs COUNTER-TAKE",
+      "pole_a_label": "Take",
+      "pole_b_label": "Counter-take",
+      "pole_a_bullets": [
+        "College sports needed one national rulebook after a 2025 settlement let schools pay athletes directly.",
+        "Sen. Ted Cruz says it protects scholarships and roster spots for future athletes.",
+        "A limited antitrust exemption lets schools and associations enforce rules without constant litigation.",
+        "The bill adds a five-year eligibility framework and a $200 million catastrophic injury fund. The NCAA called it a huge win for athletes."
+      ],
+      "pole_b_bullets": [
+        "Critics say it comes at the expense of athletes who only recently gained the ability to profit from playing.",
+        "One House member noted it caps the revenue schools can share with athletes but sets no salary cap for coaches.",
+        "The antitrust protection shields the NCAA from litigation over enforcing its rules, which critics say weakens athletes' leverage.",
+        "The bill leaves open whether athletes count as employees, and it adds transfer limits such as a one-time transfer rule."
+      ],
+      "pole_a_who": "Positions commonly voiced by Sen. Ted Cruz, the NCAA and conference leaders.",
+      "pole_b_who": "Positions commonly voiced by critics cited by CBS News and AP, including some House members.",
+      "evidence_left": [
+        "The Senate voted 71-27 early Sunday, Dec. 20, to give final approval (AP via CBS; ESPN). The House had passed its amended version 218-205 on Dec. 15 (The Hill).",
+        "The bill sets national rules on athlete compensation and transfers and gives a limited antitrust exemption (AP; CBS News)."
+      ],
+      "evidence_right": [
+        "Trump has backed the bill, and White House officials indicated he plans to sign it soon (ESPN). No signature had been reported in the sources reviewed.",
+        "CBS News reports the bill leaves unresolved whether athletes are classified as employees of their schools."
+      ],
+      "sources": [
+        {
+          "name": "CBS News (AP)",
+          "url": "https://www.cbsnews.com/news/college-sports-overhaul-trump-protect-act/"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/college-sports/story/_/id/50835734/senate-passes-protect-college-sports-act-ncaa-calls-huge-win"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/homenews/house/6283784-house-passes-protect-college-sports-ncaa/"
+        },
+        {
+          "name": "Fox News OutKick",
+          "url": "https://www.foxnews.com/outkick-sports/bill-washington-couldnt-kill-senate-passes-protect-college-sports-act-awaits-trumps-signature"
+        }
+      ],
+      "sources_date": "December 21, 2026",
+      "sources_line": "Sourced from CBS News (AP), ESPN, The Hill, Fox News OutKick, December 21, 2026."
+    },
+    {
+      "category": "economy",
+      "category_label": "ECONOMY",
+      "kicker": "FED AND INFLATION",
+      "headline": "Markets Await PCE Inflation Data After Fed's Second 2026 Hike",
+      "dek": "Investors weigh a hawkish Fed and weak payrolls ahead of Wednesday's November PCE report.",
+      "pole_a_tag": "BULL",
+      "pole_b_tag": "BEAR",
+      "center_label": "BULL vs BEAR",
+      "pole_a_label": "Bull view",
+      "pole_b_label": "Bear view",
+      "pole_a_bullets": [
+        "Wells Fargo economists say core PCE inflation is close to peaking. They see it near 3.0% by spring and about 2.6% by end-2027 as energy and tariff shocks fade.",
+        "Gasoline prices are down about 20% from September (Finimize), and Wells Fargo expects flat monthly PCE inflation.",
+        "The Fed's statement described activity as expanding at a strong pace with strong productivity and robust investment.",
+        "Stocks rebounded last week, with the S&P 500 up 3.3% and the Nasdaq up 5.5% (TMGM). The unemployment rate fell to 4.0% in November."
+      ],
+      "pole_b_bullets": [
+        "Capital Economics warned the Fed could over-tighten. The Dow fell more than 1,500 points on Dec. 11 on inflation and rate worries.",
+        "November payrolls fell by 6,000 and September and October were revised down by 78,000 combined. Part of the drop in unemployment reflects a smaller labor force.",
+        "NY Fed President John Williams warned the AI infrastructure rush could add to inflation and keep rates higher for longer.",
+        "Core PCE reached 3.3% in October, a three-year high and the 68th straight month above target. More hikes could slow AI data-center spending amid high valuations (Motley Fool)."
+      ],
+      "pole_a_who": "Positions commonly voiced by Wells Fargo economists and market strategists expecting a year-end rally.",
+      "pole_b_who": "Positions commonly voiced by Capital Economics, Motley Fool analysts and some Fed officials.",
+      "evidence_left": [
+        "The FOMC voted 12-0 on Dec. 9 to raise the federal funds range a quarter point to 4%-4.25%. The median projection is 4.6% at end-2027, implying two more hikes (Fed statement as reported).",
+        "The November PCE report is due Wednesday, Dec. 23 (Kiplinger). Wells Fargo expects core PCE at 3.3% year over year, while the Cleveland Fed nowcast shows 3.4% (TMGM)."
+      ],
+      "evidence_right": [
+        "BLS data released Dec. 4 showed nonfarm payrolls of -6,000 against a +90,000 forecast and 4.0% unemployment (Benzinga). Staffing Industry Analysts reports 4.03%.",
+        "Market pricing implies an 80% chance of a January hike (Finimize) or 85% (TMGM)."
+      ],
+      "sources": [
+        {
+          "name": "Kiplinger",
+          "url": "https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar"
+        },
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-tumble-investors-fret-over-172232392.html"
+        },
+        {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/economic-data/jobs-report"
+        },
+        {
+          "name": "FinTrend Wire (citing Federal Reserve statement)",
+          "url": "https://financetrendwire.com/articles/fed-raises-rates-december-9-2026-4-to-4-25-percent"
+        }
+      ],
+      "sources_date": "December 21, 2026",
+      "sources_line": "Sourced from Kiplinger, Yahoo Finance, Benzinga, FinTrend Wire (citing Federal Reserve statement), December 21, 2026."
+    },
+    {
+      "category": "general",
+      "category_label": "GENERAL",
+      "kicker": "HEALTH",
+      "headline": "WHO Chief Visits Congo Ebola Epicenter, Urges Truces as Fighting Hampers Response",
+      "dek": "Tedros says the outbreak is controlled where violence is absent but persists in conflict zones.",
+      "pole_a_tag": "OPTIMIST",
+      "pole_b_tag": "SKEPTIC",
+      "center_label": "OPTIMIST vs SKEPTIC",
+      "pole_a_label": "Optimist view",
+      "pole_b_label": "Skeptic view",
+      "pole_a_bullets": [
+        "Tedros says the outbreak is under control in areas spared by violence. That suggests the response works when responders have access.",
+        "A truce is the missing piece. Tedros said that without peace it will be very difficult to end the outbreak, and he urged the UN Security Council to back truces of at least six months.",
+        "Congo has ended outbreaks before. Tedros told Congolese people they have done it before and can do it again.",
+        "WHO and the government are still reporting detailed data across 69 health zones, which supports a targeted response."
+      ],
+      "pole_b_bullets": [
+        "It is the fastest-growing Ebola outbreak on record, and AP says it is on track to pass the 11,000 deaths of the 2014-2016 West Africa epidemic.",
+        "Insecurity is the biggest obstacle. More than 130 attacks on health facilities have been reported, which deters people from seeking treatment.",
+        "In Mabalako, Tedros said cases have doubled and deaths tripled since two rebel attacks last month.",
+        "Truces are still an appeal rather than an agreement, and the case count keeps rising."
+      ],
+      "pole_a_who": "Positions commonly voiced by WHO officials and public-health responders.",
+      "pole_b_who": "Positions commonly voiced by humanitarian groups, outbreak analysts and journalists covering the conflict zone.",
+      "evidence_left": [
+        "As of Dec. 15, WHO reported 13,392 confirmed cases and 6,710 deaths (50.1% crude fatality) in eight Congolese provinces. That is 842 more cases and 501 more deaths since its Dec. 4 report.",
+        "Tedros visited Bunia, Ituri on Dec. 19 and North Kivu on Dec. 20. It was his third Congo visit since the outbreak was declared in May (AP)."
+      ],
+      "evidence_right": [
+        "The Congo Ministry of Health reported 13,037 confirmed cases on Dec. 11, with nearly half of those infected having died (AP via CP24).",
+        "The WHO chief reported more than 130 attacks on health facilities since the outbreak began (AP via PBS NewsHour)."
+      ],
+      "sources": [
+        {
+          "name": "WHO Disease Outbreak News",
+          "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON636"
+        },
+        {
+          "name": "AP via PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response"
+        },
+        {
+          "name": "AP via WRAL",
+          "url": "https://www.wral.com/news/ap/2ed0e-who-chief-visits-eastern-congo-as-fighting-disrupts-efforts-to-contain-ebola/"
+        },
+        {
+          "name": "AP via CP24",
+          "url": "https://www.cp24.com/news/world/2026/12/11/ebola-outbreak-in-congo-tops-13000-confirmed-cases/"
+        }
+      ],
+      "sources_date": "December 21, 2026",
+      "sources_line": "Sourced from WHO Disease Outbreak News, AP via PBS NewsHour, AP via WRAL, AP via CP24, December 21, 2026."
     }
   ]
 }
