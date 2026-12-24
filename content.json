@@ -1,329 +1,330 @@
 {
-  "date": "December 23, 2026",
+  "date": "December 24, 2026",
   "stories": [
     {
       "category": "tech",
       "category_label": "TECH",
-      "kicker": "CHIP EXPORTS",
-      "headline": "Congress sends AI chip export curbs to Trump after unanimous votes",
-      "dek": "The package tightens limits on China's access to advanced chips, and Trump has not said whether he will sign it.",
+      "kicker": "AI CHIPS",
+      "headline": "Trump undecided on AI chip export curbs passed by Congress",
+      "dek": "The Export Controls Modernization Act is on his desk after the Nvidia scandal, and he has voiced trade-war worries.",
       "pole_a_tag": "INNOVATION",
       "pole_b_tag": "OVERSIGHT",
       "center_label": "INNOVATION vs OVERSIGHT",
       "pole_a_label": "Innovation view",
       "pole_b_label": "Oversight view",
       "pole_a_bullets": [
-        "Sweeping curbs could cost U.S. chipmakers revenue and market share that fund the next generation of AI hardware.",
-        "Allies depend on U.S. chips and equipment, and the EU has asked Washington to rethink the restrictions.",
-        "Beijing has threatened retaliation, and critics say the bill could undercut the U.S.-China trade truce.",
-        "Investors already price in a regulatory overhang for AI and tech, as shown by Tuesday's chip sell-off."
+        "The bill could set off a large-scale trade war with China, with costs for US companies and markets.",
+        "Limits should be narrower. Trump has said only Nvidia's most advanced chips should be restricted.",
+        "Chip stocks fell after passage, and Trump cited the sell-off as a sign of economic risk.",
+        "Extending controls to allies' chipmaking equipment has drawn pushback from Beijing and European allies, and risks retaliation."
       ],
       "pole_b_bullets": [
-        "Chips reaching China despite existing rules show that current enforcement is not enough.",
-        "Location verification and higher penalties give agencies tools that voluntary compliance has not supplied.",
-        "The Nvidia investigations show that executive oversight can fail, so statutory rules are needed.",
-        "The unanimous Senate vote and 331-0 House vote show a bipartisan view that national security outweighs short-term revenue."
+        "Chinese firms obtained Nvidia chips despite existing rules, so tighter law is needed.",
+        "Mandatory chip tracking and congressional review would target smuggling and diversion.",
+        "The New York Times reported US chips powered Iranian drones that hit American forces. Rep. Josh Gottheimer called a veto a huge mistake.",
+        "The vote was unanimous in the House. A veto could be overridden or the bill re-passed by Democrats in January."
       ],
-      "pole_a_who": "Positions commonly voiced by chipmaker executives, trade-truce advocates and some market analysts.",
-      "pole_b_who": "Positions commonly voiced by the bill's sponsors, including House Foreign Affairs chair Brian Mast, and by Senate Democrats such as Chuck Schumer.",
+      "pole_a_who": "Positions voiced by President Trump, Beijing and some European governments, per Reuters and Yahoo News reporting.",
+      "pole_b_who": "Positions voiced by members of both parties in Congress, including Rep. Josh Gottheimer, D-N.J.",
       "evidence_left": [
-        "The Senate passed the package unanimously on Sunday. The House then voted 331-0 on Monday, according to Yahoo News.",
-        "The bill would require exported chips to carry location verification or similar safeguards, raise penalties for violations and push agencies to work with allies on chipmaking equipment (Yahoo News)."
+        "Reuters reported Dec. 23 that Trump had not said whether he would sign or veto. With no action by Jan. 1, the bill becomes law without his signature.",
+        "The bill would expand congressional oversight of AI chip exports, require companies to track chips, and pressure allies on chipmaking equipment exports to China, per Reuters."
       ],
       "evidence_right": [
-        "NBC News reports Trump has 10 days to veto the bill before it becomes law, and he had not said what he would do. Yahoo Finance reported he was expected to sign it.",
-        "China's Commerce Ministry called the bill 'egregious' and threatened retaliation (Yahoo News). On Tuesday the Nasdaq fell 1.08% and the semiconductor ETF SMH fell 4% (CNBC)."
+        "NBC News reported Nvidia shares closed down 4.6% and S&P cut Nvidia's credit rating. Another report said Nvidia later recovered 3%.",
+        "Reuters, citing the Wall Street Journal, reported Trump said the US should restrict only the most advanced chips. A veto needs a two-thirds vote in both chambers to be overridden."
       ],
       "sources": [
+        {
+          "name": "Reuters via U.S. News",
+          "url": "https://www.usnews.com/news/politics/articles/2026-12-23/explainer-after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions"
+        },
         {
           "name": "NBC News",
           "url": "https://www.nbcnews.com/business/markets/export-controls-nvidia-asml-trump-stocks-rcna615947"
         },
         {
           "name": "Yahoo News",
-          "url": "https://www.yahoo.com/news/us/article/congress-passes-ai-chip-export-controls-amid-fallout-from-nvidia-scandal-110940824.html"
+          "url": "https://www.yahoo.com/news/politics/articles/trump-may-veto-republican-ai-171423199.html"
         },
         {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html"
-        },
-        {
-          "name": "Euronews",
-          "url": "https://www.euronews.com/video/2026/12/23/latest-news-bulletin-december-23rd-2026-morning"
+          "name": "Ivpress (syndicated)",
+          "url": "https://www.ivpressonline.com/news/nation/trump-signals-growing-willingness-to-veto-ai-chip-export-controls-to-china/article_ad8db9a4-d1ab-51d1-bd99-81a65465df94.html"
         }
       ],
-      "sources_date": "December 23, 2026",
-      "sources_line": "Sourced from NBC News, Yahoo News, CNBC, Euronews, December 23, 2026."
-    },
-    {
-      "category": "politics",
-      "category_label": "POLITICS",
-      "kicker": "RED CROSS DEAL",
-      "headline": "Administration agrees to sell Red Cross headquarters to Trump library foundation",
-      "dek": "The $25 million deal drew objections from the Red Cross and Democrats, who say federal law blocks it.",
-      "pole_a_tag": "CONSERVATIVE",
-      "pole_b_tag": "LIBERAL",
-      "center_label": "BOTH SIDES",
-      "pole_a_label": "Conservative view",
-      "pole_b_label": "Liberal view",
-      "pole_a_bullets": [
-        "Trump says the main purpose is to give the White House complex more space, a need he has stated openly.",
-        "The GSA says the deal limits use of the property to a presidential library, a museum or educational facility, or executive branch operations.",
-        "Supporters argue that managing federal real estate is an executive function and that the 1913 law's reach is a legal question, not settled fact.",
-        "Trump calls the building 'very poor condition' and has floated the property staying federal or going to the foundation."
-      ],
-      "pole_b_bullets": [
-        "Congress said in 1913 that the property 'shall be used' as the Red Cross's permanent headquarters, and only Congress can change that.",
-        "The sale is no-bid and priced at less than a quarter of the assessed value, and critics call it self-dealing.",
-        "A president's own foundation, led by his son Eric Trump, would buy federal property that the administration controls.",
-        "Incoming Democratic majorities promise to block the deal, and Schumer says the Senate will investigate."
-      ],
-      "pole_a_who": "Positions commonly voiced by Trump and administration supporters.",
-      "pole_b_who": "Positions commonly voiced by House and Senate Democrats, including Hakeem Jeffries and Chuck Schumer, along with the Red Cross and preservationists.",
-      "evidence_left": [
-        "The Washington Post reported the administration agreed Monday to sell a city block near the White House to the foundation for $25 million.",
-        "Trump confirmed the deal on Truth Social and said its main purpose is to expand the White House complex (Boston Globe)."
-      ],
-      "evidence_right": [
-        "Al Jazeera reports the assessed value is $111.8 million and that the foundation made an unsolicited bid to the GSA in July. The Red Cross president has challenged the deal's legality.",
-        "The Hill, citing the Post, says the Red Cross would be allowed to remain on site. The Post's Dec. 21 article says it is unclear whether the headquarters will remain."
-      ],
-      "sources": [
-        {
-          "name": "The Washington Post",
-          "url": "https://www.washingtonpost.com/investigations/2026/12/21/trump-administration-signs-deal-sell-red-cross-headquarters-presidents-library-foundation/"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/22/us-red-cross-decries-25m-sale-of-historic-headquarters-to-trump-family-org"
-        },
-        {
-          "name": "The Boston Globe",
-          "url": "https://www.bostonglobe.com/2026/12/22/nation/trump-red-cross-sale-library-foundation/"
-        },
-        {
-          "name": "The Hill",
-          "url": "https://thehill.com/homenews/administration/6296472-american-red-cross-donald-trump-library-sale-democrat-reaction/"
-        }
-      ],
-      "sources_date": "December 23, 2026",
-      "sources_line": "Sourced from The Washington Post, Al Jazeera, The Boston Globe, The Hill, December 23, 2026."
-    },
-    {
-      "category": "business",
-      "category_label": "BUSINESS",
-      "kicker": "NVIDIA CREDIT",
-      "headline": "S&P cuts Nvidia's credit rating one notch to AA-",
-      "dek": "The agency cited governance weaknesses and export-control probes while saying the business remains strong.",
-      "pole_a_tag": "GROWTH-FOCUSED",
-      "pole_b_tag": "RISK-FOCUSED",
-      "center_label": "GROWTH vs RISK",
-      "pole_a_label": "Growth-focused view",
-      "pole_b_label": "Risk-focused view",
-      "pole_a_bullets": [
-        "S&P itself says Nvidia's business and financial fundamentals remain strong, and the rating is still high investment grade.",
-        "The cut reflects governance rather than sales, and Nvidia says the control weaknesses did not lead to any misstatement.",
-        "No export violation has been established, and a new board committee on export compliance is already in place.",
-        "Moody's kept its Aa1 rating in November, a more measured view of the same facts."
-      ],
-      "pole_b_bullets": [
-        "The negative outlook means further cuts are possible if violations are found or China exposure was understated.",
-        "S&P pointed to failures to ensure internal concerns reached senior executives, which it says question the control environment.",
-        "Nvidia is a benchmark credit, so a weaker rating could mean tougher borrowing terms for other chipmakers.",
-        "Federal and state investigations and a review of shipments to Taiwan are unresolved."
-      ],
-      "pole_a_who": "Positions commonly voiced by Nvidia, bullish analysts and investors focused on AI demand.",
-      "pole_b_who": "Positions commonly voiced by credit analysts, governance watchdogs and export-control hawks.",
-      "evidence_left": [
-        "S&P cut the long-term rating from AA to AA- on Dec. 22 with a negative outlook, and it remains among S&P's highest investment-grade ratings (Reuters).",
-        "S&P said the investigations have not established any violations (StockAnalysis). Moody's kept Aa1 and moved its outlook to stable (InvestingLive)."
-      ],
-      "evidence_right": [
-        "Nvidia shares closed down 4.6% on Tuesday and were already lower before the downgrade, as chip stocks fell on the export legislation (CNBC).",
-        "S&P put the AA rating on CreditWatch in late November, days after CEO Jensen Huang was reinstated (CNBC). InvestingLive links the rating to $118 billion of AI guarantees."
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
-        },
-        {
-          "name": "Reuters via Nikkei Asia",
-          "url": "https://asia.nikkei.com/business/markets/bonds/s-p-downgrades-nvidia-one-notch-amid-governance-concerns-export-scrutiny"
-        },
-        {
-          "name": "StockAnalysis",
-          "url": "https://stockanalysis.com/news/nvidia-credit-rating-cut-sp-aa-minus/"
-        },
-        {
-          "name": "InvestingLive",
-          "url": "https://investinglive.com/stocks/icymi-s-p-cuts-nvidia-s-credit-rating-why-it-matters-for-118-billion-of-ai-guarantees/"
-        }
-      ],
-      "sources_date": "December 23, 2026",
-      "sources_line": "Sourced from CNBC, Reuters via Nikkei Asia, StockAnalysis, InvestingLive, December 23, 2026."
+      "sources_date": "December 24, 2026",
+      "sources_line": "Sourced from Reuters via U.S. News, NBC News, Yahoo News, Ivpress (syndicated), December 24, 2026."
     },
     {
       "category": "economy",
       "category_label": "ECONOMY",
-      "kicker": "PCE WATCH",
-      "headline": "Markets await November PCE with the 10-year yield above 5%",
-      "dek": "The Fed's preferred inflation gauge is due Wednesday. The sources reviewed predate the release, so the actual figures are not reported here.",
+      "kicker": "FED & GROWTH",
+      "headline": "Strong growth and hot inflation point to a January Fed hike",
+      "dek": "Q3 GDP held at 4.3% and core PCE hit a three-year high, and investors read the data in opposite ways.",
       "pole_a_tag": "BULL",
       "pole_b_tag": "BEAR",
       "center_label": "BULL vs BEAR",
       "pole_a_label": "Bull view",
       "pole_b_label": "Bear view",
       "pole_a_bullets": [
-        "Headline PCE is expected to ease to 3.7% from 3.8% as energy prices fall.",
-        "November CPI fell 0.1% and core CPI rose 0.2%, both cooler than the prior month.",
-        "Consensus is for monthly core PCE of 0.2%, down from 0.3%, and Oxford Economics sees the annual core rate holding at 3.3%.",
-        "The Fed has already raised rates 25 basis points on a 12-0 vote, which bulls say puts policy in restrictive territory."
+        "Growth is the fastest in three years, and the economy is absorbing the Dec. 9 rate hike.",
+        "Layoffs are very low. Weekly claims of 181,000 and a 184,500 four-week average are the lowest since 1969.",
+        "Monthly price gains cooled in November, with headline PCE up 0.1% and core up 0.2%.",
+        "Corporate profits and consumer spending are rising, and stocks rose on the US-China truce extension."
       ],
       "pole_b_bullets": [
-        "Core PCE was 3.3% in October, and some forecasters expect 3.4% for November.",
-        "Core PPI rose 0.4% in November, double the 0.2% forecast, which points to sticky services prices.",
-        "The 10-year yield sits near 5.02%, and consumer confidence fell to 92.2 from 102.4, well below forecasts.",
-        "Payrolls fell by 6,000 in November, and bears say further hikes risk hurting hiring."
+        "Core PCE at 3.4% is a three-year high and headline PCE beat forecasts, so inflation is moving away from the 2% target.",
+        "Markets price roughly 83% to 85% odds of another hike, and the 10-year yield is near 5%, raising borrowing costs.",
+        "Durable goods orders fell 1.6% in November, against a 0.7% decline expected, a sign manufacturing is weakening.",
+        "Growth leans on tech investment and consumer spending, and economist Allison Schrager warned hikes could slow the economy unnecessarily."
       ],
-      "pole_a_who": "Positions commonly voiced by equity strategists and analysts who expect inflation to cool.",
-      "pole_b_who": "Positions commonly voiced by rates strategists and economists who see persistent inflation and a weakening labor market.",
+      "pole_a_who": "Positions commonly voiced by growth-oriented strategists and analysts reading the labor and GDP data as resilience.",
+      "pole_b_who": "Positions commonly voiced by rate-sensitive investors, and economists such as Allison Schrager and PNC's research team.",
       "evidence_left": [
-        "The Fed voted 12-0 on Dec. 9 to raise its target range to 4.00%-4.25% (TipRanks).",
-        "The Labor Department reported November payrolls fell by 6,000, below expectations (RealEstateNews)."
+        "The BEA's third estimate put Q3 GDP growth at 4.3% annualized, unrevised and up from 2.2% in Q2, per Reuters.",
+        "Initial jobless claims were 181,000 for the week ending Dec. 19, below the 190,000 forecast. The four-week average of 184,500 is the lowest since June 1969."
       ],
       "evidence_right": [
-        "October PCE was 3.8% for headline and 3.3% for core. Newsquawk cites a 3.4% consensus for November core, and TipRanks cites 3.3%, so forecasts differ.",
-        "CNBC reports the 10-year yield at 5.017% and the 2-year at 4.845% on Wednesday morning. The Conference Board's December confidence reading was 92.2, against a 103.3 forecast."
+        "November PCE inflation was 3.8% year on year against a 3.7% consensus. Core PCE was 3.4%, up from 3.3% in October.",
+        "The Fed raised its target range 25 basis points to 4.00%-4.25% on Dec. 9 in a 12-0 vote. CME FedWatch odds of a January hike were about 83% (TipRanks) and about 85% (Startup Fortune)."
+      ],
+      "sources": [
+        {
+          "name": "Reuters via Investing.com",
+          "url": "https://investing.com/news/economic-indicators/us-thirdquarter-gdp-growth-unrevised-at-43-5102496"
+        },
+        {
+          "name": "Yahoo Finance (Benzinga)",
+          "url": "https://finance.yahoo.com/economy/policy/articles/pce-inflation-comes-hotter-expected-143330501.html"
+        },
+        {
+          "name": "StockAnalysis",
+          "url": "https://stockanalysis.com/news/jobless-claims-december-23-2026"
+        },
+        {
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/news/wall-street-enters-3-5-hour-christmas-eve-session-caught-between-easing-u-s-china-trade-tensions-and-high-borrowing-costs"
+        }
+      ],
+      "sources_date": "December 24, 2026",
+      "sources_line": "Sourced from Reuters via Investing.com, Yahoo Finance (Benzinga), StockAnalysis, TipRanks, December 24, 2026."
+    },
+    {
+      "category": "business",
+      "category_label": "BUSINESS",
+      "kicker": "US-CHINA TRADE",
+      "headline": "US and China extend tariff truce to July 10, 2027",
+      "dek": "Treasury announced the six-month extension of the Busan Agreement, while the chip export bill and rare earths remain open issues.",
+      "pole_a_tag": "GROWTH-FOCUSED",
+      "pole_b_tag": "RISK-FOCUSED",
+      "center_label": "GROWTH vs RISK",
+      "pole_a_label": "Growth-focused view",
+      "pole_b_label": "Risk-focused view",
+      "pole_a_bullets": [
+        "Frozen tariffs give importers, exporters and manufacturers predictability for another six months.",
+        "Beijing keeps its rare earth export controls paused, which protects supply chains for manufacturers.",
+        "China's pledge to buy more US farm goods stays in force, supporting growers.",
+        "Markets welcomed the news: Asian and European stocks and China's yuan rose."
+      ],
+      "pole_b_bullets": [
+        "China has not yet confirmed the extension, so terms and compliance remain unclear.",
+        "China dominates rare earth mining and exports, so a mineral export restriction could overwhelm the agreement, per Moomoo's Tapas Strickland.",
+        "China threatened retaliation over the US chip export bill, which could undercut the truce.",
+        "It is unclear whether the US will also extend its suspension of a rule on blacklisted companies' affiliates, per CNBC."
+      ],
+      "pole_a_who": "Positions commonly voiced by exporters, farm groups and market participants, and by Treasury Secretary Scott Bessent.",
+      "pole_b_who": "Positions commonly voiced by market strategists and trade analysts cited by Reuters and NBC News.",
+      "evidence_left": [
+        "Treasury Secretary Scott Bessent said Wednesday the US and China agreed to extend the Busan Agreement six months to July 10, 2027. The truce had been due to run through Jan. 10.",
+        "Under the truce, Washington suspends high tariffs and Beijing pauses rare earth export controls and boosts US farm purchases, per Bloomberg via Farm Progress."
+      ],
+      "evidence_right": [
+        "AFP reported China did not immediately confirm the announcement.",
+        "NBC News reported China threatened to retaliate over the new US export rules passed by Congress. Reuters reported the dollar was on track for its sharpest annual rise in four years."
       ],
       "sources": [
         {
           "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html"
+          "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html"
         },
         {
-          "name": "TipRanks",
-          "url": "https://www.tipranks.com/news/core-pce-inflation-and-durable-goods-lead-pre-christmas-u-s-economic-slate"
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200"
         },
         {
-          "name": "Newsquawk",
-          "url": "https://www.newsquawk.com/headlines/primer-us-pce-due-wednesday-december-23rd-at-1330gmt0830est"
+          "name": "Farm Progress (Bloomberg)",
+          "url": "https://www.farmprogress.com/farm-policy/u-s-china-to-extend-trade-truce-by-six-months-bessent-says"
         },
         {
-          "name": "RealEstateNews",
-          "url": "https://www.realestatenews.com/2026/12/04/fed-rate-hike-still-in-play-despite-disappointing-jobs-data"
+          "name": "RTE (Reuters)",
+          "url": "https://www.rte.ie/news/business/2026/1224/1603982-shares-christmas-eve/"
         }
       ],
-      "sources_date": "December 23, 2026",
-      "sources_line": "Sourced from CNBC, TipRanks, Newsquawk, RealEstateNews, December 23, 2026."
+      "sources_date": "December 24, 2026",
+      "sources_line": "Sourced from CNBC, NBC News, Farm Progress (Bloomberg), RTE (Reuters), December 24, 2026."
+    },
+    {
+      "category": "politics",
+      "category_label": "POLITICS",
+      "kicker": "RED CROSS HQ",
+      "headline": "Administration agrees to sell Red Cross headquarters to Trump library foundation",
+      "dek": "The $25 million deal for a block near the White House draws Democratic objections days before they take control of Congress.",
+      "pole_a_tag": "CONSERVATIVE",
+      "pole_b_tag": "LIBERAL",
+      "center_label": "BOTH SIDES",
+      "pole_a_label": "Conservative view",
+      "pole_b_label": "Liberal view",
+      "pole_a_bullets": [
+        "The General Services Administration says the sale followed the law, and the Red Cross keeps its occupancy of the site.",
+        "The foundation made an unsolicited offer in July, according to an administration official. The sale was not a presidential order.",
+        "Trump says the main purpose is to bring the building into the White House complex for more space, without altering the White House structure.",
+        "Backers see a legitimate executive-branch space need, and the objections as partisan ahead of the new Congress."
+      ],
+      "pole_b_bullets": [
+        "The $25 million price is under a quarter of the assessed value, per the Washington Post.",
+        "The president's own library foundation, led by his son Eric Trump, is buying from his own administration after closed-door talks.",
+        "Democrats call the sale illegal and have vowed to block it, saying federal law ties the building to the Red Cross.",
+        "Plans for the site are unclear, and critics say federal property should not go to a presidential foundation at a discount."
+      ],
+      "pole_a_who": "Positions voiced by the Trump administration, GSA and the president, per AP, NBC and ABC reporting.",
+      "pole_b_who": "Positions voiced by congressional Democrats, per NBC News, CBS News and The Hill reporting.",
+      "evidence_left": [
+        "The Washington Post reported Dec. 21 that GSA agreed to sell the three-building campus for $25 million. Trump confirmed the deal Dec. 22.",
+        "GSA said the Red Cross can stay after the purchase, per The Hill. An administration official said GSA received the foundation's unsolicited offer in July, per ABC."
+      ],
+      "evidence_right": [
+        "The Washington Post reported the price is less than a quarter of the property's assessed value. Eric Trump did not respond to its requests for comment.",
+        "NBC News reported Democrats vowed to block what they called an illegal sale, and GSA said it followed the law. AP noted the deal comes days before Democrats take control of Congress."
+      ],
+      "sources": [
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/politics/trump-administration/trump-administration-sell-red-cross-headquarters-presidents-library-rcna615951"
+        },
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/red-cross-dc-headquaters-trump-administration/"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/US/trump-administration-agrees-sell-red-cross-buildings-presidents/story?id=139114099"
+        },
+        {
+          "name": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/politics/trump-says-his-library-foundation-is-buying-red-cross-headquarters-for-white-house-expansion-project"
+        }
+      ],
+      "sources_date": "December 24, 2026",
+      "sources_line": "Sourced from NBC News, CBS News, ABC News, PBS NewsHour (AP), December 24, 2026."
     },
     {
       "category": "general",
       "category_label": "GENERAL",
-      "kicker": "SPACE",
-      "headline": "SpaceX catches both Starship stages on one mission for the first time",
-      "dek": "Flight 16 ended with tower catches of the Super Heavy booster and the Starship upper stage, but reuse is still untested.",
+      "kicker": "UKRAINE TRUCE",
+      "headline": "US-brokered Christmas ceasefire begins in Ukraine after heavy Russian strikes",
+      "dek": "Three 48-hour truces have been agreed, and Zelensky wants an extension while the Kremlin says no further decisions are made.",
       "pole_a_tag": "OPTIMIST",
       "pole_b_tag": "SKEPTIC",
       "center_label": "OPTIMIST vs SKEPTIC",
       "pole_a_label": "Optimist view",
       "pole_b_label": "Skeptic view",
       "pole_a_bullets": [
-        "Recovering both stages is the first full recovery of an orbital launch system, which SpaceX calls the holy grail of rocketry.",
-        "Musk says both vehicles are in good shape and will fly again, which would support much lower launch costs.",
-        "The mission also deployed 24 next-generation Starlink V3 satellites, so the test carried a working payload.",
-        "The booster catch followed November's lost booster, which suggests fast engineering progress."
+        "Both sides agreed to three 48-hour truces over the holidays and have said they will adhere to them.",
+        "The deal followed the largest prisoner exchange between Russia and Ukraine since 2022, which shows talks can produce results.",
+        "The US has launched a monitoring mechanism, and Trump says he expects both sides to honour their commitments.",
+        "Zelensky wants the pause extended two weeks, and the truce appeared to be holding on Thursday."
       ],
       "pole_b_bullets": [
-        "Catching hardware is not reusing it, and SpaceX has never reflown a Starship upper stage or a Version 3 booster.",
-        "One of the booster's three center engines failed to relight for landing, which points to remaining reliability issues.",
-        "Motley Fool notes SpaceX's rocket business barely breaks even, so Starship's payoff depends on Starlink and AI.",
-        "Gizmodo notes SpaceX must still show that a recovered upper stage can fly again before Starship counts as reusable."
+        "Russia launched one of its largest aerial attacks just before the truce began, killing civilians.",
+        "Russia's Defense Ministry accused Ukraine of violations on Thursday, and both sides threatened to respond.",
+        "The Kremlin said it was not aware of any US monitoring mechanism and made no commitment beyond the three truces.",
+        "Truces this short may not lead to lasting peace, and Trump's relations with Zelensky and Putin are unpredictable."
       ],
-      "pole_a_who": "Positions commonly voiced by SpaceX, Elon Musk and spaceflight enthusiasts.",
-      "pole_b_who": "Positions commonly voiced by aerospace analysts and investors focused on economics and reuse.",
+      "pole_a_who": "Positions voiced by the Trump administration and Ukrainian President Volodymyr Zelensky, per RTE and Yahoo News UK.",
+      "pole_b_who": "Positions voiced by Ukrainian officials and analysts wary of Russian conduct, per CBS News and Euronews.",
       "evidence_left": [
-        "SpaceX caught the booster on Dec. 21 and the upper stage about 22 hours later, the first time both were recovered on one mission (Spaceflight Now).",
-        "The upper stage, Ship 43, reached orbit at about 171 miles and released 24 Starlink V3 satellites (Spaceflight Now)."
+        "CBS News reported Russia and Ukraine agreed to three 48-hour ceasefires over Catholic and Orthodox Christmas and New Year. Trump posted that the first is in effect through Dec. 26.",
+        "Zelensky proposed extending the truce two weeks, per RTE. Axios reported the US brokered the largest prisoner exchange since the 2022 invasion."
       ],
       "evidence_right": [
-        "The Flight 15 booster was lost in the Gulf in November after running low on fuel, though that flight did catch the upper stage (Motley Fool).",
-        "Motley Fool reports one booster engine failed to relight on Flight 16, and the catch still succeeded."
+        "Russian strikes on the eve of the truce killed 17 people per CBS News and 27 per Euronews. Kremlin spokesman Dmitry Peskov threatened a massive response to any Ukrainian violation, per RTE.",
+        "CBS News reported Russia's Defense Ministry accused Ukraine of violating the truce on Thursday. Peskov said Russia was not aware of a US monitoring mechanism."
       ],
       "sources": [
         {
-          "name": "Spaceflight Now",
-          "url": "https://spaceflightnow.com/2026/12/22/double-catch-historic-milestone-for-spacexs-revolutionary-starship-launcher/"
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/"
         },
         {
-          "name": "Gizmodo",
-          "url": "https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204"
+          "name": "RTE",
+          "url": "https://www.rte.ie/news/ukraine/2026/1224/1603975-ukraine-russia/"
         },
         {
-          "name": "The Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/22/spacexs-starship-flight-16-catches-super-heavy-booster-for-first-time/"
+          "name": "Yahoo News UK",
+          "url": "https://uk.news.yahoo.com/ukraine-russia-war-latest-christmas-043210869.html"
         },
         {
-          "name": "Universe Today",
-          "url": "https://www.universetoday.com/articles/spacex-completes-starship-double-catch-for-the-first-time-ushering-in-full-rocket-reusability"
+          "name": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/24/latest-news-bulletin-december-24th-2026-morning"
         }
       ],
-      "sources_date": "December 23, 2026",
-      "sources_line": "Sourced from Spaceflight Now, Gizmodo, The Motley Fool, Universe Today, December 23, 2026."
+      "sources_date": "December 24, 2026",
+      "sources_line": "Sourced from CBS News, RTE, Yahoo News UK, Euronews, December 24, 2026."
     },
     {
       "category": "sports",
       "category_label": "SPORTS",
-      "kicker": "NFL CHRISTMAS",
-      "headline": "Bills visit Broncos on Christmas with the AFC's No. 1 seed in play",
-      "dek": "Buffalo is 12-2 and Denver is 11-3 in a Netflix game that is also a rematch of last January's playoff loss.",
+      "kicker": "NFL FLEX",
+      "headline": "NFL flexes 13-1 49ers game out of Sunday Night Football",
+      "dek": "The Week 17 Broncos-Patriots AFC title rematch replaces Eagles-49ers in the Jan. 3 primetime slot.",
       "pole_a_tag": "TAKE",
       "pole_b_tag": "COUNTER-TAKE",
       "center_label": "TAKE vs COUNTER-TAKE",
       "pole_a_label": "Take",
       "pole_b_label": "Counter-take",
       "pole_a_bullets": [
-        "Buffalo is the better team on record at 12-2, and its best path to the top seed is simply to win Friday.",
-        "James Cook leads the NFL with 1,441 rushing yards and 13 rushing touchdowns, and he faces a Denver run defense that has allowed big totals recently.",
-        "Denver's run defense lost leading tackler Alex Singleton to an ankle injury in its last game.",
-        "The Bills have extra motivation after last January's loss, which cost them four turnovers."
+        "The league should put its best games in primetime, and an AFC playoff-seeding game beats a 4-10 team.",
+        "Broncos-Patriots is a rematch of last year's AFC title game and may preview a wild-card meeting.",
+        "The Eagles are out of the playoffs and set to start a third-string quarterback.",
+        "Flex rules exist to let the league and its broadcast partners swap in a better game late in the season."
       ],
+      "pole_b_counter_note": "",
       "pole_b_bullets": [
-        "Denver is at home and has the edge in any tiebreaker, because a win gives the Broncos the head-to-head advantage.",
-        "Bo Nix is coming off a 326-yard, three-touchdown game behind a line that has allowed only 19 sacks.",
-        "Denver beat Buffalo 33-30 in overtime in last season's playoffs, so the Broncos know how to win this matchup.",
-        "Buffalo has not held the AFC's top seed since 1993, so it has no recent experience closing out this position."
+        "A 13-1 team's last home game should not leave primetime because of its opponent's collapse.",
+        "Short-notice flexing disrupts fans' travel and viewing plans. The rules allow as little as six days' notice.",
+        "San Francisco and Philadelphia fans lose the national slot while New England gets its fifth primetime game.",
+        "Seeding stakes can shift by Sunday, so the flex is a bet that the Broncos-Patriots game will stay meaningful."
       ],
-      "pole_a_who": "Positions commonly voiced by Bills-leaning analysts and the oddsmakers who favor Buffalo.",
-      "pole_b_who": "Positions commonly voiced by Broncos-leaning analysts and fans.",
+      "pole_a_who": "Positions commonly voiced by NFL analysts and fans defending flex scheduling, as reflected in The Score and Yahoo Sports coverage.",
+      "pole_b_who": "Positions commonly voiced by 49ers and Eagles fans and critics of late flexes, as reflected in SFGate and Inquirer coverage.",
       "evidence_left": [
-        "The game is Friday, Dec. 25, at 4:30 p.m. ET on Netflix. Buffalo is 12-2 and Denver is 11-3 (NFL.com).",
-        "Buffalo clinches the No. 1 seed with a win plus a Jacksonville loss or tie. A Bills loss to Denver would give the Broncos the head-to-head tiebreaker (NFL.com, SI)."
+        "The NFL announced Tuesday that Broncos-Patriots is flexed into Sunday Night Football on Jan. 3 at Gillette Stadium, per The Score.",
+        "The Eagles are 4-10 and the 49ers 13-1, per The Spun. The Patriots beat the Chiefs 23-20 on Monday night to re-enter the AFC playoff picture, per Eagles News and The Score."
       ],
       "evidence_right": [
-        "NFL Next Gen Stats gave Buffalo a 74% chance at the top seed (SI), while NBC's Steve Kornacki put Denver's chance at 20% (Yahoo Sports).",
-        "Denver won last January's playoff game 33-30 in overtime, and Buffalo had four turnovers, according to Particle."
+        "Eagles-49ers moves to a Fox afternoon window. The Score and the Inquirer report a 4:25 p.m. ET kickoff, while SFGate reports 1:25 p.m.",
+        "SFGate reported the flex rules allow a change with as little as six days' notice. The Inquirer said it is the second time this season the Eagles were removed from a national slot."
       ],
       "sources": [
         {
-          "name": "NFL.com",
-          "url": "https://www.nfl.com/news/playoff-clinching-scenarios-for-week-16-of-2026-nfl-season"
+          "name": "theScore",
+          "url": "https://www.thescore.com/nfl/news/3690970/broncos-pats-week-17-showdown-flexed-to-snf"
         },
         {
-          "name": "Sports Illustrated",
-          "url": "https://www.si.com/nfl/bills/onsi/seeding-afc-no-1-scenarios-where-bills-stand-vs-broncos-what-happens-if-they-lose-friday"
+          "name": "SFGate",
+          "url": "https://www.sfgate.com/49ers/article/49ers-flexed-out-week-17-22593488.php"
         },
         {
-          "name": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/bills-clinch-afcs-no-1-191502129.html"
+          "name": "The Philadelphia Inquirer",
+          "url": "https://www.inquirer.com/eagles/eagles-schedule-week-17-nfl-flex-nbc-sunday-night-football-20261222.html"
         },
         {
-          "name": "Particle",
-          "url": "https://particle.news/story/bills-travel-to-broncos-on-christmas-day-with-afc-no-1-seed-in-play"
+          "name": "The Spun",
+          "url": "https://thespun.com/nfl/nfl-announces-flex-schedule-changes-for-week-17"
         }
       ],
-      "sources_date": "December 23, 2026",
-      "sources_line": "Sourced from NFL.com, Sports Illustrated, Yahoo Sports, Particle, December 23, 2026."
+      "sources_date": "December 24, 2026",
+      "sources_line": "Sourced from theScore, SFGate, The Philadelphia Inquirer, The Spun, December 24, 2026."
     }
   ]
 }
