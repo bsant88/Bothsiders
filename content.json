@@ -1,317 +1,167 @@
 {
-  "date": "December 25, 2026",
+  "date": "December 26, 2026",
   "stories": [
     {
       "category": "tech",
       "category_label": "TECH",
       "kicker": "AI CHIPS",
-      "headline": "Trump Says He Will Sign Unanimous AI Chip Export Bill; China Threatens Countermeasures",
-      "dek": "The Export Controls Modernization Act tightens limits on advanced chip sales to China after the Nvidia smuggling scandal.",
+      "headline": "Trump Says He Will Sign AI Chip Export Bill as China Threatens Retaliation",
+      "dek": "Congress passed the Export Controls Modernization Act unanimously, and Beijing has warned of countermeasures if it becomes law.",
       "pole_a_tag": "INNOVATION",
       "pole_b_tag": "OVERSIGHT",
       "center_label": "INNOVATION vs OVERSIGHT",
       "pole_a_label": "Innovation view",
       "pole_b_label": "Oversight view",
       "pole_a_bullets": [
-        "Cutting China off could speed its push to build its own chip industry, which Trump has said could ultimately cost U.S. companies.",
-        "Trump warned the limits could send U.S. semiconductor shares tumbling and spark a wider trade war.",
-        "Beijing says the bill contradicts understandings between Trump and Xi and is weighing rare earth export curbs, which could hit U.S. sectors.",
-        "Allies object too: Japan's trade minister said it could undermine cooperation on export controls, and ASML has raised concerns about servicing machines in China."
+        "Tighter controls cut US chipmakers off from a large overseas market and reduce revenue that funds research.",
+        "Retaliation could disrupt global semiconductor supply chains and hurt AI cooperation.",
+        "Rules on allied chipmaking equipment could strain partners such as ASML and invite trade-war escalation.",
+        "Tracking mandates and added congressional review could slow licensing and weaken US competitiveness."
       ],
       "pole_b_bullets": [
-        "Nvidia CEO Jensen Huang told Congress he believes chips are being smuggled to China, after years of denials, so stronger rules are needed.",
-        "Lawmakers of both parties criticized the administration's handling of Nvidia chip sales, and the bill passed without opposition.",
-        "The bill gives Congress more say over exports, including 15 days' notice before licensing less advanced chips.",
-        "Chip-tracking requirements, higher penalties and pressure on allies over chipmaking equipment aim to close smuggling routes."
+        "Reports that Chinese firms obtained Nvidia chips despite existing limits show current rules are not working.",
+        "Advanced AI chips are a national-security asset, and verification requirements make smuggling harder.",
+        "Congress should have a say over exports to rivals instead of leaving them to executive deals.",
+        "Unanimous votes show cross-party agreement, and China's threats show how much the access matters."
       ],
-      "pole_a_who": "Positions voiced by President Trump in recent interviews, Beijing, and Japan's trade minister.",
-      "pole_b_who": "Positions voiced by bipartisan lawmakers, including House China committee chair John Moolenaar.",
+      "pole_a_who": "Positions commonly voiced by chip-industry voices and trade-focused analysts, and echoed in part by Trump's own stated concerns.",
+      "pole_b_who": "Positions commonly voiced by China hawks in Congress, national-security analysts and supporters of the bill.",
       "evidence_left": [
-        "The House voted 331-0 on Monday, a day after the Senate passed the bill unanimously, per The Washington Times.",
-        "Trump said Dec. 24 he would sign it; the sources reviewed did not confirm a signing."
+        "Trump told NBC on Dec. 24 that the bill 'can cause lots of problems' but that he would sign it (reported by Reuters and AFP).",
+        "China's government threatened 'resolute countermeasures' if the bill is signed, per UPI and Al Jazeera."
       ],
       "evidence_right": [
-        "The bill bars approval of the most advanced chips, including Nvidia Blackwell, for Chinese firms. Less advanced chips such as the H200 need 15 days' notice to Congress (Washington Times).",
-        "China said it would take resolute countermeasures (Reuters). A Trump official said the separate six-month trade truce extension does not cover export controls (Fox Business)."
+        "Congress passed the bill unanimously the week of Dec. 21. One tracker, BeevR, reports a 331-0 House vote.",
+        "Reuters reports the bill gives Congress more power over advanced chip exports, requires chip tracking and tightens limits on chipmaking-equipment exports to China by US allies. As of the Dec. 25 reports, no signing had been confirmed."
       ],
       "sources": [
-        {
-          "name": "The Washington Times",
-          "url": "https://www.washingtontimes.com/news/2026/dec/24/trump-sign-ai-chip-export-ban-despite-fears-renewed-trade-war-china/"
-        },
         {
           "name": "Reuters via Yahoo News",
           "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
         },
         {
-          "name": "ABC News",
-          "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
-        },
-        {
-          "name": "ABC News (Australia)",
-          "url": "https://www.abc.net.au/news/2026-12-03/nvidia-jensen-huang-china-risk-testimony-house-china-affair/107454714"
-        }
-      ],
-      "sources_date": "December 25, 2026",
-      "sources_line": "Sourced from The Washington Times, Reuters via Yahoo News, ABC News, ABC News (Australia), December 25, 2026."
-    },
-    {
-      "category": "politics",
-      "category_label": "POLITICS",
-      "kicker": "WHITE HOUSE",
-      "headline": "Administration Agrees to Sell Red Cross Headquarters to Trump Library Foundation for $25 Million",
-      "dek": "The sale of the historic building near the White House has drawn objections from the Red Cross and Democrats.",
-      "pole_a_tag": "CONSERVATIVE",
-      "pole_b_tag": "LIBERAL",
-      "center_label": "BOTH SIDES",
-      "pole_a_label": "Conservative view",
-      "pole_b_label": "Liberal view",
-      "pole_a_bullets": [
-        "Trump says the buildings would serve as an expansion of the White House complex, not as his library.",
-        "Trump says the purchase would eventually be a donation back to the government after he leaves office.",
-        "The GSA disputes claims of a below-market price, citing a separate appraisal of the site.",
-        "Under the reported terms, the Red Cross could keep operating on the property, and Trump has said the deal may not go through."
-      ],
-      "pole_b_bullets": [
-        "The Red Cross says the transaction has no legal basis because its congressional charter says the government retains ownership.",
-        "D.C. tax records estimate the property at $111 million for 2027, far above the $25 million price.",
-        "A federal agency run by presidential appointees is selling public property to the president's own foundation, run by his son Eric, whose donors need not be disclosed.",
-        "Democrats and watchdog groups want to know who funds the foundation and what donors receive, and plan oversight when they take control of Congress in January."
-      ],
-      "pole_a_who": "Positions voiced by President Trump and the General Services Administration, as reported by CBS, ABC and the BBC.",
-      "pole_b_who": "Positions voiced by Democratic lawmakers, the Red Cross and watchdog groups.",
-      "evidence_left": [
-        "The GSA confirmed a $25 million purchase and sale agreement. An administration official said the foundation made an unsolicited offer in July (ABC News).",
-        "The Washington Post first reported the sale on Dec. 21, and Trump confirmed it on Dec. 22 (CBS News)."
-      ],
-      "evidence_right": [
-        "Congress designated the building as the Red Cross's permanent home in 1913. The Red Cross occupies all three buildings (BBC via Yahoo; Yahoo News).",
-        "NPR reported the foundation was created last year. A lobbying disclosure shows SoftBank gave it $50 million."
-      ],
-      "sources": [
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/red-cross-dc-headquaters-trump-administration/"
-        },
-        {
-          "name": "ABC News",
-          "url": "https://abcnews.com/Politics/trump-planned-purchase-government-owned-red-cross-hq/story?id=139141369"
-        },
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight"
-        },
-        {
-          "name": "Yahoo News",
-          "url": "https://www.yahoo.com/news/politics/articles/trump-says-planned-purchase-government-125936536.html"
-        }
-      ],
-      "sources_date": "December 25, 2026",
-      "sources_line": "Sourced from CBS News, ABC News, NPR, Yahoo News, December 25, 2026."
-    },
-    {
-      "category": "politics",
-      "category_label": "POLITICS",
-      "kicker": "CUBA",
-      "headline": "Trump Says He Will Decide Within Weeks on Possible Military Action Against Cuba",
-      "dek": "Congressional authorization is at issue as U.S. troops head to Guantanamo Bay for exercises.",
-      "pole_a_tag": "CONSERVATIVE",
-      "pole_b_tag": "LIBERAL",
-      "center_label": "BOTH SIDES",
-      "pole_a_label": "Conservative view",
-      "pole_b_label": "Liberal view",
-      "pole_a_bullets": [
-        "Trump says Cuba cannot have anything potentially offensive and has tied possible action to whether Cuba is producing weapons.",
-        "The administration has pressed for regime change since the January operation that captured Venezuela's Maduro, using sanctions and an oil cutoff.",
-        "Rubio is in contact with Cuban officials, which supporters see as pairing diplomacy with a credible force option.",
-        "Trump says there is no immediate situation requiring force, which supporters read as keeping leverage while the decision stays open."
-      ],
-      "pole_b_bullets": [
-        "Sen. Jack Reed, incoming Armed Services chair, says the president must get congressional authorization and calls the plans illegal and unnecessary.",
-        "Sens. Kaine, Gallego and Schiff filed a war powers resolution to bar hostilities with Cuba without approval.",
-        "Republican Sen. Jerry Moran said military action should not occur without authorization because Cuba poses no imminent threat.",
-        "WSJ sources say Rubio wants a clear goal and exit plan, and Rubio has said regime change would take more time and resources than Venezuela."
-      ],
-      "pole_a_who": "Positions voiced by President Trump, Secretary of State Marco Rubio and administration allies.",
-      "pole_b_who": "Positions voiced by Democratic senators such as Jack Reed and Tim Kaine, joined by some Republicans such as Jerry Moran.",
-      "evidence_left": [
-        "Trump said Dec. 24 he would decide in the next couple of weeks whether military operations are necessary, and the Pentagon is sending more troops to Guantanamo Bay for exercises (Reuters via Yahoo).",
-        "ABC News reported officials confirmed a top-level Pentagon meeting on options for Cuba."
-      ],
-      "evidence_right": [
-        "The Wall Street Journal, citing anonymous sources, reported the talks are preliminary and no decision has been made. That account is not independently confirmed.",
-        "Democrats take control of both chambers in January and have pledged more oversight of Cuba policy (Al Jazeera)."
-      ],
-      "sources": [
-        {
-          "name": "Reuters via Yahoo News",
-          "url": "https://www.yahoo.com/news/politics/articles/trump-decision-cuba-within-weeks-221744005.html"
-        },
-        {
-          "name": "ABC News",
-          "url": "https://abcnews.com/Politics/republican-senator-congress-authorize-military-action-cuba-amid/story?id=139148685"
+          "name": "UPI",
+          "url": "https://www.upi.com/Top_News/World-News/2026/12/25/threatens-retaliation-Trump-signs-chip-export-bill/4261798231243"
         },
         {
           "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/23/is-trump-planning-to-invade-cuba-what-we-know"
+          "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+        },
+        {
+          "name": "Fox Business",
+          "url": "https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation"
         }
       ],
-      "sources_date": "December 25, 2026",
-      "sources_line": "Sourced from Reuters via Yahoo News, ABC News, Al Jazeera, December 25, 2026."
+      "sources_date": "December 26, 2026",
+      "sources_line": "Sourced from Reuters via Yahoo News, UPI, Al Jazeera, Fox Business, December 26, 2026."
+    },
+    {
+      "category": "politics",
+      "category_label": "POLITICS",
+      "kicker": "IMMIGRATION",
+      "headline": "Judge Orders ICE to Restore Detainees With Deportation Orders to Online Locator",
+      "dek": "A federal judge in Boston paused a September policy that removed people with final removal orders from the public database.",
+      "pole_a_tag": "CONSERVATIVE",
+      "pole_b_tag": "LIBERAL",
+      "center_label": "BOTH SIDES",
+      "pole_a_label": "Conservative view",
+      "pole_b_label": "Liberal view",
+      "pole_a_bullets": [
+        "How the locator is run is an internal operational choice that belongs to the executive branch, not a court.",
+        "People with final removal orders have already lost their cases, so listing them publicly serves little legal purpose.",
+        "Limiting public location data can protect enforcement operations and staff.",
+        "A single district judge pausing agency policy nationwide is judicial overreach."
+      ],
+      "pole_b_bullets": [
+        "For 16 years the locator let families and lawyers find detainees, and removing names without notice broke that practice.",
+        "Without location data, attorneys cannot reach clients who may still have avenues to contest removal or seek relief.",
+        "The judge found the agency gave no explanation for the change, which is a basic requirement of administrative law.",
+        "Hiding where people are held risks prolonged detention and lost legal options, and the public has an interest in transparency."
+      ],
+      "pole_a_who": "Positions commonly voiced by DHS attorneys, Trump administration officials and supporters of stricter immigration enforcement.",
+      "pole_b_who": "Positions commonly voiced by the plaintiff legal-services groups, immigrant-rights advocates and civil-liberties groups.",
+      "evidence_left": [
+        "US District Judge Allison Burroughs issued a 16-page order on Dec. 24 pausing the policy while the lawsuit proceeds (Boston Globe, Yahoo News).",
+        "DHS attorneys argued in court filings that a federal judge should not interfere with the executive branch's administration of the system (Yahoo News)."
+      ],
+      "evidence_right": [
+        "The Globe reports ICE described the change as an internal, discretionary operational decision. Plaintiffs estimate about 21,700 detainees were affected, a figure from the complaint.",
+        "The order does not release anyone, overturn deportation orders or stop deportations (KOMO/CBS12), and it set no date for restoring the listings (Lawyer Herald)."
+      ],
+      "sources": [
+        {
+          "name": "The Boston Globe",
+          "url": "https://www.bostonglobe.com/2026/12/24/metro/ice-detainees-locations-dhs-immigration/"
+        },
+        {
+          "name": "Yahoo News",
+          "url": "https://www.yahoo.com/news/us/articles/judge-orders-ice-restore-disappeared-220503201.html"
+        },
+        {
+          "name": "KOMO News / CBS12",
+          "url": "https://komonews.com/news/nation-world/christmas-eve-federal-judge-ice-detainee-locator-ruling-deportation-orders-palm-beach-county-south-florida-immigration-custody-allison-burroughs-december-25-2026"
+        },
+        {
+          "name": "Lawyer Herald",
+          "url": "https://www.lawyerherald.com/articles/64260/20261225/ice-erased-thousands-its-detainee-tracker-judge-says-it-never-said-why.htm"
+        }
+      ],
+      "sources_date": "December 26, 2026",
+      "sources_line": "Sourced from The Boston Globe, Yahoo News, KOMO News / CBS12, Lawyer Herald, December 26, 2026."
     },
     {
       "category": "economy",
       "category_label": "ECONOMY",
-      "kicker": "INFLATION & MARKETS",
-      "headline": "Stocks Rally Into Year-End as Fed's Preferred Inflation Gauge Stays High",
-      "dek": "Investors and Fed officials read the same data differently after a December rate hike.",
+      "kicker": "FED & INFLATION",
+      "headline": "Markets Price Another Fed Hike in January as Inflation Stays Above 3%",
+      "dek": "After a unanimous December hike, investors weigh a strong-growth Fed statement against a November payroll drop; minutes are due Dec. 30.",
       "pole_a_tag": "BULL",
       "pole_b_tag": "BEAR",
       "center_label": "BULL vs BEAR",
       "pole_a_label": "Bull view",
       "pole_b_label": "Bear view",
       "pole_a_bullets": [
-        "Stocks have risen four straight sessions, and a seasonal Santa Claus rally could carry into January.",
-        "November PCE prices rose only 0.1% on the month, and AP described annual inflation as easing slightly.",
-        "Fed Chair Kevin Warsh said he does not believe the inflation situation is deteriorating, and the Fed projects headline inflation of 2.4% in 2027.",
-        "Tech is rebounding after an October-to-early-December sell-off, and the U.S.-China trade truce was extended."
+        "The Fed itself describes activity as expanding at a strong pace, with strong productivity and robust capital investment.",
+        "Stocks have absorbed the tightening: the S&P 500 is up about 7% on the year and rose again on Dec. 24.",
+        "Fuel prices are easing, and some banks, such as Goldman Sachs and Citi, see the hiking cycle ending soon.",
+        "AI infrastructure spending and high-income household spending are supporting growth."
       ],
       "pole_b_bullets": [
-        "Core PCE reached 3.4%, its highest in three years, so underlying price pressure is worsening.",
-        "NY Fed President John Williams said AI-related spending is driving a persistent demand shock that the Fed must respond to.",
-        "The Fed's median projection implies two more quarter-point hikes in 2027, and Gov. Christopher Waller argued for a larger December hike.",
-        "Treasury yields are elevated, with the 2-year at 4.85% and the 30-year at 5.41% on Dec. 22."
+        "Payrolls fell by 6,000 in November, and wage growth has lagged inflation all year.",
+        "Every inflation measure is above 3%, and Fed projections do not return PCE inflation to 2% until 2029.",
+        "The Fed signaled at least two more hikes in 2027, and Morgan Stanley sees three straight hikes through April, which raises borrowing costs.",
+        "Stocks fell to their lows of the day after the December decision, and one bank, Goldman Sachs, has raised its US recession-risk estimate."
       ],
-      "pole_a_who": "Positions voiced by market strategists and Fed Chair Kevin Warsh.",
-      "pole_b_who": "Positions voiced by Fed officials including John Williams and Christopher Waller, and some investment strategists.",
+      "pole_a_who": "Positions commonly voiced by equity strategists and analysts who stress growth and productivity.",
+      "pole_b_who": "Positions commonly voiced by economists and strategists focused on weak jobs, sticky inflation and tightening.",
       "evidence_left": [
-        "On Dec. 24 the S&P 500 closed at 7,430.93 (+0.71%), the Dow at 50,539.15 (+0.86%) and the Nasdaq at 25,187.15 (+0.63%) (CNBC).",
-        "The Fed's Dec. 9 projections put 2027 inflation at 2.4% and 2028 at 2.2% (St. Louis Fed)."
+        "The FOMC voted 12-0 on Dec. 9 to raise the federal funds target range to 4.00%-4.25%. Its statement said economic activity is expanding at a strong pace (Federal Reserve).",
+        "The S&P 500 closed at 7,430.93 on Dec. 24, up 0.71%, and the Dow closed at 50,539.15, up 0.86% (Yahoo Finance, Fox Business)."
       ],
       "evidence_right": [
-        "November PCE was up 3.8% from a year earlier and core PCE up 3.4%, per Commerce Department data released Dec. 23 (Yahoo Finance; AP).",
-        "The FOMC raised rates a quarter point unanimously on Dec. 9, its second hike of 2026 (CNBC). Chase reports the range is 4.00% to 4.25%. One aggregator reported a hold at 4.25-4.50%, which conflicts with the Fed's own materials."
+        "November payrolls fell by 6,000. 24/7 Wall St. cites a consensus forecast of +86,000, and Premarket Daily cites +82,000.",
+        "Futures priced about an 85% chance of a January hike on Dec. 24 (Kalkine, citing CME FedWatch) and about 80% on Dec. 23 (Forbes). Forbes puts November CPI at 3.7% and PCE at 3.8%, while 24/7 Wall St. attributes the 3.8% PCE figure to October."
       ],
       "sources": [
         {
-          "name": "CNBC (markets)",
-          "url": "https://www.cnbc.com/2026/12/23/stock-market-today-live-updates.html"
+          "name": "Federal Reserve Board",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
         },
         {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/economy/policy/articles/fed-gets-another-warning-inflation-003700204.html"
+          "name": "Associated Press via SFGate",
+          "url": "https://www.sfgate.com/business/article/federal-reserve-minutes-dominate-a-22597841.php"
         },
         {
-          "name": "Associated Press via WATE/News Channel 6",
-          "url": "https://www.newschannel6now.com/2026/12/23/inflation-eases-slightly-prices-remain-high-fed-signals-more-rate-hikes/"
+          "name": "Forbes",
+          "url": "https://forbes.com/sites/simonmoore/2026/12/23/markets-expect-fed-to-hike-again-on-jan-28"
+        },
+        {
+          "name": "Schwab",
+          "url": "https://www.schwab.com/learn/story/fomc-meeting"
         }
       ],
-      "sources_date": "December 25, 2026",
-      "sources_line": "Sourced from CNBC (markets), Yahoo Finance, Associated Press via WATE/News Channel 6, December 25, 2026."
-    },
-    {
-      "category": "business",
-      "category_label": "BUSINESS",
-      "kicker": "OFFSHORING",
-      "headline": "Trump Orders Review of White-Collar Job Offshoring, Citing Kroger and Microsoft",
-      "dek": "A presidential memo asks agencies to find ways to discourage or bar offshoring by federal contractors.",
-      "pole_a_tag": "GROWTH-FOCUSED",
-      "pole_b_tag": "RISK-FOCUSED",
-      "center_label": "GROWTH vs RISK",
-      "pole_a_label": "Growth-focused view",
-      "pole_b_label": "Risk-focused view",
-      "pole_a_bullets": [
-        "India's tech industry group Nasscom urged the administration to weigh the broader economic effects of global technology operations, including their role in innovation.",
-        "Companies describe restructuring as part of streamlining and AI adoption, so the link between job cuts and overseas hiring is contested.",
-        "Limits on contractors' staffing choices could raise costs and reduce competitiveness for firms serving the government.",
-        "The memo orders only a study, so there is time to show where global teams add value before any rules are set."
-      ],
-      "pole_b_bullets": [
-        "The White House says outsourcing now covers entire departments such as accounting, finance and engineering, not just call centers.",
-        "The memo accuses Kroger of shifting corporate work to foreign labor that was previously entrusted to skilled American workers.",
-        "The assessment will estimate employment and wage losses for U.S. workers and identify the most affected industries.",
-        "Former Rep. Marjorie Taylor Greene has questioned whether a proposed U.S.-India interim trade deal could increase outsourcing of white-collar jobs."
-      ],
-      "pole_a_who": "Positions voiced by Nasscom, India's technology industry group, and by corporate employers named in the memo.",
-      "pole_b_who": "Positions voiced by the White House and populist-right critics such as Marjorie Taylor Greene.",
-      "evidence_left": [
-        "Trump signed the memorandum Dec. 24. It directs agencies to identify presidential authorities to discourage or prohibit offshoring by federal contractors (Reuters; White House).",
-        "The memo sets 45 days for an economic assessment and 90 days for recommended action (Reuters)."
-      ],
-      "evidence_right": [
-        "The White House cited Kroger and Microsoft as examples (Reuters).",
-        "Kroger plans about 3,000 corporate job cuts over three years (IBTimes). Reports say the memo does not bar private companies from moving jobs abroad."
-      ],
-      "sources": [
-        {
-          "name": "White House fact sheet",
-          "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-protects-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/"
-        },
-        {
-          "name": "Reuters via U.S. News",
-          "url": "https://www.usnews.com/news/politics/articles/2026-12-24/trump-signs-memo-seeking-ways-to-prevent-offshoring-of-white-collar-jobs"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/economy/policy/articles/trump-moves-curb-white-collar-044240702.html"
-        },
-        {
-          "name": "IBTimes UK",
-          "url": "https://ibtimes.co.uk/trump-review-white-collar-offshoring-kroger-job-cuts-1840857"
-        }
-      ],
-      "sources_date": "December 25, 2026",
-      "sources_line": "Sourced from White House fact sheet, Reuters via U.S. News, Yahoo Finance, IBTimes UK, December 25, 2026."
-    },
-    {
-      "category": "sports",
-      "category_label": "SPORTS",
-      "kicker": "NFL CHRISTMAS",
-      "headline": "Packers and Bears Meet on Christmas With NFC North Stakes",
-      "dek": "Green Bay (8-6) visits Chicago (11-3) at 1 p.m. ET on Netflix. Pregame arguments only; the result was not in the sources reviewed.",
-      "pole_a_tag": "TAKE",
-      "pole_b_tag": "COUNTER-TAKE",
-      "center_label": "TAKE vs COUNTER-TAKE",
-      "pole_a_label": "Take",
-      "pole_b_label": "Counter-take",
-      "pole_a_bullets": [
-        "Green Bay already beat Chicago 31-7 in Week 5, and a repeat would sweep the season series.",
-        "CBS Sports predicts Packers 31, Bears 27, citing Love, Watson and Golden as the league's best explosive passing trio.",
-        "Green Bay has won 26 of the last 33 meetings at Soldier Field, per Packers.com.",
-        "A win keeps the Packers in the wild-card race and gives them the head-to-head tiebreaker edge over Chicago."
-      ],
-      "pole_b_bullets": [
-        "Chicago is 11-3, tied with Detroit atop the NFC North, and a win over Green Bay clinches a playoff berth.",
-        "Chicago erased a 21-3 halftime deficit to beat Green Bay 31-27 in the January wild-card game.",
-        "Oddsmakers have the Bears as 3.5-point favorites at home (CBS Sports, DraftKings line).",
-        "Windy City Gridiron's staff pick has the Bears running over Green Bay, and a Chicago Tribune column says Caleb Williams will beat the Packers."
-      ],
-      "pole_a_who": "Positions voiced in CBS Sports' preview and by Packers-focused analysts.",
-      "pole_b_who": "Positions voiced by Bears-focused writers such as Windy City Gridiron and Chicago Tribune columnists.",
-      "evidence_left": [
-        "Kickoff is Friday, Dec. 25, at 1 p.m. ET at Soldier Field, streaming on Netflix (CBS Sports; Packers.com).",
-        "Records entering the game: Packers 8-6, Bears 11-3 (CBS Sports)."
-      ],
-      "evidence_right": [
-        "Green Bay won the Oct. 11 meeting 31-7 (Wikipedia rivalry page; Yahoo Sports).",
-        "Chicago's eight-game winning streak ended with a 34-28 loss to Buffalo in Week 15, and this is its first Christmas home game (Yahoo Sports)."
-      ],
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/news/bears-vs-packers-prediction-how-to-watch-christmas-game/"
-        },
-        {
-          "name": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/bears-christmas-day-game-finally-120733192.html"
-        },
-        {
-          "name": "Packers.com",
-          "url": "https://www.packers.com/game-day/2026/reg-week16/packers-at-bears/"
-        }
-      ],
-      "sources_date": "December 25, 2026",
-      "sources_line": "Sourced from CBS Sports, Yahoo Sports, Packers.com, December 25, 2026."
+      "sources_date": "December 26, 2026",
+      "sources_line": "Sourced from Federal Reserve Board, Associated Press via SFGate, Forbes, Schwab, December 26, 2026."
     }
   ]
 }
