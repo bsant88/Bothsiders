@@ -1,167 +1,167 @@
 {
-  "date": "December 26, 2026",
+  "date": "December 27, 2026",
   "stories": [
     {
       "category": "tech",
       "category_label": "TECH",
       "kicker": "AI CHIPS",
-      "headline": "Trump Says He Will Sign AI Chip Export Bill as China Threatens Retaliation",
-      "dek": "Congress passed the Export Controls Modernization Act unanimously, and Beijing has warned of countermeasures if it becomes law.",
+      "headline": "Trump to sign AI chip export bill as China weighs retaliation",
+      "dek": "Congress passed the Export Controls Modernization Act unanimously, and Trump says he will sign it despite stated reservations.",
       "pole_a_tag": "INNOVATION",
       "pole_b_tag": "OVERSIGHT",
       "center_label": "INNOVATION vs OVERSIGHT",
       "pole_a_label": "Innovation view",
       "pole_b_label": "Oversight view",
       "pole_a_bullets": [
-        "Tighter controls cut US chipmakers off from a large overseas market and reduce revenue that funds research.",
-        "Retaliation could disrupt global semiconductor supply chains and hurt AI cooperation.",
-        "Rules on allied chipmaking equipment could strain partners such as ASML and invite trade-war escalation.",
-        "Tracking mandates and added congressional review could slow licensing and weaken US competitiveness."
+        "Statutory tiers lock in limits that agencies cannot easily relax as technology and markets change.",
+        "Trump has said the bill could harm the U.S. chip industry and that only Blackwell-class and future elite chips need shielding.",
+        "Allied governments object. Netherlands PM Rob Jetten called it a 'bad, bad bill', and Japan's trade minister raised concerns about national control over export decisions.",
+        "Retaliation risk is real. Reported Chinese rare earth curbs could disrupt chip supply chains that U.S. and allied firms rely on."
       ],
       "pole_b_bullets": [
-        "Reports that Chinese firms obtained Nvidia chips despite existing limits show current rules are not working.",
-        "Advanced AI chips are a national-security asset, and verification requirements make smuggling harder.",
-        "Congress should have a say over exports to rivals instead of leaving them to executive deals.",
-        "Unanimous votes show cross-party agreement, and China's threats show how much the access matters."
+        "Blackwell-class chips are barred from licensing to China-based firms, which supporters see as a national security safeguard.",
+        "Tracking requirements aim to stop smuggling, a concern that grew after the Nvidia investigations.",
+        "Congress is pressing the issue through a unanimous vote. Sen. Elizabeth Warren said it shows Congress can work together so AI technology is not used against the U.S.",
+        "Putting limits in law makes them harder to dilute through later licensing deals."
       ],
-      "pole_a_who": "Positions commonly voiced by chip-industry voices and trade-focused analysts, and echoed in part by Trump's own stated concerns.",
-      "pole_b_who": "Positions commonly voiced by China hawks in Congress, national-security analysts and supporters of the bill.",
+      "pole_a_who": "Positions voiced by Trump, chip-industry analysts, and allied governments such as the Netherlands and Japan.",
+      "pole_b_who": "Positions voiced by bipartisan congressional backers, including Sen. Elizabeth Warren, and national security advocates.",
       "evidence_left": [
-        "Trump told NBC on Dec. 24 that the bill 'can cause lots of problems' but that he would sign it (reported by Reuters and AFP).",
-        "China's government threatened 'resolute countermeasures' if the bill is signed, per UPI and Al Jazeera."
+        "The Senate passed the bill by unanimous consent on Dec. 20 and the House passed it 331-0 on Dec. 21, per 24/7 Wall St. Trump received it Dec. 21 and has until Jan. 1 to act, per Reuters.",
+        "Trump told NBC News on Dec. 24 he will sign it. He said it 'can cause lots of problems'. On Dec. 22 he had said only 'We'll see'."
       ],
       "evidence_right": [
-        "Congress passed the bill unanimously the week of Dec. 21. One tracker, BeevR, reports a 331-0 House vote.",
-        "Reuters reports the bill gives Congress more power over advanced chip exports, requires chip tracking and tightens limits on chipmaking-equipment exports to China by US allies. As of the Dec. 25 reports, no signing had been confirmed."
+        "The bill bars licenses for 'restricted' chips, which include Nvidia Blackwell, to firms in China. 'Covered' chips such as the H200 can be licensed with 15 days' notice to Congress (ABC News).",
+        "Reuters reported Dec. 23, citing two unnamed sources, that China is weighing broader rare earth export curbs. Reuters could not determine whether Beijing has decided to act. China's Commerce Ministry has threatened unspecified countermeasures."
       ],
       "sources": [
         {
-          "name": "Reuters via Yahoo News",
-          "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html"
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
         },
         {
-          "name": "UPI",
-          "url": "https://www.upi.com/Top_News/World-News/2026/12/25/threatens-retaliation-Trump-signs-chip-export-bill/4261798231243"
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
         },
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+          "name": "Reuters via US News",
+          "url": "https://www.usnews.com/news/top-news/articles/2026-12-25/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips"
         },
         {
-          "name": "Fox Business",
-          "url": "https://www.foxbusiness.com/politics/trump-ai-chip-export-bill-china-retaliation"
+          "name": "Reuters via HuffPost",
+          "url": "https://www.huffpost.com/entry/china-weighs-rare-earth-export-curbs_n_6b2ba68be4b02ac3e347a48a"
         }
       ],
-      "sources_date": "December 26, 2026",
-      "sources_line": "Sourced from Reuters via Yahoo News, UPI, Al Jazeera, Fox Business, December 26, 2026."
+      "sources_date": "December 27, 2026",
+      "sources_line": "Sourced from ABC News, NBC News, Reuters via US News, Reuters via HuffPost, December 27, 2026."
     },
     {
       "category": "politics",
       "category_label": "POLITICS",
-      "kicker": "IMMIGRATION",
-      "headline": "Judge Orders ICE to Restore Detainees With Deportation Orders to Online Locator",
-      "dek": "A federal judge in Boston paused a September policy that removed people with final removal orders from the public database.",
+      "kicker": "CUBA",
+      "headline": "Lawmakers split over possible Trump military action against Cuba",
+      "dek": "Trump says a decision is coming within weeks, while members of both parties demand congressional approval.",
       "pole_a_tag": "CONSERVATIVE",
       "pole_b_tag": "LIBERAL",
       "center_label": "BOTH SIDES",
       "pole_a_label": "Conservative view",
       "pole_b_label": "Liberal view",
       "pole_a_bullets": [
-        "How the locator is run is an internal operational choice that belongs to the executive branch, not a court.",
-        "People with final removal orders have already lost their cases, so listing them publicly serves little legal purpose.",
-        "Limiting public location data can protect enforcement operations and staff.",
-        "A single district judge pausing agency policy nationwide is judicial overreach."
+        "The president may order limited military action under Article II authority after consulting Congress, as one former CIA official argued, citing a Justice Department opinion backing the Maduro operation.",
+        "Trump says Washington will not accept Cuba holding weapons that threaten the U.S.",
+        "Rep. Carlos Gimenez (R-Fla.) argues critics are downplaying the atrocities of Cuba's communist government.",
+        "Pressure on Havana is framed as a security matter in the hemisphere, with Rubio-led talks continuing alongside."
       ],
       "pole_b_bullets": [
-        "For 16 years the locator let families and lawyers find detainees, and removing names without notice broke that practice.",
-        "Without location data, attorneys cannot reach clients who may still have avenues to contest removal or seek relief.",
-        "The judge found the agency gave no explanation for the change, which is a basic requirement of administrative law.",
-        "Hiding where people are held risks prolonged detention and lost legal options, and the public has an interest in transparency."
+        "Only Congress can declare war, and Cuba has not been shown to pose an imminent threat. Sen. Jack Reed says the president must seek authorization.",
+        "Democrats such as Rep. Jim Himes stress that Congress has authorized no action against Cuba.",
+        "Some Republicans agree. Sen. Bill Cassidy says a preemptive attack should be approved by Congress absent an imminent threat, and Sen. Jerry Moran has questioned the case for urgency.",
+        "Earlier U.S. actions in Venezuela and Iran without congressional approval show why a vote is needed first, in this view."
       ],
-      "pole_a_who": "Positions commonly voiced by DHS attorneys, Trump administration officials and supporters of stricter immigration enforcement.",
-      "pole_b_who": "Positions commonly voiced by the plaintiff legal-services groups, immigrant-rights advocates and civil-liberties groups.",
+      "pole_a_who": "Positions commonly voiced by Trump administration allies and hawkish Republicans such as Rep. Carlos Gimenez.",
+      "pole_b_who": "Positions commonly voiced by congressional Democrats such as Sen. Jack Reed and Rep. Jim Himes, plus some Republicans.",
       "evidence_left": [
-        "US District Judge Allison Burroughs issued a 16-page order on Dec. 24 pausing the policy while the lawsuit proceeds (Boston Globe, Yahoo News).",
-        "DHS attorneys argued in court filings that a federal judge should not interfere with the executive branch's administration of the system (Yahoo News)."
+        "Trump told NBC News on Dec. 24 the administration would decide in the 'next couple of weeks' whether military action is needed. No military action has been reported.",
+        "Trump said he does not know whether a strike would remove Cuba's leadership, per reports of the NBC interview."
       ],
       "evidence_right": [
-        "The Globe reports ICE described the change as an internal, discretionary operational decision. Plaintiffs estimate about 21,700 detainees were affected, a figure from the complaint.",
-        "The order does not release anyone, overturn deportation orders or stop deportations (KOMO/CBS12), and it set no date for restoring the listings (Lawyer Herald)."
+        "Al Jazeera and NewsNation report a bipartisan group of lawmakers warning against action without congressional authorization.",
+        "Democrats take control of Congress on Jan. 3, 2027, according to Political.org. The Hill, as cited by NewsNation, reports experts saying Trump could act before then."
       ],
       "sources": [
         {
-          "name": "The Boston Globe",
-          "url": "https://www.bostonglobe.com/2026/12/24/metro/ice-detainees-locations-dhs-immigration/"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba"
         },
         {
-          "name": "Yahoo News",
-          "url": "https://www.yahoo.com/news/us/articles/judge-orders-ice-restore-disappeared-220503201.html"
+          "name": "NewsNation",
+          "url": "https://www.newsnationnow.com/politics/lawmakers-oppose-trump-military-action-on-cuba/"
         },
         {
-          "name": "KOMO News / CBS12",
-          "url": "https://komonews.com/news/nation-world/christmas-eve-federal-judge-ice-detainee-locator-ruling-deportation-orders-palm-beach-county-south-florida-immigration-custody-allison-burroughs-december-25-2026"
+          "name": "Breitbart",
+          "url": "https://www.breitbart.com/politics/2026/12/26/ttrump-says-he-will-decide-on-cuba-strike-in-next-couple-of-weeks/"
         },
         {
-          "name": "Lawyer Herald",
-          "url": "https://www.lawyerherald.com/articles/64260/20261225/ice-erased-thousands-its-detainee-tracker-judge-says-it-never-said-why.htm"
+          "name": "Political.org",
+          "url": "https://political.org/2026/12/26/lawmakers-press-trump-on-cuba-as-sunday-shows-take-up-military-threats-and-congresss-leadership-change/"
         }
       ],
-      "sources_date": "December 26, 2026",
-      "sources_line": "Sourced from The Boston Globe, Yahoo News, KOMO News / CBS12, Lawyer Herald, December 26, 2026."
+      "sources_date": "December 27, 2026",
+      "sources_line": "Sourced from Al Jazeera, NewsNation, Breitbart, Political.org, December 27, 2026."
     },
     {
       "category": "economy",
       "category_label": "ECONOMY",
       "kicker": "FED & INFLATION",
-      "headline": "Markets Price Another Fed Hike in January as Inflation Stays Above 3%",
-      "dek": "After a unanimous December hike, investors weigh a strong-growth Fed statement against a November payroll drop; minutes are due Dec. 30.",
+      "headline": "Strong growth and sticky inflation push January Fed hike odds above 80%",
+      "dek": "November PCE data and confirmed 4.3% Q3 GDP leave investors split on whether the economy is resilient or overheating.",
       "pole_a_tag": "BULL",
       "pole_b_tag": "BEAR",
       "center_label": "BULL vs BEAR",
       "pole_a_label": "Bull view",
       "pole_b_label": "Bear view",
       "pole_a_bullets": [
-        "The Fed itself describes activity as expanding at a strong pace, with strong productivity and robust capital investment.",
-        "Stocks have absorbed the tightening: the S&P 500 is up about 7% on the year and rose again on Dec. 24.",
-        "Fuel prices are easing, and some banks, such as Goldman Sachs and Citi, see the hiking cycle ending soon.",
-        "AI infrastructure spending and high-income household spending are supporting growth."
+        "Growth is robust. Q3 GDP was confirmed at 4.3% annualized, up from 2.2% in Q2.",
+        "Monthly inflation is cooling. Headline PCE rose just 0.1% in November as gasoline prices fell.",
+        "Stocks are shrugging off tightening. The Dow topped 50,000 and the S&P 500 ETF gained 3.27% in Christmas week.",
+        "Fed projections show PCE inflation falling to 2.4% in 2027, and the U.S.-China trade truce was extended."
       ],
       "pole_b_bullets": [
-        "Payrolls fell by 6,000 in November, and wage growth has lagged inflation all year.",
-        "Every inflation measure is above 3%, and Fed projections do not return PCE inflation to 2% until 2029.",
-        "The Fed signaled at least two more hikes in 2027, and Morgan Stanley sees three straight hikes through April, which raises borrowing costs.",
-        "Stocks fell to their lows of the day after the December decision, and one bank, Goldman Sachs, has raised its US recession-risk estimate."
+        "Core PCE at 3.4% year over year is the highest since 2023, and inflation has been above the 2% goal for nearly six years.",
+        "RSM's Joseph Brusuelas argues persistent inflation demands further hikes, with at least January and March expected.",
+        "Hikes raise borrowing costs. The 10-year Treasury yield was near 4.98% on Dec. 21.",
+        "Weak spots show beneath the headline. Durable goods softened and GDP sales growth of 2.4% missed the 2.6% forecast."
       ],
-      "pole_a_who": "Positions commonly voiced by equity strategists and analysts who stress growth and productivity.",
-      "pole_b_who": "Positions commonly voiced by economists and strategists focused on weak jobs, sticky inflation and tightening.",
+      "pole_a_who": "Positions commonly voiced by equity strategists and market commentators focused on growth and earnings.",
+      "pole_b_who": "Positions commonly voiced by economists such as RSM's Joseph Brusuelas and rates-focused analysts.",
       "evidence_left": [
-        "The FOMC voted 12-0 on Dec. 9 to raise the federal funds target range to 4.00%-4.25%. Its statement said economic activity is expanding at a strong pace (Federal Reserve).",
-        "The S&P 500 closed at 7,430.93 on Dec. 24, up 0.71%, and the Dow closed at 50,539.15, up 0.86% (Yahoo Finance, Fox Business)."
+        "BEA data released Dec. 23 showed headline PCE up 0.1% for the month and 3.8% year over year. Core PCE rose 0.2% for the month and 3.4% year over year.",
+        "Yahoo Finance called the 3.8% a three-year high. Admiral Markets and Tickerspark say headline inflation eased from 3.9% in October. The sources differ on that characterization."
       ],
       "evidence_right": [
-        "November payrolls fell by 6,000. 24/7 Wall St. cites a consensus forecast of +86,000, and Premarket Daily cites +82,000.",
-        "Futures priced about an 85% chance of a January hike on Dec. 24 (Kalkine, citing CME FedWatch) and about 80% on Dec. 23 (Forbes). Forbes puts November CPI at 3.7% and PCE at 3.8%, while 24/7 Wall St. attributes the 3.8% PCE figure to October."
+        "The Fed raised its target range by a quarter point to 4.00%-4.25% on Dec. 9 and has hiked twice in 2026. CME FedWatch priced about an 82.7%-85% chance of a hike at the Jan. 26-27 meeting.",
+        "The Dow closed at 50,539.15 on Thursday, Dec. 24, according to TipRanks. U.S. stock markets are closed Friday, Jan. 1."
       ],
       "sources": [
         {
-          "name": "Federal Reserve Board",
-          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/economy/policy/article/pce-inflation-prices-rose-38-last-month-cementing-january-rate-hike-odds-135002930.html"
         },
         {
-          "name": "Associated Press via SFGate",
-          "url": "https://www.sfgate.com/business/article/federal-reserve-minutes-dominate-a-22597841.php"
+          "name": "Reuters via PiQ Markets",
+          "url": "https://piqmarkets.com/story/traders-add-to-fed-hike-bets-as-core-pce-stays-sticky"
         },
         {
-          "name": "Forbes",
-          "url": "https://forbes.com/sites/simonmoore/2026/12/23/markets-expect-fed-to-hike-again-on-jan-28"
+          "name": "TipRanks",
+          "url": "https://www.tipranks.com/news/the-week-that-was-the-week-ahead-macro-and-markets-december-27"
         },
         {
-          "name": "Schwab",
-          "url": "https://www.schwab.com/learn/story/fomc-meeting"
+          "name": "Tickerspark",
+          "url": "https://tickerspark.ai/market/pce-inflation-keeps-fed-on-guard-as-growth-stays-strong-1798302977806"
         }
       ],
-      "sources_date": "December 26, 2026",
-      "sources_line": "Sourced from Federal Reserve Board, Associated Press via SFGate, Forbes, Schwab, December 26, 2026."
+      "sources_date": "December 27, 2026",
+      "sources_line": "Sourced from Yahoo Finance, Reuters via PiQ Markets, TipRanks, Tickerspark, December 27, 2026."
     }
   ]
 }
