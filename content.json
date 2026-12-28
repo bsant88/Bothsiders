@@ -1,167 +1,321 @@
 {
-  "date": "December 27, 2026",
+  "date": "December 28, 2026",
   "stories": [
-    {
-      "category": "tech",
-      "category_label": "TECH",
-      "kicker": "AI CHIPS",
-      "headline": "Trump to sign AI chip export bill as China weighs retaliation",
-      "dek": "Congress passed the Export Controls Modernization Act unanimously, and Trump says he will sign it despite stated reservations.",
-      "pole_a_tag": "INNOVATION",
-      "pole_b_tag": "OVERSIGHT",
-      "center_label": "INNOVATION vs OVERSIGHT",
-      "pole_a_label": "Innovation view",
-      "pole_b_label": "Oversight view",
-      "pole_a_bullets": [
-        "Statutory tiers lock in limits that agencies cannot easily relax as technology and markets change.",
-        "Trump has said the bill could harm the U.S. chip industry and that only Blackwell-class and future elite chips need shielding.",
-        "Allied governments object. Netherlands PM Rob Jetten called it a 'bad, bad bill', and Japan's trade minister raised concerns about national control over export decisions.",
-        "Retaliation risk is real. Reported Chinese rare earth curbs could disrupt chip supply chains that U.S. and allied firms rely on."
-      ],
-      "pole_b_bullets": [
-        "Blackwell-class chips are barred from licensing to China-based firms, which supporters see as a national security safeguard.",
-        "Tracking requirements aim to stop smuggling, a concern that grew after the Nvidia investigations.",
-        "Congress is pressing the issue through a unanimous vote. Sen. Elizabeth Warren said it shows Congress can work together so AI technology is not used against the U.S.",
-        "Putting limits in law makes them harder to dilute through later licensing deals."
-      ],
-      "pole_a_who": "Positions voiced by Trump, chip-industry analysts, and allied governments such as the Netherlands and Japan.",
-      "pole_b_who": "Positions voiced by bipartisan congressional backers, including Sen. Elizabeth Warren, and national security advocates.",
-      "evidence_left": [
-        "The Senate passed the bill by unanimous consent on Dec. 20 and the House passed it 331-0 on Dec. 21, per 24/7 Wall St. Trump received it Dec. 21 and has until Jan. 1 to act, per Reuters.",
-        "Trump told NBC News on Dec. 24 he will sign it. He said it 'can cause lots of problems'. On Dec. 22 he had said only 'We'll see'."
-      ],
-      "evidence_right": [
-        "The bill bars licenses for 'restricted' chips, which include Nvidia Blackwell, to firms in China. 'Covered' chips such as the H200 can be licensed with 15 days' notice to Congress (ABC News).",
-        "Reuters reported Dec. 23, citing two unnamed sources, that China is weighing broader rare earth export curbs. Reuters could not determine whether Beijing has decided to act. China's Commerce Ministry has threatened unspecified countermeasures."
-      ],
-      "sources": [
-        {
-          "name": "ABC News",
-          "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009"
-        },
-        {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312"
-        },
-        {
-          "name": "Reuters via US News",
-          "url": "https://www.usnews.com/news/top-news/articles/2026-12-25/what-has-trump-said-on-bill-passed-by-congress-to-restrict-chinas-access-to-ai-chips"
-        },
-        {
-          "name": "Reuters via HuffPost",
-          "url": "https://www.huffpost.com/entry/china-weighs-rare-earth-export-curbs_n_6b2ba68be4b02ac3e347a48a"
-        }
-      ],
-      "sources_date": "December 27, 2026",
-      "sources_line": "Sourced from ABC News, NBC News, Reuters via US News, Reuters via HuffPost, December 27, 2026."
-    },
     {
       "category": "politics",
       "category_label": "POLITICS",
       "kicker": "CUBA",
-      "headline": "Lawmakers split over possible Trump military action against Cuba",
-      "dek": "Trump says a decision is coming within weeks, while members of both parties demand congressional approval.",
+      "headline": "US Strikes Havana Military Sites, Trump Says",
+      "dek": "Trump announced a 'precision strike' on Cuba's drone and missile program, and lawmakers and foreign governments reacted along familiar lines.",
       "pole_a_tag": "CONSERVATIVE",
       "pole_b_tag": "LIBERAL",
       "center_label": "BOTH SIDES",
       "pole_a_label": "Conservative view",
       "pole_b_label": "Liberal view",
       "pole_a_bullets": [
-        "The president may order limited military action under Article II authority after consulting Congress, as one former CIA official argued, citing a Justice Department opinion backing the Maduro operation.",
-        "Trump says Washington will not accept Cuba holding weapons that threaten the U.S.",
-        "Rep. Carlos Gimenez (R-Fla.) argues critics are downplaying the atrocities of Cuba's communist government.",
-        "Pressure on Havana is framed as a security matter in the hemisphere, with Rubio-led talks continuing alongside."
+        "A drone and missile program 90 miles from Florida is a direct US security threat, and the strike removed it.",
+        "Rubio called the program a threat to US national security, and the administration says it was destroyed.",
+        "Hegseth's warning of 'overwhelming force' is meant to deter any Cuban retaliation.",
+        "US officials reportedly warned Cuban leaders before the strike, which supporters cite as proportionate."
       ],
       "pole_b_bullets": [
-        "Only Congress can declare war, and Cuba has not been shown to pose an imminent threat. Sen. Jack Reed says the president must seek authorization.",
-        "Democrats such as Rep. Jim Himes stress that Congress has authorized no action against Cuba.",
-        "Some Republicans agree. Sen. Bill Cassidy says a preemptive attack should be approved by Congress absent an imminent threat, and Sen. Jerry Moran has questioned the case for urgency.",
-        "Earlier U.S. actions in Venezuela and Iran without congressional approval show why a vote is needed first, in this view."
+        "The strike came without congressional authorization despite bipartisan warnings, so it is unconstitutional.",
+        "The administration has shown no public evidence for its claim that attack drones were being built at the site.",
+        "Military action on Cuba risks escalation and civilian suffering, and the public has little appetite for a prolonged campaign.",
+        "China and Russia condemned the strike, and a UK Labour MP called it illegal. Critics say that isolates the US."
       ],
-      "pole_a_who": "Positions commonly voiced by Trump administration allies and hawkish Republicans such as Rep. Carlos Gimenez.",
-      "pole_b_who": "Positions commonly voiced by congressional Democrats such as Sen. Jack Reed and Rep. Jim Himes, plus some Republicans.",
+      "pole_a_who": "Positions commonly voiced by the Trump administration, Cuban-American Republicans such as Rep. Mario Diaz-Balart, and Sec. of State Marco Rubio.",
+      "pole_b_who": "Positions commonly voiced by congressional Democrats such as Rep. Pramila Jayapal, plus at least one Republican critic.",
       "evidence_left": [
-        "Trump told NBC News on Dec. 24 the administration would decide in the 'next couple of weeks' whether military action is needed. No military action has been reported.",
-        "Trump said he does not know whether a strike would remove Cuba's leadership, per reports of the NBC interview."
+        "Trump said Dec. 28 that US forces struck a military facility and naval shipyard at the port of Havana to eliminate Cuba's offensive drone and missile program (ABC News, Reuters).",
+        "Trump said 32 bombs were dropped (Euronews). CBS News, citing US officials, reported four warehouse units were hit."
       ],
       "evidence_right": [
-        "Al Jazeera and NewsNation report a bipartisan group of lawmakers warning against action without congressional authorization.",
-        "Democrats take control of Congress on Jan. 3, 2027, according to Political.org. The Hill, as cited by NewsNation, reports experts saying Trump could act before then."
+        "Cuban President Miguel Diaz-Canel condemned the attack and said Havana would do everything possible to avoid military escalation (ABC News).",
+        "NBC News reported criticism from Democrats and at least one Republican, and praise from South Florida Republicans. China's government said it strongly condemns the strike (Reuters via Yahoo)."
       ],
       "sources": [
         {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba"
+          "name": "ABC News",
+          "url": "https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514"
         },
         {
-          "name": "NewsNation",
-          "url": "https://www.newsnationnow.com/politics/lawmakers-oppose-trump-military-action-on-cuba/"
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709"
         },
         {
-          "name": "Breitbart",
-          "url": "https://www.breitbart.com/politics/2026/12/26/ttrump-says-he-will-decide-on-cuba-strike-in-next-couple-of-weeks/"
+          "name": "Reuters via Yahoo News",
+          "url": "https://www.yahoo.com/news/politics/article/lawmakers-from-both-parties-warn-trump-against-attacking-cuba-as-us-military-aircraft-mass-in-florida-183824576.html"
         },
         {
-          "name": "Political.org",
-          "url": "https://political.org/2026/12/26/lawmakers-press-trump-on-cuba-as-sunday-shows-take-up-military-threats-and-congresss-leadership-change/"
+          "name": "Euronews",
+          "url": "https://www.euronews.com/video/2026/12/28/latest-news-bulletin-december-28th-2026-midday"
         }
       ],
-      "sources_date": "December 27, 2026",
-      "sources_line": "Sourced from Al Jazeera, NewsNation, Breitbart, Political.org, December 27, 2026."
+      "sources_date": "December 28, 2026",
+      "sources_line": "Sourced from ABC News, NBC News, Reuters via Yahoo News, Euronews, December 28, 2026."
+    },
+    {
+      "category": "tech",
+      "category_label": "TECH",
+      "kicker": "CHIP EXPORTS",
+      "headline": "Trump Will Let Chip Export Controls Become Law Unsigned",
+      "dek": "After saying on Dec. 24 he would sign, Trump now calls the bipartisan bill 'not necessary,' and it takes effect Jan. 1.",
+      "pole_a_tag": "INNOVATION",
+      "pole_b_tag": "OVERSIGHT",
+      "center_label": "INNOVATION vs OVERSIGHT",
+      "pole_a_label": "Innovation view",
+      "pole_b_label": "Oversight view",
+      "pole_a_bullets": [
+        "Existing law already gives the executive branch the powers it needs, so the new statute adds rigidity without adding security.",
+        "Tighter limits on chips and chipmaking tools can cost US firms China revenue that funds their research.",
+        "Beijing has threatened retaliation, and reports say it is weighing rare-earth export limits, which supply chains depend on.",
+        "Investors read the bill as a major policy bottleneck for chipmakers, though some analysts say the selloff is overdone."
+      ],
+      "pole_b_bullets": [
+        "Congress passed the package with no opposition, which shows a rare consensus that chip diversion to China must stop.",
+        "Requiring restricted chips to carry anti-diversion mechanisms addresses smuggling that prosecutors are now pursuing in court.",
+        "Congressional oversight of export policy keeps a decision this large from resting on one administration's discretion.",
+        "Higher penalties and agency coordination make export rules enforceable rather than advisory."
+      ],
+      "pole_a_who": "Positions commonly voiced by Trump, chip-industry analysts and market commentators wary of China retaliation.",
+      "pole_b_who": "Positions commonly voiced by bipartisan sponsors in Congress and China-focused national-security hawks.",
+      "evidence_left": [
+        "Trump posted Dec. 27 that he would not sign the Export Controls Modernization Act of 2026 because it is 'not necessary' and damages the relationship with China (CBS News, ABC News).",
+        "The AP reported the law takes effect Jan. 1. Reuters reported Nvidia down about 2.7% and Micron down 3.4% in premarket trading Dec. 28."
+      ],
+      "evidence_right": [
+        "The Hill reported the package has three chip bills: more congressional oversight of export policy, limits on high-end chipmaking tool sales, and anti-diversion mechanisms for restricted chips.",
+        "ABC News reported Congress passed it unanimously, and the AP said Beijing had warned of retaliation. Reuters reported China was weighing rare-earth export limits in response."
+      ],
+      "sources": [
+        {
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-chip-export-bill-will-not-sign-allow-to-move-forward/"
+        },
+        {
+          "name": "ABC News",
+          "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+        },
+        {
+          "name": "PBS NewsHour (AP)",
+          "url": "https://www.pbs.org/newshour/politics/trump-says-he-wont-sign-ai-chips-export-control-bill-but-it-can-become-law-without-him"
+        },
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/homenews/administration/6303235-trump-refuses-sign-export-controll-bill/"
+        }
+      ],
+      "sources_date": "December 28, 2026",
+      "sources_line": "Sourced from CBS News, ABC News, PBS NewsHour (AP), The Hill, December 28, 2026."
     },
     {
       "category": "economy",
       "category_label": "ECONOMY",
-      "kicker": "FED & INFLATION",
-      "headline": "Strong growth and sticky inflation push January Fed hike odds above 80%",
-      "dek": "November PCE data and confirmed 4.3% Q3 GDP leave investors split on whether the economy is resilient or overheating.",
+      "kicker": "MARKETS",
+      "headline": "Stock Futures Slide as 2026 Ends With 5% Yields",
+      "dek": "Cuba and chip curbs hit futures in the last trading week, and investors are split on whether earnings can outrun rates.",
       "pole_a_tag": "BULL",
       "pole_b_tag": "BEAR",
       "center_label": "BULL vs BEAR",
       "pole_a_label": "Bull view",
       "pole_b_label": "Bear view",
       "pole_a_bullets": [
-        "Growth is robust. Q3 GDP was confirmed at 4.3% annualized, up from 2.2% in Q2.",
-        "Monthly inflation is cooling. Headline PCE rose just 0.1% in November as gasoline prices fell.",
-        "Stocks are shrugging off tightening. The Dow topped 50,000 and the S&P 500 ETF gained 3.27% in Christmas week.",
-        "Fed projections show PCE inflation falling to 2.4% in 2027, and the U.S.-China trade truce was extended."
+        "Analysts project 16.4% earnings growth for 2027, enough to support gains even with high yields.",
+        "Cuba plays little part in global trade, so Reuters saw little market reaction beyond a stronger dollar.",
+        "Jobless claims stayed low through 2026, and AI investment and high-income spending supported growth.",
+        "Some analysts call the chip-stock drop overdone, so dips are buying opportunities."
       ],
       "pole_b_bullets": [
-        "Core PCE at 3.4% year over year is the highest since 2023, and inflation has been above the 2% goal for nearly six years.",
-        "RSM's Joseph Brusuelas argues persistent inflation demands further hikes, with at least January and March expected.",
-        "Hikes raise borrowing costs. The 10-year Treasury yield was near 4.98% on Dec. 21.",
-        "Weak spots show beneath the headline. Durable goods softened and GDP sales growth of 2.4% missed the 2.6% forecast."
+        "A 10-year yield near 5% gives investors a risk-free alternative that competes with stocks.",
+        "Valuations near 25 times trailing earnings leave little room for error.",
+        "Inflation above 3% and two Fed hikes in 2026 point to rates staying high into 2027.",
+        "November's 6,000 job loss, geopolitical risk and chip-export curbs all hit the AI trade that has driven gains."
       ],
-      "pole_a_who": "Positions commonly voiced by equity strategists and market commentators focused on growth and earnings.",
-      "pole_b_who": "Positions commonly voiced by economists such as RSM's Joseph Brusuelas and rates-focused analysts.",
+      "pole_a_who": "Positions commonly voiced by Wall Street strategists and analysts with 2027 equity targets.",
+      "pole_b_who": "Positions commonly voiced by rate-sensitive market commentators and strategists focused on valuations and the Fed.",
       "evidence_left": [
-        "BEA data released Dec. 23 showed headline PCE up 0.1% for the month and 3.8% year over year. Core PCE rose 0.2% for the month and 3.4% year over year.",
-        "Yahoo Finance called the 3.8% a three-year high. Admiral Markets and Tickerspark say headline inflation eased from 3.9% in October. The sources differ on that characterization."
+        "The S&P 500 closed Dec. 24 at 7,430.93 (+0.71%), the Nasdaq at 25,187.15 and the Dow at 50,539.15 (CNBC).",
+        "On Dec. 28, Dow futures were down 190 points (0.4%), S&P futures 0.5% and Nasdaq-100 futures nearly 1%. Gold futures were near $3,611 and bitcoin was down 3.4% (CNBC)."
       ],
       "evidence_right": [
-        "The Fed raised its target range by a quarter point to 4.00%-4.25% on Dec. 9 and has hiked twice in 2026. CME FedWatch priced about an 82.7%-85% chance of a hike at the Jan. 26-27 meeting.",
-        "The Dow closed at 50,539.15 on Thursday, Dec. 24, according to TipRanks. U.S. stock markets are closed Friday, Jan. 1."
+        "The FOMC raised its target range 0.25 point to 4.00%-4.25% on Dec. 9, its second 2026 hike, and November payrolls fell by 6,000 (US Bank). InflationTheGuide reported a hold at 4.25%-4.50%, which conflicts with the other reports.",
+        "The Fed projects 3.7% headline PCE inflation for 2026 and 2.4% for 2027 (US Bank). NewsMinimalist reported the 10-year yield at or above 5% entering 2027, the first such start since 2002."
       ],
       "sources": [
         {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/economy/policy/article/pce-inflation-prices-rose-38-last-month-cementing-january-rate-hike-odds-135002930.html"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html"
         },
         {
-          "name": "Reuters via PiQ Markets",
-          "url": "https://piqmarkets.com/story/traders-add-to-fed-hike-bets-as-core-pce-stays-sticky"
+          "name": "US Bank",
+          "url": "https://www.usbank.com/investing/financial-perspectives/market-news/federal-reserve-tapering-asset-purchases.html"
         },
         {
-          "name": "TipRanks",
-          "url": "https://www.tipranks.com/news/the-week-that-was-the-week-ahead-macro-and-markets-december-27"
+          "name": "NewsMinimalist",
+          "url": "https://www.newsminimalist.com/articles/stocks-face-a-rare-test-in-2027-as-treasury-yields-start-above-5percent-3d5bade9"
         },
         {
-          "name": "Tickerspark",
-          "url": "https://tickerspark.ai/market/pce-inflation-keeps-fed-on-guard-as-growth-stays-strong-1798302977806"
+          "name": "InflationTheGuide",
+          "url": "https://inflationtheguide.com/news/fed-december-2026-decision-inflation/"
         }
       ],
-      "sources_date": "December 27, 2026",
-      "sources_line": "Sourced from Yahoo Finance, Reuters via PiQ Markets, TipRanks, Tickerspark, December 27, 2026."
+      "sources_date": "December 28, 2026",
+      "sources_line": "Sourced from CNBC, US Bank, NewsMinimalist, InflationTheGuide, December 28, 2026."
+    },
+    {
+      "category": "politics",
+      "category_label": "POLITICS",
+      "kicker": "NEW CONGRESS",
+      "headline": "Democrats Prepare to Take Congress Amid Probes-vs-Policy Debate",
+      "dek": "With Democrats set to take power Jan. 3, the party weighs aggressive Trump investigations against an affordability agenda.",
+      "pole_a_tag": "CONSERVATIVE",
+      "pole_b_tag": "LIBERAL",
+      "center_label": "BOTH SIDES",
+      "pole_a_label": "Conservative view",
+      "pole_b_label": "Liberal view",
+      "pole_a_bullets": [
+        "Sweeping investigations look like political retribution, and the impeachment option Jeffries has not ruled out shows it.",
+        "Records-preservation letters to private lawyers and lobbyists risk chilling people who work with the administration.",
+        "With Trump holding the veto, Democratic bills are mostly messaging, and the investigations will crowd out real governing.",
+        "Democrats are themselves split over probes versus legislation, which suggests no mandate for a single agenda."
+      ],
+      "pole_b_bullets": [
+        "Voters ousted Republicans over corruption concerns, and oversight is a core constitutional duty of Congress.",
+        "The Epstein veto override, backed by nearly all Republicans, showed bipartisan support for forcing disclosure.",
+        "Investigations of Trump family business, DOJ politicization and pardons are legitimate accountability.",
+        "Democrats can pursue health care, affordability and a congressional stock-trading ban alongside oversight, as Schumer says."
+      ],
+      "pole_a_who": "Positions commonly voiced by Republican lawmakers and Trump allies critical of the Democratic agenda.",
+      "pole_b_who": "Positions commonly voiced by Democratic leaders including Jeffries, Schumer and Raskin.",
+      "evidence_left": [
+        "Democrats take control of Congress on Jan. 3, with Hakeem Jeffries expected to be elected speaker (The Hill). WCJB reported margins of 56-44 in the Senate and 260-175 in the House; other results did not confirm the figures.",
+        "AP reported Jeffries has not ruled out impeaching Trump a third time. NPR reported a debate among Democrats over whether to prioritize investigations or legislation."
+      ],
+      "evidence_right": [
+        "The Hill reported Democrats' first-month agenda includes new health care legislation, affordability measures and a ban on stock trading by members of Congress, plus probes of alleged corruption.",
+        "NBC News reported incoming House Judiciary chair Jamie Raskin sent letters to Trump-aligned lobbyists and lawyers asking them to preserve records. The NDAA was punted to the new Congress."
+      ],
+      "sources": [
+        {
+          "name": "The Hill",
+          "url": "https://thehill.com/homenews/6301958-democrats-plan-trump-investigations/"
+        },
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house"
+        },
+        {
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/politics/congress"
+        },
+        {
+          "name": "AP via WBTV",
+          "url": "https://www.wbtv.com/2026/11/05/after-taking-control-congress-democrats-vow-major-probes-into-trumps-tentacles-corruption/"
+        }
+      ],
+      "sources_date": "December 28, 2026",
+      "sources_line": "Sourced from The Hill, NPR, NBC News, AP via WBTV, December 28, 2026."
+    },
+    {
+      "category": "sports",
+      "category_label": "SPORTS",
+      "kicker": "NFL",
+      "headline": "Steelers Turn to Rookie Drew Allar After Four-Interception Debut",
+      "dek": "Pittsburgh will start its fourth quarterback of the season in Week 17 after a 16-6 loss to the Panthers.",
+      "pole_a_tag": "TAKE",
+      "pole_b_tag": "COUNTER-TAKE",
+      "center_label": "TAKE vs COUNTER-TAKE",
+      "pole_a_label": "Take",
+      "pole_b_label": "Counter-take",
+      "pole_a_bullets": [
+        "Allar is the right call because Will Howard's debut produced four interceptions on 10-of-26 passing.",
+        "Allar was efficient in relief, going 6 of 7 for 62 yards and a rushing touchdown.",
+        "McCarthy said the two rookies were neck and neck, so the move fits the plan rather than a panic.",
+        "With the season slipping, a rookie's reps are worth more than another week of failed stopgaps."
+      ],
+      "pole_b_bullets": [
+        "Seven attempts across two late series is too small a sample, in a game already decided.",
+        "A fourth starter in one season reflects deeper instability after Rodgers was benched and released at Thanksgiving.",
+        "Rudolph's hamstring injury and the rookie shuffle leave the team without a settled QB while it still chases a playoff spot.",
+        "A rookie's first start with the Steelers' first win since Week 13 at stake may be too much to ask."
+      ],
+      "pole_a_who": "Positions commonly voiced by NFL analysts who favor a youth-development approach.",
+      "pole_b_who": "Positions commonly voiced by skeptical analysts and fans focused on the team's quarterback turnover.",
+      "evidence_left": [
+        "Howard became the first Steelers QB with four interceptions in a game since Devlin Hodges in 2019 (ESPN). Pittsburgh lost 16-6 to the Panthers.",
+        "Allar went 6 of 7 for 62 yards with an interception and a rushing touchdown in two fourth-quarter series (ESPN)."
+      ],
+      "evidence_right": [
+        "Mike McCarthy said Allar will start Week 17 against the Titans (NFL.com, ESPN). The game is Jan. 3 at 1 p.m. ET on CBS (NFL.com schedule).",
+        "NFL.com reported Rudolph was injured in a Week 15 tie with the Ravens. It also reported Aaron Rodgers was benched and released the week of Thanksgiving."
+      ],
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17"
+        },
+        {
+          "name": "NFL.com",
+          "url": "https://www.nfl.com/news/steelers-to-start-qb-drew-allar-in-week-17-vs-titans"
+        }
+      ],
+      "sources_date": "December 28, 2026",
+      "sources_line": "Sourced from ESPN, NFL.com, December 28, 2026."
+    },
+    {
+      "category": "business",
+      "category_label": "BUSINESS",
+      "kicker": "NVIDIA",
+      "headline": "Singapore Charges Nvidia Customer Megaspeed as Chip Scrutiny Grows",
+      "dek": "The criminal charges add to export-control pressure on Nvidia, whose shares fell in premarket trading.",
+      "pole_a_tag": "GROWTH-FOCUSED",
+      "pole_b_tag": "RISK-FOCUSED",
+      "center_label": "GROWTH vs RISK",
+      "pole_a_label": "Growth-focused view",
+      "pole_b_label": "Risk-focused view",
+      "pole_a_bullets": [
+        "The Singapore case involves a former customer and no finding against Nvidia, and Megaspeed has denied wrongdoing.",
+        "Demand for AI chips remains the engine of tech earnings, so a one-day drop is not a thesis change.",
+        "Some analysts, including Dan Ives, say the market's reaction to the chip bill has been overdone.",
+        "The six-month US-China trade truce, to July 10, 2027, leaves room for commercial stability."
+      ],
+      "pole_b_bullets": [
+        "Seven companies have been charged in Singapore's probe, which shows diversion is a systemic exposure for chip sellers.",
+        "US lawmakers have questioned CEO Jensen Huang, and more Nvidia executives are expected to testify.",
+        "New US export controls take effect Jan. 1 and China is weighing rare-earth retaliation, so supply-chain risk is rising.",
+        "Compliance failures could bring penalties and policy shocks that earnings models do not price in."
+      ],
+      "pole_a_who": "Positions commonly voiced by bullish chip-sector analysts and investors.",
+      "pole_b_who": "Positions commonly voiced by compliance-minded analysts and lawmakers examining export-control enforcement.",
+      "evidence_left": [
+        "Singapore charged Megaspeed on Dec. 28 with two counts of conspiring to transfer 576 servers worth $161.84 million that prosecutors allege were criminal proceeds (CNBC, Reuters).",
+        "Megaspeed has consistently denied wrongdoing (BusinessToday). Euronews reported the Singapore case does not involve violations of US export controls."
+      ],
+      "evidence_right": [
+        "Singapore police said five individuals and seven companies have been charged over the alleged Nvidia-chip transfers (Reuters). A Chinese executive was separately charged in the US this month (StockAnalysis).",
+        "Nvidia was down about 2.9% to $137.71 premarket on Dec. 28 (Benzinga). Reuters reported scrutiny intensified after Huang's admitted affair with a Megaspeed executive suspected of ties to Chinese intelligence."
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html"
+        },
+        {
+          "name": "Reuters via Yahoo Finance",
+          "url": "https://ca.finance.yahoo.com/news/singapore-prosecutors-charge-megaspeed-case-061513987.html"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://www.euronews.com/2026/12/28/singapore-brings-criminal-charges-against-megaspeed-over-alleged-illegal-transfers-of-nvid"
+        },
+        {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/markets/tech/26/12/64445048/why-is-nvidia-stock-falling-monday-2"
+        }
+      ],
+      "sources_date": "December 28, 2026",
+      "sources_line": "Sourced from CNBC, Reuters via Yahoo Finance, Euronews, Benzinga, December 28, 2026."
     }
   ]
 }
