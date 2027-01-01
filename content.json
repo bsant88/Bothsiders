@@ -1,321 +1,325 @@
 {
-  "date": "December 31, 2026",
+  "date": "January 01, 2027",
   "stories": [
     {
       "category": "politics",
       "category_label": "POLITICS",
       "kicker": "CUBA STRIKES",
-      "headline": "Trump Notifies Congress of Cuba Strikes as Democrats Plan War Powers Vote",
-      "dek": "The White House calls the Dec. 28 strikes limited and lawful, while incoming Democratic leaders say no imminent threat was shown.",
+      "headline": "Trump defends Cuba strikes as Democrats prepare war powers votes",
+      "dek": "Democrats take control of Congress on Jan. 3 and plan to challenge the Dec. 28 strikes on Cuba.",
       "pole_a_tag": "CONSERVATIVE",
       "pole_b_tag": "LIBERAL",
       "center_label": "BOTH SIDES",
       "pole_a_label": "Conservative view",
       "pole_b_label": "Liberal view",
       "pole_a_bullets": [
-        "The president has constitutional authority as commander in chief to act against emerging threats, and the strikes fit that role.",
-        "The strikes were narrow, aimed at drone-related facilities, with no ground forces and steps to limit civilian harm.",
-        "Notifying Congress in a formal letter is consistent with the War Powers Resolution and keeps Congress informed.",
-        "Pairing force with Rubio's direct talks with Havana gives the U.S. leverage to extract terms without a wider conflict."
+        "Cuba's drone and missile program was an offensive threat close to Florida, and acting before it matured was prudent.",
+        "The commander in chief may order limited strikes. The strikes were limited, used no ground troops, and were reported to Congress within days.",
+        "Cuba's shortages stem from its government's policies and corruption, not the U.S. embargo, and the strikes hit military targets.",
+        "UN criticism does not decide U.S. security. Cuban-American communities and partners such as Colombia and Argentina welcomed the action."
       ],
       "pole_b_bullets": [
-        "Only Congress can authorize war, and no imminent threat was shown that would justify striking without approval.",
-        "Outside researchers found the Cuban drones appear to pose little threat to the U.S., which undercuts the stated rationale.",
-        "Trump's remark that 'Phase 1 is not the end' signals open-ended escalation, with a war in Iran already unresolved.",
-        "Congress should use its war powers, funding control and power to compel testimony from Rubio and Hegseth under oath."
+        "Congress was not consulted, and the Constitution gives Congress the power to declare war. War powers resolutions are the proper check.",
+        "The administration gave no evidence beforehand, and critics question whether the cited drone threat was real.",
+        "Trump's 'Phase 1 is not the end' remark and Pentagon worries about Cuban miscalculation point to escalation risk.",
+        "The UN chief called the strikes illegal and even close allies were skeptical, which critics say costs U.S. credibility amid the Iran war."
       ],
-      "pole_a_who": "Positions commonly voiced by the Trump White House and Republicans who backed the strikes.",
-      "pole_b_who": "Positions commonly voiced by Democratic leaders such as Hakeem Jeffries and Chuck Schumer, and by some war-powers advocates.",
+      "pole_a_who": "Positions commonly voiced by Trump administration officials, Republican lawmakers such as Reps. Maria Elvira Salazar and Carlos Gimenez, and conservative commentators.",
+      "pole_b_who": "Positions commonly voiced by Democratic leaders such as Sen. Chuck Schumer and Reps. Gregory Meeks and Jim Himes, and legal and anti-war critics.",
       "evidence_left": [
-        "Trump's letter to Sen. Chuck Grassley, sent Dec. 29, says U.S. forces struck on Dec. 28 and that no ground forces took part (NBC News).",
-        "NBC describes the targets as facilities for developing and storing Cuba's unmanned weapons systems. AP describes airstrikes on a naval shipyard in Havana."
+        "U.S. airstrikes hit a naval shipyard in Havana on Dec. 28 (AP). Trump's Dec. 29 letter to Congress said no U.S. ground forces took part (NBC News).",
+        "Trump's letter to Sen. Chuck Grassley called the strikes limited and planned to minimize civilian casualties. Trump separately said 'Phase 1 is not the end' (NBC News)."
       ],
       "evidence_right": [
-        "Jeffries said House Democrats will advance a war powers resolution next week. Democrats take control of both chambers on Jan. 3 (NPR, The Hill).",
-        "NPR reports that most Republicans have been cautious or have backed the administration, while a few have voiced concern. Rep. Brian Fitzpatrick said the War Powers Act was violated (CBS News)."
+        "At a Dec. 29 UN Security Council meeting, Secretary-General Guterres called the strikes a violation of international law. Ambassador Mike Waltz said Trump acted to protect the homeland. Colombia and Argentina welcomed the strikes; Brazil and Mexico condemned them (NPR).",
+        "Democrats take control of Congress Jan. 3 and pledged war powers resolutions. Under the 1973 War Powers Resolution's expedited procedures, the Senate can pass one by simple majority (Lawfare). A CIA assessment reportedly found Cuba's drones cannot reach the U.S.; that appeared only in one news summary (Plain News) and is not independently confirmed."
       ],
       "sources": [
-        {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175"
-        },
         {
           "name": "PBS NewsHour (AP)",
           "url": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress"
         },
         {
           "name": "NPR",
-          "url": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war"
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
         },
         {
-          "name": "The Hill",
-          "url": "https://thehill.com/homenews/6304953-jeffries-advances-war-powers-resolution/"
+          "name": "NBC News",
+          "url": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175"
+        },
+        {
+          "name": "Lawfare",
+          "url": "https://www.lawfaremedia.org/article/the-law-and-limits-of-trump-s-strikes-on-cuba"
         }
       ],
-      "sources_date": "December 31, 2026",
-      "sources_line": "Sourced from NBC News, PBS NewsHour (AP), NPR, The Hill, December 31, 2026."
+      "sources_date": "January 01, 2027",
+      "sources_line": "Sourced from PBS NewsHour (AP), NPR, NBC News, Lawfare, January 01, 2027."
+    },
+    {
+      "category": "tech",
+      "category_label": "TECH",
+      "kicker": "AI SAFETY LAW",
+      "headline": "New York's RAISE Act takes effect, with 72-hour AI incident reporting",
+      "dek": "Frontier AI developers must now report critical safety incidents to a New York agency, as Illinois also starts its own AI law.",
+      "pole_a_tag": "INNOVATION",
+      "pole_b_tag": "OVERSIGHT",
+      "center_label": "INNOVATION vs OVERSIGHT",
+      "pole_a_label": "Innovation view",
+      "pole_b_label": "Oversight view",
+      "pole_a_bullets": [
+        "A patchwork of state AI laws with different deadlines raises compliance costs. A single national standard would be clearer.",
+        "A 72-hour reporting window is much shorter than California's 15-day deadline, and rigid clocks can slow engineering work.",
+        "U.S. labs face competition from domestic and Chinese rivals, and heavy rules could slow development.",
+        "Industry self-regulation, which the Trump administration favors, can adapt faster than statutes."
+      ],
+      "pole_b_bullets": [
+        "Frontier models carry serious risks, and regulators cannot respond to incidents they do not hear about quickly.",
+        "Polling shows most Americans think AI is developing too quickly, which supports enforceable rules.",
+        "Self-regulation is not enough, and binding guardrails should not depend on company goodwill.",
+        "The leading labs backed New York's law, which suggests the requirements are workable."
+      ],
+      "pole_a_who": "Positions commonly voiced by industry groups, AI developers and the Trump administration, which favors self-regulation.",
+      "pole_b_who": "Positions commonly voiced by state lawmakers, congressional Democrats such as Rep. Frank Pallone, and AI safety advocates.",
+      "evidence_left": [
+        "The RAISE Act took effect Jan. 1. It requires critical safety incidents to be reported to New York's DIGIT office within 72 hours, against California's existing 15-day deadline (CNBC; Reuters).",
+        "OpenAI and Anthropic backed the New York law while continuing to call for federal AI safety standards (CNBC)."
+      ],
+      "evidence_right": [
+        "Six companies have registered with New York and fall under the law: Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX. An Illinois law also took effect Jan. 1 (CNBC).",
+        "Five AI chief executives are scheduled to testify to a House committee on Feb. 9. Incoming chairman Frank Pallone called AI rules a priority. An AP-NORC poll found most Americans think AI is developing too quickly (Euronews)."
+      ],
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
+        },
+        {
+          "name": "Reuters via Yahoo News bulletin",
+          "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-january-1st-110015045.html"
+        },
+        {
+          "name": "Euronews",
+          "url": "https://euronews.com/2026/12/30/ai-industry-leaders-to-testify-before-us-congress-amid-mounting-security-concerns"
+        }
+      ],
+      "sources_date": "January 01, 2027",
+      "sources_line": "Sourced from CNBC, Reuters via Yahoo News bulletin, Euronews, January 01, 2027."
     },
     {
       "category": "economy",
       "category_label": "ECONOMY",
-      "kicker": "FED & MARKETS",
-      "headline": "Fed Minutes Point to More 2027 Rate Hikes; Stocks Slide Into Year-End",
-      "dek": "Minutes show nearly all officials expect further increases, and Wall Street fell for a third straight session on Wednesday.",
+      "kicker": "MARKETS",
+      "headline": "Wall Street ends 2026 up about 6% after four straight monthly losses",
+      "dek": "The S&P 500 posted its weakest year since 2022 as investors weigh rate hikes against 2027 growth forecasts.",
       "pole_a_tag": "BULL",
       "pole_b_tag": "BEAR",
       "center_label": "BULL vs BEAR",
       "pole_a_label": "Bull view",
       "pole_b_label": "Bear view",
       "pole_a_bullets": [
-        "The S&P 500 is still up about 7% for 2026, and a thin-volume year-end dip does not change that.",
-        "Hikes are being driven by projected growth and strong business investment, not by a weakening economy.",
-        "Unemployment near 4% and low layoffs give the economy room to absorb gradual, quarter-point increases.",
-        "Credible inflation-fighting now should anchor expectations and support valuations over the longer run."
+        "The S&P 500 still rose for a fourth straight year. CNN Business calls it the best four-year stretch since the 1990s.",
+        "Forecasters expect growth of about 2% to 2.5% in 2027 without a recession. Goldman Sachs projects 2.4% growth and no recession.",
+        "Inflation should ease as tariff, AI-buildout and energy shocks fade, according to Oxford Economics, with PCE inflation near 2.4% in 2027.",
+        "The fourth-quarter selloff hit tech hard, yet the sector still finished 2026 up 6.7%, and AI computing investment stayed strong."
       ],
       "pole_b_bullets": [
-        "November payrolls fell by 6,000, and wage growth trails inflation, so tighter policy lands on a softening job market.",
-        "Roughly 86% of S&P 500 stocks fell Wednesday, which points to broad de-risking rather than a rotation.",
-        "Several officials are open to half-point hikes, and inflation is not projected to reach 2% until 2029, so rates could stay high for years.",
-        "Nvidia is down about 25% for the year, so the AI-led leadership behind this year's gains is fading."
+        "The S&P 500 fell every month from September to December, and 88% of its stocks fell on the last day of the year.",
+        "The Fed raised rates twice in 2026 and projects more hikes in 2027. The 10-year Treasury yield ended the year at 5.21%.",
+        "The CBO expects payroll growth to slow to about 44,000 jobs a month, and real wages have fallen behind inflation.",
+        "PNC's economist says recession risks for 2027 are tilted to the downside, and inflation has stayed above the Fed's 2% target since 2021."
       ],
-      "pole_a_who": "Positions commonly voiced by equity strategists and analysts who stress resilient growth.",
-      "pole_b_who": "Positions commonly voiced by analysts who stress labor-market weakness and rate-hike risk.",
+      "pole_a_who": "Positions commonly voiced by Wall Street strategists and economists at firms such as Goldman Sachs and Oxford Economics.",
+      "pole_b_who": "Positions commonly voiced by bond-market observers, CBO analysts and economists such as PNC's, who warn of recession risk.",
       "evidence_left": [
-        "The Fed minutes say almost all participants judged further rate increases would likely be appropriate. The Dec. 9 hike to 4.00%-4.25% passed 12-0 (Reuters via Business Standard; Axios).",
-        "The S&P 500 closed at 7,331.44 on Dec. 30, down 0.84%, and the Dow closed at 49,962.51 (Zacks via Yahoo Finance; Eurasia Business News). CNBC puts the S&P up 7.1% for the year."
+        "On Dec. 31 the S&P 500 closed at 7,265.61, up 6.14% for 2026. The Nasdaq gained 5.38% and the Dow 3.03% (Reuters, as cited by QUE.com; TradingView). U.S. markets are closed Friday and reopen Jan. 4 (Plain News).",
+        "Sources differ on the losing-streak comparison. TradingView says four straight monthly drops had not happened since 1941. Another report says the first since 1957. The AP, as cited by QUE.com, calls it the longest monthly losing streak since 2011."
       ],
       "evidence_right": [
-        "November nonfarm payrolls fell by 6,000 versus an expected gain of 86,000, per 24/7 Wall St. RCK Analytics puts the unemployment rate at 4.0%.",
-        "Axios reports that 'many' officials worried businesses' price-setting could make inflation 'entrenched', and that a couple saw merit in a half-point hike. Yahoo Finance reports 8 of 18 officials penciled in 75 basis points of hikes for 2027."
+        "The Fed raised its range to 4.00%-4.25% on Dec. 9, its second hike of 2026. The median official projects 4.6% at end-2027 (Fortune). The 10-year yield ended 2026 at 5.21% (TradingView).",
+        "The CBO forecasts 2027 real GDP growth of 2.2% and PCE inflation of 2.4%. November payrolls fell 6,000, a change the BLS called essentially unchanged (Fortune)."
       ],
       "sources": [
         {
-          "name": "Business Standard (Reuters)",
-          "url": "https://www.business-standard.com/amp/world-news/fed-december-minutes-signal-more-rate-hikes-in-2027-amid-inflation-concern-126123100141_1.html"
+          "name": "TradingView News",
+          "url": "https://www.tradingview.com/news/tradingview:bc713da30094b:0-spx-s-p-500-ends-2026-with-6-gain-as-us-equities-deliver-weakest-year-since-2022/"
         },
         {
-          "name": "Axios",
-          "url": "https://www.axios.com/2026/12/30/fed-minutes-inflation-rate-hikes"
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-slide-end-bumpy-2026-215406862.html"
         },
         {
-          "name": "Yahoo Finance (Zacks)",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-31-072000614.html"
+          "name": "QUE.com (citing Reuters and AP)",
+          "url": "https://que.com/2026-ends-with-stocks-up-just-6-and-the-10-year-treasury-above-5-a-costlier-starting-line-for-2027/"
         },
         {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html"
+          "name": "Fortune",
+          "url": "https://fortune.com/2026/12/18/cbo-economic-forecast-2027-inflation-fed-rate-hikes-labor-force/"
         }
       ],
-      "sources_date": "December 31, 2026",
-      "sources_line": "Sourced from Business Standard (Reuters), Axios, Yahoo Finance (Zacks), CNBC, December 31, 2026."
+      "sources_date": "January 01, 2027",
+      "sources_line": "Sourced from TradingView News, Yahoo Finance, QUE.com (citing Reuters and AP), Fortune, January 01, 2027."
     },
     {
       "category": "business",
       "category_label": "BUSINESS",
-      "kicker": "AUTOS",
-      "headline": "Trump Signs 15-Year Ban on Chinese-Linked Cars",
-      "dek": "The Connected Vehicle Security Act formalizes a shutout of Chinese automakers that tariffs and rules had already largely achieved.",
+      "kicker": "AUTO TARIFFS",
+      "headline": "Trump raises tariffs on Canadian cars and parts to 35%",
+      "dek": "A Dec. 31 proclamation lifts the rate from 25%, short of the 50% Trump had threatened for the start of 2027.",
       "pole_a_tag": "GROWTH-FOCUSED",
       "pole_b_tag": "RISK-FOCUSED",
       "center_label": "GROWTH vs RISK",
       "pole_a_label": "Growth-focused view",
       "pole_b_label": "Risk-focused view",
       "pole_a_bullets": [
-        "Locking in the ban gives U.S. automakers a long, predictable runway to invest and build affordable cars at home.",
-        "Chinese makers backed by state subsidies could undercut domestic producers, which sponsors call an existential threat to the auto industry.",
-        "Statutory certainty replaces rules a future administration could rewrite, which supports long-horizon factory and supplier commitments.",
-        "Protecting auto jobs and supply chains in states like Michigan is an economic-security gain."
+        "Higher tariffs push automakers to build more in the U.S., supporting domestic manufacturing jobs.",
+        "The White House says Canada's retaliatory tariffs undermined the existing auto tariffs. Raising the rate restores leverage.",
+        "The tariff applies only to non-U.S. content, and the 35% rate is below the 50% threat, leaving room for a deal.",
+        "Section 232 national security grounds protect a core industry."
       ],
       "pole_b_bullets": [
-        "Shutting out cheaper electric vehicles for 15 years or more could keep affordable EVs out of reach for U.S. buyers.",
-        "Less competition can reduce pressure on domestic automakers to cut prices and innovate.",
-        "Beijing has voiced 'strong dissatisfaction and firm opposition', which raises the risk of retaliation against U.S. exporters.",
-        "The ban formalizes what already existed, so its added security benefit is limited while its cost is locked in for years."
+        "North American auto supply chains cross the border many times, so tariffs raise costs at every step.",
+        "CNN reports the costs could push up prices for American drivers, including for popular models such as the Honda Civic, CR-V and Toyota RAV4 Hybrid.",
+        "Toyota and Honda, which export SUVs from Canadian plants, are the most exposed, and further retaliation could widen the trade war.",
+        "Industry leaders warn that higher tariffs damage auto sectors on both sides of the border."
       ],
-      "pole_a_who": "Positions commonly voiced by the bill's co-authors, Sens. Bernie Moreno and Elissa Slotkin, and by auto-industry advocates.",
-      "pole_b_who": "Positions commonly voiced by critics of the ban, as reported by IBTimes and mlq.ai, and by trade-sensitive analysts.",
+      "pole_a_who": "Positions commonly voiced by the Trump White House, U.S. auto-manufacturing advocates and tariff supporters.",
+      "pole_b_who": "Positions commonly voiced by Canadian officials such as Prime Minister Carney, auto-parts groups, and trade and consumer-cost analysts.",
       "evidence_left": [
-        "Trump signed the act on Dec. 30, according to a White House official cited by Reuters. The House passed it 405-7 on Dec. 17 (Bloomberg; AFP via Citizen Digital; anews).",
-        "Companies over 25% Chinese-owned are barred from making or selling cars in the U.S., and the threshold tightens to 20% from 2030. Chinese heavy truck and bus limits run through 2032 (CnEVPost)."
+        "Trump signed a proclamation Dec. 31 raising tariffs on Canadian passenger vehicles from 25% to 35%. Fox Business reports it also sets 35% on core auto parts under Section 232 (CNBC; Fox Business).",
+        "The White House said the move responds to Canadian actions undermining U.S. auto security. Trump had threatened 50% in August for the start of 2027 (CNBC; SCMP)."
       ],
       "evidence_right": [
-        "Chinese passenger cars were already largely shut out, with U.S. tariffs above 100% on Chinese EVs from 2024 and Commerce connected-vehicle rules in early 2025 (CnEVPost; IBTimes).",
-        "The law covers vehicles linked to China, Russia, Iran and North Korea. Commerce's BIS must publish an initial list of authorized vehicles and components by Jan. 1, 2027 (anews)."
+        "The administration continues to exempt American-made content in cars assembled in Canada (CNN).",
+        "Canadian Prime Minister Mark Carney condemned the tariffs and Ontario Premier Doug Ford urged retaliation, per CBC headlines. CBC's report described the increase as planned for an undetermined date, while CNBC and Fox Business report a signed proclamation."
       ],
       "sources": [
         {
-          "name": "Bloomberg",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-31/trump-signs-bill-banning-chinese-cars-from-us-reuters-says"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
         },
         {
-          "name": "CnEVPost",
-          "url": "https://cnevpost.com/2026/12/31/trump-signs-bill-banning-chinese-cars-from-us-2042/"
+          "name": "CNN",
+          "url": "https://www.cnn.com/2026/12/31/economy/trump-tariffs-catchup-lookahead"
         },
         {
-          "name": "AFP via Citizen Digital",
-          "url": "https://citizen.digital/article/trump-signs-bill-banning-chinese-car-sales-in-us-for-15-years-n396370"
+          "name": "Fox Business",
+          "url": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa"
         },
         {
-          "name": "Anadolu-linked anews",
-          "url": "https://www.anews.com.tr/economy/2026/12/31/trump-signs-15-year-ban-on-china-linked-vehicle-technology-into-law"
+          "name": "South China Morning Post",
+          "url": "https://www.scmp.com/news/world/united-states-canada/article/3380005/trump-raises-canada-auto-tariffs-35-escalating-trade-tensions"
         }
       ],
-      "sources_date": "December 31, 2026",
-      "sources_line": "Sourced from Bloomberg, CnEVPost, AFP via Citizen Digital, Anadolu-linked anews, December 31, 2026."
+      "sources_date": "January 01, 2027",
+      "sources_line": "Sourced from CNBC, CNN, Fox Business, South China Morning Post, January 01, 2027."
     },
     {
-      "category": "tech",
-      "category_label": "TECH",
-      "kicker": "TEEN SAFETY",
-      "headline": "Snap Settles With State Attorneys General Over Teen Safety",
-      "dek": "The company will pay about $350 million and add time limits, age checks and parental controls for users aged 13 to 17.",
-      "pole_a_tag": "INNOVATION",
-      "pole_b_tag": "OVERSIGHT",
-      "center_label": "INNOVATION vs OVERSIGHT",
-      "pole_a_label": "Innovation view",
-      "pole_b_label": "Oversight view",
+      "category": "politics",
+      "category_label": "POLITICS",
+      "kicker": "DEATH PENALTY",
+      "headline": "California Supreme Court blocks Newsom's bid to commute 382 death sentences",
+      "dek": "The court declined to recommend commutations Gov. Newsom needs for inmates with prior felonies, and Newsom says he will act on the rest.",
+      "pole_a_tag": "CONSERVATIVE",
+      "pole_b_tag": "LIBERAL",
+      "center_label": "BOTH SIDES",
+      "pole_a_label": "Conservative view",
+      "pole_b_label": "Liberal view",
       "pole_a_bullets": [
-        "A negotiated settlement lets the company redesign features and add safeguards without banning products outright.",
-        "Tools like parental controls, nudity blurring and reminders to take breaks show that safety can be built into products.",
-        "A single multistate agreement is more workable than a patchwork of conflicting state rules and lawsuits.",
-        "Payments spread over eight years and phased rollouts let the company keep investing in the product."
+        "The state constitution requires four justices to concur for inmates with prior felonies, and the court applied that check.",
+        "A blanket commutation skips individual review of hundreds of cases, as district attorneys argued.",
+        "Death sentences were imposed by juries and upheld on appeal, and a departing governor should not erase them wholesale.",
+        "The ruling shows that even a governor's broad clemency power has limits."
       ],
       "pole_b_bullets": [
-        "Attorneys general allege Snapchat was designed to be addictive and misled the public about safety, so legal accountability is warranted.",
-        "Default time limits, nighttime restrictions and controls over Snapstreaks target design features that critics say drive compulsive use.",
-        "Nearly every state has sued at least one social media company over teen mental health, which suggests a pattern across the industry.",
-        "Court approval and a 10-year term give regulators ongoing leverage that voluntary company pledges do not."
+        "California's system has failed to prevent wrongful convictions or ensure fair application, Newsom argued, and the state has had a moratorium on executions since 2019.",
+        "Newsom has said death sentences turn more on wealth and race than on guilt, a long-standing argument of death-penalty opponents.",
+        "The decision fell one vote short and was made by a shorthanded court, with one justice recused and one seat only just filled.",
+        "Newsom's commutation of about 167 sentences and incoming Gov. Xavier Becerra's pledge to extend the moratorium keep executions off the table."
       ],
-      "pole_a_who": "Positions commonly voiced by technology companies and industry-friendly commentators.",
-      "pole_b_who": "Positions commonly voiced by state attorneys general and child-safety advocates.",
+      "pole_a_who": "Positions commonly voiced by California district attorneys, victims' advocates and conservative legal commentators.",
+      "pole_b_who": "Positions commonly voiced by Gov. Newsom, anti-death-penalty groups and criminal-justice reform advocates.",
       "evidence_left": [
-        "Snap's SEC Form 8-K says it will pay up to $500 million, currently about $350 million, including a Nevada consent judgment. The payments run in eight roughly equal annual installments.",
-        "Reporting differs on the count of participants. CBS, NBC and CNBC report 38 states, territories and D.C. KCRA and Free Press Journal report 39 attorneys general."
+        "On Dec. 31 the California Supreme Court rejected Newsom's request. It affects 382 of 548 death row inmates. The constitution requires four justices to recommend commutation for those with multiple felony convictions (AP; CNN).",
+        "District attorneys opposed the plan and said a governor cannot issue a blanket commutation (CBS News)."
       ],
       "evidence_right": [
-        "The 10-year agreement requires default daily time limits, nighttime access limits, reduced school-hour notifications and nudity blurring for teen users (CBS News; NBC News).",
-        "The settlement takes effect Feb. 1, 2027 and is subject to court approval. Snap also settled a Kentucky school district's case (CBS News; NBC News)."
+        "The court usually has seven justices. One who worked on Newsom's clemency issues recused herself, and another seat stayed vacant until Newsom's nominee joined this week (CNN). KCRA reports the vote was 3-2.",
+        "Newsom said he will commute 167 sentences to life without parole (CBS News). An earlier ABC7 headline said 166. Xavier Becerra, who takes over in January, has said he will extend the execution moratorium (ABC7)."
       ],
       "sources": [
+        {
+          "name": "CNN",
+          "url": "https://www.cnn.com/2026/12/31/us/ca-supreme-court-death-penalty"
+        },
         {
           "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/snap-settlement-snapchat-teen-safety-changes/"
+          "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/"
         },
         {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/tech/tech-news/snap-pay-500-million-overhaul-platform-us-teen-safety-harm-settlement-rcna617060"
+          "name": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences"
         },
         {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html"
-        },
-        {
-          "name": "SEC Form 8-K (Snap Inc.)",
-          "url": "https://www.sec.gov/Archives/edgar/data/0001564408/000119312526514090/d194242d8k.htm"
+          "name": "ABC7 Los Angeles (AP)",
+          "url": "https://abc7.com/story/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences/20215792/"
         }
       ],
-      "sources_date": "December 31, 2026",
-      "sources_line": "Sourced from CBS News, NBC News, CNBC, SEC Form 8-K (Snap Inc.), December 31, 2026."
-    },
-    {
-      "category": "tech",
-      "category_label": "TECH",
-      "kicker": "AI CHIPS",
-      "headline": "AI Chip Export Bill Set to Become Law Without Trump's Signature",
-      "dek": "Congress passed the Export Controls Modernization Act unanimously. Trump reversed an earlier pledge to sign it, citing China and farmers.",
-      "pole_a_tag": "INNOVATION",
-      "pole_b_tag": "OVERSIGHT",
-      "center_label": "INNOVATION vs OVERSIGHT",
-      "pole_a_label": "Innovation view",
-      "pole_b_label": "Oversight view",
-      "pole_a_bullets": [
-        "Trump calls the bill unnecessary, and the administration says it is already working on a chip-tracking rule that does not need a statute.",
-        "Writing controls into law reduces the executive's flexibility to adjust export policy as China relations change.",
-        "Trump argues the bill does serious damage to the China relationship and hurts U.S. farmers, which are trade-retaliation risks.",
-        "Broad curbs that reach cloud access and servicing could cut U.S. chip and equipment makers off from large markets."
-      ],
-      "pole_b_bullets": [
-        "Bipartisan lawmakers saw China's access to advanced AI chips as a national-security gap that existing enforcement was not closing.",
-        "Moving controls from agency rules into statute keeps them from being relaxed by a future administration or by deal-making.",
-        "Higher penalties, a longer look-back and remote-access authority aim at workarounds such as renting cloud compute.",
-        "Passage by 331-0 in the House and by unanimous consent in the Senate shows the concern crosses party lines."
-      ],
-      "pole_a_who": "Positions commonly voiced by President Trump and commentators wary of curbs on chip trade with China.",
-      "pole_b_who": "Positions commonly voiced by bipartisan congressional sponsors and national-security advocates.",
-      "evidence_left": [
-        "Trump said on Dec. 24 he would sign the bill. On Dec. 27 he said he would not, calling it 'not necessary', but would let it become law (Troutman Pepper Locke; NBC News).",
-        "Troutman reports the president has 10 days (Sundays excepted) to act. Absent a veto, the act becomes law on or around Jan. 1, 2027, and as of Dec. 30 it was not yet law."
-      ],
-      "evidence_right": [
-        "The Senate passed S. 6088 by unanimous consent on Dec. 20, and the House passed it 331-0 on Dec. 21 (Troutman Pepper Locke; HLC).",
-        "Troutman reports the act quadruples penalties, adds a 10-year look-back and creates new remote-access authority. CNBC reports China has threatened retaliation."
-      ],
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html"
-        },
-        {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142"
-        },
-        {
-          "name": "Troutman Pepper Locke",
-          "url": "https://www.troutman.com/insights/the-export-controls-modernization-act-is-not-just-a-chip-law-quadrupled-penalties-a-10-year-look-back-and-new-remote-access-authority/"
-        }
-      ],
-      "sources_date": "December 31, 2026",
-      "sources_line": "Sourced from CNBC, NBC News, Troutman Pepper Locke, December 31, 2026."
+      "sources_date": "January 01, 2027",
+      "sources_line": "Sourced from CNN, CBS News, Al Jazeera, ABC7 Los Angeles (AP), January 01, 2027."
     },
     {
       "category": "sports",
       "category_label": "SPORTS",
-      "kicker": "NFL WEEK 17",
-      "headline": "Lions at Bears Will Decide the NFC North on Sunday",
-      "dek": "Both teams are 12-3 and the winner clinches the division, with the Bears favored at home.",
+      "kicker": "COLLEGE SPORTS LAW",
+      "headline": "Trump to sign Protect College Sports Act Monday as transfer portal opens",
+      "dek": "The federal law sets national rules on athlete pay and transfers but leaves the question of athlete employment unresolved.",
       "pole_a_tag": "TAKE",
       "pole_b_tag": "COUNTER-TAKE",
       "center_label": "TAKE vs COUNTER-TAKE",
-      "pole_a_label": "Take: Bears",
-      "pole_b_label": "Counter-take: Lions",
+      "pole_a_label": "Take",
+      "pole_b_label": "Counter-take",
       "pole_a_bullets": [
-        "Chicago hosts at Soldier Field and is a 3.5-point favorite, so the market leans its way.",
-        "The Bears played Christmas Day and get nine days of rest before kickoff, versus Detroit's Monday night game.",
-        "The Lions give up 234.3 passing yards per game, fifth-worst in the NFL, which is an opening for the Bears' offense.",
-        "A win would also keep alive an outside chance at the No. 1 seed in the NFC."
+        "National rules replace a patchwork of state laws and lawsuits, giving schools stability.",
+        "Limits on coach buyouts and new transfer rules add accountability to a market many say has run loose.",
+        "Bipartisan passage, a 71-27 Senate vote, shows broad support for federal standards. Clemson coach Dabo Swinney calls it a step in the right direction.",
+        "The White House says it protects athletes and the schools that sponsor them."
       ],
       "pole_b_bullets": [
-        "Jahmyr Gibbs almost single-handedly carried Detroit to a win in the first meeting, and he is on track to play.",
-        "The Lions beat the Giants 17-10 on Monday night and are battle-tested.",
-        "CBS Sports picks Detroit 27-24, calling it a winner-take-all game in which the underdog can win.",
-        "Even a loss keeps Detroit in the playoffs as the No. 5 seed, which takes some pressure off."
+        "The act leaves open whether athletes are school employees, one of the most contested questions in college sports.",
+        "The 20% cap on international athletes is discriminatory, according to basketball coach Mick Cronin, and could hurt sports such as hockey and tennis.",
+        "Federal oversight could limit schools' and athletes' flexibility, and a college hockey opinion piece says it undoes recent progress.",
+        "Twenty-seven senators voted no, and the timing, with the portal opening the same day, risks disruption."
       ],
-      "pole_a_who": "Positions commonly voiced by oddsmakers and analysts favoring the home team.",
-      "pole_b_who": "Positions commonly voiced by analysts and pick makers backing Detroit, such as CBS Sports.",
+      "pole_a_who": "Positions commonly voiced by Trump, Sen. Ted Cruz, Nick Saban, and coaches and executives such as Dabo Swinney.",
+      "pole_b_who": "Positions commonly voiced by coaches such as Mick Cronin, college hockey advocates and athlete-rights critics.",
       "evidence_left": [
-        "Both teams are 12-3 and have clinched playoff berths. The winner of Sunday's 4:25 p.m. ET game on Fox takes the NFC North (ESPN; Reuters).",
-        "ESPN lists the Bears as 3.5-point favorites at Soldier Field."
+        "The Senate passed the Act 71-27 on Dec. 20, accepting House amendments. Trump will sign it Jan. 4 in the White House East Room (Jackson Lewis; ESPN).",
+        "The Act sets national compensation rules and transfer restrictions. It caps international athletes at 20% of rosters and limits coaching contract buyouts (AP via Spectrum News). The roster cap begins July 1, 2029 (Jackson Lewis)."
       ],
       "evidence_right": [
-        "Detroit beat the New York Giants 17-10 on Monday night (Sports Illustrated; Bleacher Report).",
-        "CBS Sports' picks column has the Lions winning 27-24, while a separate CBS model projects the Bears to finish atop the division. ESPN reports Gibbs (hip) is on track to play."
+        "The legislation leaves unresolved whether athletes are employees of their schools (ESPN).",
+        "The football transfer portal opens Jan. 4, the signing day, and runs through Feb. 8 to accommodate the law (Deseret News)."
       ],
       "sources": [
         {
           "name": "ESPN",
-          "url": "https://www.espn.com/nfl/story/_/id/50910070/nfl-playoff-picture-2026-clinching-scenarios-week-17"
+          "url": "https://www.espn.com/college-sports/story/_/id/50912697/protect-college-sports-act-signed-law-monday"
         },
         {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-17-picks-and-score-predictions-lions-stun-bears-nfc-north/"
+          "name": "Spectrum News (AP)",
+          "url": "https://spectrumlocalnews.com/nc/triad/politics/2026/12/30/trump-protect-college-sports-act-signing-monday"
         },
         {
-          "name": "Sports Illustrated",
-          "url": "https://www.si.com/nfl/nfl-week-17-playoff-clinching-scenarios-2026"
+          "name": "Jackson Lewis",
+          "url": "https://www.jacksonlewis.com/insights/congress-passes-protect-college-sports-act-presidents-desk"
+        },
+        {
+          "name": "Deseret News",
+          "url": "https://www.deseret.com/politics/2026/12/29/trump-to-sign-protect-college-sports-act/"
         }
       ],
-      "sources_date": "December 31, 2026",
-      "sources_line": "Sourced from ESPN, CBS Sports, Sports Illustrated, December 31, 2026."
+      "sources_date": "January 01, 2027",
+      "sources_line": "Sourced from ESPN, Spectrum News (AP), Jackson Lewis, Deseret News, January 01, 2027."
     }
   ]
 }
