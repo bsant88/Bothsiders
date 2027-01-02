@@ -1,92 +1,92 @@
 {
-  "date": "January 01, 2027",
+  "date": "January 02, 2027",
   "stories": [
     {
       "category": "politics",
       "category_label": "POLITICS",
-      "kicker": "CUBA STRIKES",
-      "headline": "Trump defends Cuba strikes as Democrats prepare war powers votes",
-      "dek": "Democrats take control of Congress on Jan. 3 and plan to challenge the Dec. 28 strikes on Cuba.",
+      "kicker": "IRAN WAR",
+      "headline": "US and Israel resume strikes on Iran days before Democrats take Congress",
+      "dek": "Trump confirmed the new wave of strikes, and Democratic leaders say they will move war powers legislation in the new Congress.",
       "pole_a_tag": "CONSERVATIVE",
       "pole_b_tag": "LIBERAL",
       "center_label": "BOTH SIDES",
       "pole_a_label": "Conservative view",
       "pole_b_label": "Liberal view",
       "pole_a_bullets": [
-        "Cuba's drone and missile program was an offensive threat close to Florida, and acting before it matured was prudent.",
-        "The commander in chief may order limited strikes. The strikes were limited, used no ground troops, and were reported to Congress within days.",
-        "Cuba's shortages stem from its government's policies and corruption, not the U.S. embargo, and the strikes hit military targets.",
-        "UN criticism does not decide U.S. security. Cuban-American communities and partners such as Colombia and Argentina welcomed the action."
+        "Iran is pursuing nuclear weapons and chemical capabilities, and acting before it gets them is cheaper than acting after.",
+        "Trump says Iran plotted to assassinate senior US officials, which he argues gave the US a duty to respond.",
+        "Strikes on leadership and missile, air-defense and weapons sites are meant to break Iran's capacity to retaliate and force a deal.",
+        "Joint action with Israel shows allied resolve after months of stalled talks and a blockade that had not ended the standoff."
       ],
       "pole_b_bullets": [
-        "Congress was not consulted, and the Constitution gives Congress the power to declare war. War powers resolutions are the proper check.",
-        "The administration gave no evidence beforehand, and critics question whether the cited drone threat was real.",
-        "Trump's 'Phase 1 is not the end' remark and Pentagon worries about Cuban miscalculation point to escalation risk.",
-        "The UN chief called the strikes illegal and even close allies were skeptical, which critics say costs U.S. credibility amid the Iran war."
+        "The war has run about 10 months without a clear exit, and critics call it unpopular and costly.",
+        "Congress holds the constitutional war power. Incoming Senate Armed Services chair Jack Reed says Congress has a duty to constrain the president.",
+        "The timing, just before Democrats take control, looks aimed at getting ahead of a congressional challenge.",
+        "Renewed escalation risks wider regional fighting and economic damage, and Democrats want binding limits on both Iran and Cuba operations."
       ],
-      "pole_a_who": "Positions commonly voiced by Trump administration officials, Republican lawmakers such as Reps. Maria Elvira Salazar and Carlos Gimenez, and conservative commentators.",
-      "pole_b_who": "Positions commonly voiced by Democratic leaders such as Sen. Chuck Schumer and Reps. Gregory Meeks and Jim Himes, and legal and anti-war critics.",
+      "pole_a_who": "Positions commonly voiced by Trump administration officials, Republican lawmakers and some pro-Israel commentators.",
+      "pole_b_who": "Positions commonly voiced by congressional Democrats such as Hakeem Jeffries, Jack Reed and Bernie Sanders, and war-powers advocates.",
       "evidence_left": [
-        "U.S. airstrikes hit a naval shipyard in Havana on Dec. 28 (AP). Trump's Dec. 29 letter to Congress said no U.S. ground forces took part (NBC News).",
-        "Trump's letter to Sen. Chuck Grassley called the strikes limited and planned to minimize civilian casualties. Trump separately said 'Phase 1 is not the end' (NBC News)."
+        "Trump confirmed the operation and accused Iran of pursuing nuclear weapons and plotting to kill senior US officials (Anadolu Agency).",
+        "Trump told The New York Times the strikes targeted a meeting of Khamenei and the IRGC chief (NBC New York). Fox News says Khamenei's fate is unconfirmed, and Axios-sourced reporting of an assassination attempt relies on three unnamed sources."
       ],
       "evidence_right": [
-        "At a Dec. 29 UN Security Council meeting, Secretary-General Guterres called the strikes a violation of international law. Ambassador Mike Waltz said Trump acted to protect the homeland. Colombia and Argentina welcomed the strikes; Brazil and Mexico condemned them (NPR).",
-        "Democrats take control of Congress Jan. 3 and pledged war powers resolutions. Under the 1973 War Powers Resolution's expedited procedures, the Senate can pass one by simple majority (Lawfare). A CIA assessment reportedly found Cuba's drones cannot reach the U.S.; that appeared only in one news summary (Plain News) and is not independently confirmed."
+        "Israeli sources say Trump and PM Gadi Eisenkot agreed the attack at Mar-a-Lago on Dec. 22 (Times of Israel). Axios reported the same. Outlets date the strikes Friday (MS NOW, The Hill) or Saturday (Anadolu, Fox), which likely reflects time zones.",
+        "Jeffries said House Democrats will advance binding legislation to end the war (The Hill). The war began in Feb. 2026, and Democrats take control of Congress in January (Fox News, MS NOW)."
       ],
       "sources": [
         {
-          "name": "PBS NewsHour (AP)",
-          "url": "https://www.pbs.org/newshour/politics/trump-calls-cuba-strikes-limited-measured-planned-in-formal-notification-to-congress"
+          "name": "NBC New York",
+          "url": "https://www.nbcnewyork.com/news/national-international/us-israel-joint-strikes-iran/6590647/"
         },
         {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+          "name": "The Hill",
+          "url": "https://thehill.com/homenews/administration/6311263-live-updates-donald-trump-iran-cuba-dc-projects/"
         },
         {
-          "name": "NBC News",
-          "url": "https://www.nbcnews.com/politics/trump-administration/trump-sends-formal-war-powers-notification-cuba-congress-rcna617175"
+          "name": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/israeli-sources-joint-attack-on-iran-was-agreed-on-by-trump-and-eisenkot-at-mar-a-lago-iran-was-advancing-nuclear-and-other-weapons-programs/"
         },
         {
-          "name": "Lawfare",
-          "url": "https://www.lawfaremedia.org/article/the-law-and-limits-of-trump-s-strikes-on-cuba"
+          "name": "Anadolu Agency",
+          "url": "https://aa.com.tr/en/world/morning-briefing-jan-2-2027/4179070"
         }
       ],
-      "sources_date": "January 01, 2027",
-      "sources_line": "Sourced from PBS NewsHour (AP), NPR, NBC News, Lawfare, January 01, 2027."
+      "sources_date": "January 02, 2027",
+      "sources_line": "Sourced from NBC New York, The Hill, Times of Israel, Anadolu Agency, January 02, 2027."
     },
     {
       "category": "tech",
       "category_label": "TECH",
-      "kicker": "AI SAFETY LAW",
-      "headline": "New York's RAISE Act takes effect, with 72-hour AI incident reporting",
-      "dek": "Frontier AI developers must now report critical safety incidents to a New York agency, as Illinois also starts its own AI law.",
+      "kicker": "AI SAFETY LAWS",
+      "headline": "New York's RAISE Act and an Illinois AI law take effect",
+      "dek": "Six major AI developers now face state safety-incident reporting rules, and a federal preemption push sits in the background.",
       "pole_a_tag": "INNOVATION",
       "pole_b_tag": "OVERSIGHT",
       "center_label": "INNOVATION vs OVERSIGHT",
       "pole_a_label": "Innovation view",
       "pole_b_label": "Oversight view",
       "pole_a_bullets": [
-        "A patchwork of state AI laws with different deadlines raises compliance costs. A single national standard would be clearer.",
-        "A 72-hour reporting window is much shorter than California's 15-day deadline, and rigid clocks can slow engineering work.",
-        "U.S. labs face competition from domestic and Chinese rivals, and heavy rules could slow development.",
-        "Industry self-regulation, which the Trump administration favors, can adapt faster than statutes."
+        "Separate state rules create a patchwork. A single national standard would be easier to build to and less burdensome.",
+        "Tight deadlines, with 72-hour reports against California's 15 days, add compliance cost that can slow frontier development.",
+        "The Trump administration's Dec. 2025 order favors a minimally burdensome national approach and directs challenges to conflicting state laws.",
+        "Safety frameworks should be set federally, with input from labs, rather than state by state."
       ],
       "pole_b_bullets": [
-        "Frontier models carry serious risks, and regulators cannot respond to incidents they do not hear about quickly.",
-        "Polling shows most Americans think AI is developing too quickly, which supports enforceable rules.",
-        "Self-regulation is not enough, and binding guardrails should not depend on company goodwill.",
-        "The leading labs backed New York's law, which suggests the requirements are workable."
+        "Frontier models carry serious risks, and fast incident reporting gives authorities a chance to respond.",
+        "Published safety frameworks and transparency reports make labs answerable for what they say they do.",
+        "Even leading labs back the rules. OpenAI and Anthropic supported New York's law while also calling for federal standards.",
+        "Incoming House Energy and Commerce chair Frank Pallone says lawmakers are ready to deliver strong, enforceable guardrails, so state action fills a federal gap."
       ],
-      "pole_a_who": "Positions commonly voiced by industry groups, AI developers and the Trump administration, which favors self-regulation.",
-      "pole_b_who": "Positions commonly voiced by state lawmakers, congressional Democrats such as Rep. Frank Pallone, and AI safety advocates.",
+      "pole_a_who": "Positions commonly voiced by Trump administration officials, industry groups and federal-preemption advocates.",
+      "pole_b_who": "Positions commonly voiced by state lawmakers, AI safety advocates and Democratic members of Congress.",
       "evidence_left": [
-        "The RAISE Act took effect Jan. 1. It requires critical safety incidents to be reported to New York's DIGIT office within 72 hours, against California's existing 15-day deadline (CNBC; Reuters).",
-        "OpenAI and Anthropic backed the New York law while continuing to call for federal AI safety standards (CNBC)."
+        "New York's RAISE Act took effect Jan. 1, 2027. Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX have registered with the state (CNBC).",
+        "Covered firms must report critical incidents within 72 hours, or 24 hours for imminent danger, and repeat violations can draw fines up to $3 million (Latin Times; Wiley and Davis Polk analyses via Nacionale)."
       ],
       "evidence_right": [
-        "Six companies have registered with New York and fall under the law: Anthropic, Google, Meta, Microsoft, OpenAI and SpaceX. An Illinois law also took effect Jan. 1 (CNBC).",
-        "Five AI chief executives are scheduled to testify to a House committee on Feb. 9. Incoming chairman Frank Pallone called AI rules a priority. An AP-NORC poll found most Americans think AI is developing too quickly (Euronews)."
+        "Illinois' frontier AI law also took effect Jan. 1, with third-party audits and published risk-mitigation plans required by 2028 (CNBC).",
+        "Trump signed an order on Dec. 11, 2025 directing the Justice Department to challenge conflicting state AI laws. Skadden said a federal suit against the RAISE Act was likely (Nacionale). No suit was found in the search results."
       ],
       "sources": [
         {
@@ -94,232 +94,70 @@
           "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html"
         },
         {
-          "name": "Reuters via Yahoo News bulletin",
-          "url": "https://www.yahoo.com/news/world/articles/latest-news-bulletin-january-1st-110015045.html"
+          "name": "Latin Times",
+          "url": "https://www.latintimes.com/new-york-raise-act-ai-safety-rules-fines-603797"
         },
         {
-          "name": "Euronews",
-          "url": "https://euronews.com/2026/12/30/ai-industry-leaders-to-testify-before-us-congress-amid-mounting-security-concerns"
+          "name": "Nacionale",
+          "url": "https://www.nacionale.com/en/articles/what-is-new-york-raise-act-ai-safety-law-january-1-2027-who-it-covers-72-hour-reporting"
         }
       ],
-      "sources_date": "January 01, 2027",
-      "sources_line": "Sourced from CNBC, Reuters via Yahoo News bulletin, Euronews, January 01, 2027."
-    },
-    {
-      "category": "economy",
-      "category_label": "ECONOMY",
-      "kicker": "MARKETS",
-      "headline": "Wall Street ends 2026 up about 6% after four straight monthly losses",
-      "dek": "The S&P 500 posted its weakest year since 2022 as investors weigh rate hikes against 2027 growth forecasts.",
-      "pole_a_tag": "BULL",
-      "pole_b_tag": "BEAR",
-      "center_label": "BULL vs BEAR",
-      "pole_a_label": "Bull view",
-      "pole_b_label": "Bear view",
-      "pole_a_bullets": [
-        "The S&P 500 still rose for a fourth straight year. CNN Business calls it the best four-year stretch since the 1990s.",
-        "Forecasters expect growth of about 2% to 2.5% in 2027 without a recession. Goldman Sachs projects 2.4% growth and no recession.",
-        "Inflation should ease as tariff, AI-buildout and energy shocks fade, according to Oxford Economics, with PCE inflation near 2.4% in 2027.",
-        "The fourth-quarter selloff hit tech hard, yet the sector still finished 2026 up 6.7%, and AI computing investment stayed strong."
-      ],
-      "pole_b_bullets": [
-        "The S&P 500 fell every month from September to December, and 88% of its stocks fell on the last day of the year.",
-        "The Fed raised rates twice in 2026 and projects more hikes in 2027. The 10-year Treasury yield ended the year at 5.21%.",
-        "The CBO expects payroll growth to slow to about 44,000 jobs a month, and real wages have fallen behind inflation.",
-        "PNC's economist says recession risks for 2027 are tilted to the downside, and inflation has stayed above the Fed's 2% target since 2021."
-      ],
-      "pole_a_who": "Positions commonly voiced by Wall Street strategists and economists at firms such as Goldman Sachs and Oxford Economics.",
-      "pole_b_who": "Positions commonly voiced by bond-market observers, CBO analysts and economists such as PNC's, who warn of recession risk.",
-      "evidence_left": [
-        "On Dec. 31 the S&P 500 closed at 7,265.61, up 6.14% for 2026. The Nasdaq gained 5.38% and the Dow 3.03% (Reuters, as cited by QUE.com; TradingView). U.S. markets are closed Friday and reopen Jan. 4 (Plain News).",
-        "Sources differ on the losing-streak comparison. TradingView says four straight monthly drops had not happened since 1941. Another report says the first since 1957. The AP, as cited by QUE.com, calls it the longest monthly losing streak since 2011."
-      ],
-      "evidence_right": [
-        "The Fed raised its range to 4.00%-4.25% on Dec. 9, its second hike of 2026. The median official projects 4.6% at end-2027 (Fortune). The 10-year yield ended 2026 at 5.21% (TradingView).",
-        "The CBO forecasts 2027 real GDP growth of 2.2% and PCE inflation of 2.4%. November payrolls fell 6,000, a change the BLS called essentially unchanged (Fortune)."
-      ],
-      "sources": [
-        {
-          "name": "TradingView News",
-          "url": "https://www.tradingview.com/news/tradingview:bc713da30094b:0-spx-s-p-500-ends-2026-with-6-gain-as-us-equities-deliver-weakest-year-since-2022/"
-        },
-        {
-          "name": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/stocks-slide-end-bumpy-2026-215406862.html"
-        },
-        {
-          "name": "QUE.com (citing Reuters and AP)",
-          "url": "https://que.com/2026-ends-with-stocks-up-just-6-and-the-10-year-treasury-above-5-a-costlier-starting-line-for-2027/"
-        },
-        {
-          "name": "Fortune",
-          "url": "https://fortune.com/2026/12/18/cbo-economic-forecast-2027-inflation-fed-rate-hikes-labor-force/"
-        }
-      ],
-      "sources_date": "January 01, 2027",
-      "sources_line": "Sourced from TradingView News, Yahoo Finance, QUE.com (citing Reuters and AP), Fortune, January 01, 2027."
+      "sources_date": "January 02, 2027",
+      "sources_line": "Sourced from CNBC, Latin Times, Nacionale, January 02, 2027."
     },
     {
       "category": "business",
       "category_label": "BUSINESS",
       "kicker": "AUTO TARIFFS",
-      "headline": "Trump raises tariffs on Canadian cars and parts to 35%",
-      "dek": "A Dec. 31 proclamation lifts the rate from 25%, short of the 50% Trump had threatened for the start of 2027.",
+      "headline": "Trump raises tariffs on Canadian cars and auto parts to 35%",
+      "dek": "The Dec. 31 proclamation lifts the rate from 25% and falls short of the 50% Trump threatened in August.",
       "pole_a_tag": "GROWTH-FOCUSED",
       "pole_b_tag": "RISK-FOCUSED",
       "center_label": "GROWTH vs RISK",
       "pole_a_label": "Growth-focused view",
       "pole_b_label": "Risk-focused view",
       "pole_a_bullets": [
-        "Higher tariffs push automakers to build more in the U.S., supporting domestic manufacturing jobs.",
-        "The White House says Canada's retaliatory tariffs undermined the existing auto tariffs. Raising the rate restores leverage.",
-        "The tariff applies only to non-U.S. content, and the 35% rate is below the 50% threat, leaving room for a deal.",
-        "Section 232 national security grounds protect a core industry."
+        "The White House says the tariff protects US auto manufacturing and puts American workers first.",
+        "It answers Canadian retaliatory measures that the administration says hurt the American auto sector.",
+        "Higher duties push automakers to invest and build in the US.",
+        "Applying the rate only to non-US content for USMCA-qualifying goods, and setting it below 50%, keeps the pressure targeted."
       ],
       "pole_b_bullets": [
-        "North American auto supply chains cross the border many times, so tariffs raise costs at every step.",
-        "CNN reports the costs could push up prices for American drivers, including for popular models such as the Honda Civic, CR-V and Toyota RAV4 Hybrid.",
-        "Toyota and Honda, which export SUVs from Canadian plants, are the most exposed, and further retaliation could widen the trade war.",
-        "Industry leaders warn that higher tariffs damage auto sectors on both sides of the border."
+        "Integrated North American supply chains mean tariffs raise the cost of building vehicles in the US, says the Canadian American Business Council.",
+        "Costs could pass to families already stretched, and jobs on both sides of the border are at risk.",
+        "Ontario Premier Doug Ford calls the duties unjustified and says Canada will do whatever it takes to protect its auto jobs.",
+        "Escalation with a key trading partner invites retaliation and adds uncertainty for automakers and suppliers."
       ],
-      "pole_a_who": "Positions commonly voiced by the Trump White House, U.S. auto-manufacturing advocates and tariff supporters.",
-      "pole_b_who": "Positions commonly voiced by Canadian officials such as Prime Minister Carney, auto-parts groups, and trade and consumer-cost analysts.",
+      "pole_a_who": "Positions commonly voiced by the White House and supporters of Section 232 trade actions.",
+      "pole_b_who": "Positions commonly voiced by Canadian officials, auto-industry and business groups, and tariff critics.",
       "evidence_left": [
-        "Trump signed a proclamation Dec. 31 raising tariffs on Canadian passenger vehicles from 25% to 35%. Fox Business reports it also sets 35% on core auto parts under Section 232 (CNBC; Fox Business).",
-        "The White House said the move responds to Canadian actions undermining U.S. auto security. Trump had threatened 50% in August for the start of 2027 (CNBC; SCMP)."
+        "Trump signed a proclamation on Dec. 31 raising tariffs on Canadian passenger vehicles from 25% to 35%, and applying 35% to core auto parts, under Section 232 (Fox Business, CBS News).",
+        "For USMCA-qualifying goods the higher tariff applies only to non-US content (CBS News). Trump had threatened 50% in August (Fox Business)."
       ],
       "evidence_right": [
-        "The administration continues to exempt American-made content in cars assembled in Canada (CNN).",
-        "Canadian Prime Minister Mark Carney condemned the tariffs and Ontario Premier Doug Ford urged retaliation, per CBC headlines. CBC's report described the increase as planned for an undetermined date, while CNBC and Fox Business report a signed proclamation."
+        "The White House fact sheet cites Canada's retaliatory tariffs on the US auto industry (CBS News).",
+        "Effective date: CBC reports an undetermined date. The Particle aggregator says one week after a Commerce Federal Register notice, which is not independently confirmed here. Ford called the duties unjustified (CBS News)."
       ],
       "sources": [
         {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html"
-        },
-        {
-          "name": "CNN",
-          "url": "https://www.cnn.com/2026/12/31/economy/trump-tariffs-catchup-lookahead"
+          "name": "CBS News",
+          "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/"
         },
         {
           "name": "Fox Business",
           "url": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa"
         },
         {
-          "name": "South China Morning Post",
-          "url": "https://www.scmp.com/news/world/united-states-canada/article/3380005/trump-raises-canada-auto-tariffs-35-escalating-trade-tensions"
+          "name": "CTV News",
+          "url": "https://www.ctvnews.ca/world/trumps-tariffs/article/trump-to-hit-canada-with-35-per-cent-tariff-on-vehicles-auto-parts/"
+        },
+        {
+          "name": "CBC News",
+          "url": "https://www.cbc.ca/news/world/white-house-plans-tariffs-hike-on-canadian-automobiles-parts-to-35-9.7478575"
         }
       ],
-      "sources_date": "January 01, 2027",
-      "sources_line": "Sourced from CNBC, CNN, Fox Business, South China Morning Post, January 01, 2027."
-    },
-    {
-      "category": "politics",
-      "category_label": "POLITICS",
-      "kicker": "DEATH PENALTY",
-      "headline": "California Supreme Court blocks Newsom's bid to commute 382 death sentences",
-      "dek": "The court declined to recommend commutations Gov. Newsom needs for inmates with prior felonies, and Newsom says he will act on the rest.",
-      "pole_a_tag": "CONSERVATIVE",
-      "pole_b_tag": "LIBERAL",
-      "center_label": "BOTH SIDES",
-      "pole_a_label": "Conservative view",
-      "pole_b_label": "Liberal view",
-      "pole_a_bullets": [
-        "The state constitution requires four justices to concur for inmates with prior felonies, and the court applied that check.",
-        "A blanket commutation skips individual review of hundreds of cases, as district attorneys argued.",
-        "Death sentences were imposed by juries and upheld on appeal, and a departing governor should not erase them wholesale.",
-        "The ruling shows that even a governor's broad clemency power has limits."
-      ],
-      "pole_b_bullets": [
-        "California's system has failed to prevent wrongful convictions or ensure fair application, Newsom argued, and the state has had a moratorium on executions since 2019.",
-        "Newsom has said death sentences turn more on wealth and race than on guilt, a long-standing argument of death-penalty opponents.",
-        "The decision fell one vote short and was made by a shorthanded court, with one justice recused and one seat only just filled.",
-        "Newsom's commutation of about 167 sentences and incoming Gov. Xavier Becerra's pledge to extend the moratorium keep executions off the table."
-      ],
-      "pole_a_who": "Positions commonly voiced by California district attorneys, victims' advocates and conservative legal commentators.",
-      "pole_b_who": "Positions commonly voiced by Gov. Newsom, anti-death-penalty groups and criminal-justice reform advocates.",
-      "evidence_left": [
-        "On Dec. 31 the California Supreme Court rejected Newsom's request. It affects 382 of 548 death row inmates. The constitution requires four justices to recommend commutation for those with multiple felony convictions (AP; CNN).",
-        "District attorneys opposed the plan and said a governor cannot issue a blanket commutation (CBS News)."
-      ],
-      "evidence_right": [
-        "The court usually has seven justices. One who worked on Newsom's clemency issues recused herself, and another seat stayed vacant until Newsom's nominee joined this week (CNN). KCRA reports the vote was 3-2.",
-        "Newsom said he will commute 167 sentences to life without parole (CBS News). An earlier ABC7 headline said 166. Xavier Becerra, who takes over in January, has said he will extend the execution moratorium (ABC7)."
-      ],
-      "sources": [
-        {
-          "name": "CNN",
-          "url": "https://www.cnn.com/2026/12/31/us/ca-supreme-court-death-penalty"
-        },
-        {
-          "name": "CBS News",
-          "url": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/"
-        },
-        {
-          "name": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences"
-        },
-        {
-          "name": "ABC7 Los Angeles (AP)",
-          "url": "https://abc7.com/story/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences/20215792/"
-        }
-      ],
-      "sources_date": "January 01, 2027",
-      "sources_line": "Sourced from CNN, CBS News, Al Jazeera, ABC7 Los Angeles (AP), January 01, 2027."
-    },
-    {
-      "category": "sports",
-      "category_label": "SPORTS",
-      "kicker": "COLLEGE SPORTS LAW",
-      "headline": "Trump to sign Protect College Sports Act Monday as transfer portal opens",
-      "dek": "The federal law sets national rules on athlete pay and transfers but leaves the question of athlete employment unresolved.",
-      "pole_a_tag": "TAKE",
-      "pole_b_tag": "COUNTER-TAKE",
-      "center_label": "TAKE vs COUNTER-TAKE",
-      "pole_a_label": "Take",
-      "pole_b_label": "Counter-take",
-      "pole_a_bullets": [
-        "National rules replace a patchwork of state laws and lawsuits, giving schools stability.",
-        "Limits on coach buyouts and new transfer rules add accountability to a market many say has run loose.",
-        "Bipartisan passage, a 71-27 Senate vote, shows broad support for federal standards. Clemson coach Dabo Swinney calls it a step in the right direction.",
-        "The White House says it protects athletes and the schools that sponsor them."
-      ],
-      "pole_b_bullets": [
-        "The act leaves open whether athletes are school employees, one of the most contested questions in college sports.",
-        "The 20% cap on international athletes is discriminatory, according to basketball coach Mick Cronin, and could hurt sports such as hockey and tennis.",
-        "Federal oversight could limit schools' and athletes' flexibility, and a college hockey opinion piece says it undoes recent progress.",
-        "Twenty-seven senators voted no, and the timing, with the portal opening the same day, risks disruption."
-      ],
-      "pole_a_who": "Positions commonly voiced by Trump, Sen. Ted Cruz, Nick Saban, and coaches and executives such as Dabo Swinney.",
-      "pole_b_who": "Positions commonly voiced by coaches such as Mick Cronin, college hockey advocates and athlete-rights critics.",
-      "evidence_left": [
-        "The Senate passed the Act 71-27 on Dec. 20, accepting House amendments. Trump will sign it Jan. 4 in the White House East Room (Jackson Lewis; ESPN).",
-        "The Act sets national compensation rules and transfer restrictions. It caps international athletes at 20% of rosters and limits coaching contract buyouts (AP via Spectrum News). The roster cap begins July 1, 2029 (Jackson Lewis)."
-      ],
-      "evidence_right": [
-        "The legislation leaves unresolved whether athletes are employees of their schools (ESPN).",
-        "The football transfer portal opens Jan. 4, the signing day, and runs through Feb. 8 to accommodate the law (Deseret News)."
-      ],
-      "sources": [
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/college-sports/story/_/id/50912697/protect-college-sports-act-signed-law-monday"
-        },
-        {
-          "name": "Spectrum News (AP)",
-          "url": "https://spectrumlocalnews.com/nc/triad/politics/2026/12/30/trump-protect-college-sports-act-signing-monday"
-        },
-        {
-          "name": "Jackson Lewis",
-          "url": "https://www.jacksonlewis.com/insights/congress-passes-protect-college-sports-act-presidents-desk"
-        },
-        {
-          "name": "Deseret News",
-          "url": "https://www.deseret.com/politics/2026/12/29/trump-to-sign-protect-college-sports-act/"
-        }
-      ],
-      "sources_date": "January 01, 2027",
-      "sources_line": "Sourced from ESPN, Spectrum News (AP), Jackson Lewis, Deseret News, January 01, 2027."
+      "sources_date": "January 02, 2027",
+      "sources_line": "Sourced from CBS News, Fox Business, CTV News, CBC News, January 02, 2027."
     }
   ]
 }
